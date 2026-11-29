@@ -51,7 +51,7 @@ Un test compte jusqu'à dix questions, sur une seule page. Ce sont vos propres c
 Répondez à toutes les questions, puis choisissez **Tout vérifier**. La page affiche alors :
 
 - votre score (« 7 sur 10 justes ») et **Refaire un test**, qui tire un nouveau test ;
-- **Par note** : chaque note sur laquelle portait le test, combien de ses questions vous avez réussies (« 1 sur 2 ») et votre maîtrise de cette note à présent ; le titre ouvre la note ;
+- **Par fiche** : chaque note sur laquelle portait le test, combien de ses questions vous avez réussies (« 1 sur 2 ») et votre maîtrise de cette note à présent ; le titre ouvre la note ;
 - chaque question avec la réponse que vous avez donnée : **Correct**, ou bien **Incorrect** ou **Sans réponse** avec la bonne réponse (« Réponse : … »).
 
 Chaque réponse compte comme une révision de sa carte, notée comme dans une révision de grammaire, et une question laissée vide compte comme fausse. Un test fait donc évoluer votre maîtrise et le calendrier des cartes comme n'importe quelle révision, et les cartes reviennent ensuite dans vos révisions de grammaire. Un test n'est vérifié qu'une fois : l'envoyer une deuxième fois ne change rien.

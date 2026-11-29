@@ -20,7 +20,7 @@ Comment trouver la note dont vous avez besoin, la lire et faire ses exercices.
 
 Une note de grammaire explique un point. Son titre est dans la langue que vous apprenez, avec le titre traduit en dessous. Des badges indiquent le **niveau CECR** de la note (A1 à C1) et son **domaine** ; les deux sont des liens.
 
-Sous le titre, une barre montre votre maîtrise de la note, avec **Demander à propos de cette note** à côté. Pour pratiquer la note avec le reste de son domaine ou de son niveau, ouvrez le badge et choisissez **Pratiquer** sur cette page ; voir [Pratique de grammaire](grammar-practice.md).
+Sous le titre, une barre montre votre maîtrise de la note, avec **Demander à propos de cette fiche** à côté. Pour pratiquer la note avec le reste de son domaine ou de son niveau, ouvrez le badge et choisissez **Pratiquer** sur cette page ; voir [Pratique de grammaire](grammar-practice.md).
 
 Les mots et les phrases d'exemple se touchent comme le texte du lecteur, pour la traduction et l'audio.
 
@@ -59,13 +59,13 @@ Sur un téléphone, **Suivant** passe à l'exercice suivant après une mauvaise 
 
 Si une traduction que vous avez donnée est marquée fausse alors que vous la croyez juste, choisissez **Ma réponse était juste** : « Merci. Un éditeur examinera votre réponse et vous tiendra au courant. » La réponse de l'éditeur apparaît sur l'exercice.
 
-À la fin d'une série, le panneau montre combien de réponses étaient justes du premier coup (« 5 sur 6 justes du premier coup »), ce qui reste sur la note (« Encore 9 à écrire », ou « Tout est fait sur cette fiche »), **Plus d'exercices** et **Fiche suivante**.
+À la fin d'une série, le panneau montre combien de réponses étaient justes du premier coup (« Justes du premier coup : 5 sur 6 »), ce qui reste sur la note (« Encore 9 à écrire », ou « Tout est fait sur cette fiche »), **Plus d'exercices** et **Fiche suivante**.
 
 Chaque exercice auquel vous répondez devient une carte de votre paquet **Pratique de grammaire**, et chaque réponse compte comme une révision de cette carte. Voir [Pratique de grammaire](grammar-practice.md).
 
 ## Questions et signalements
 
-- **Demander à propos de cette note**, et **Demander à propos de cet exercice** sur chaque exercice, ouvrent le [Coach](../coach.md) avec la note sous les yeux. Sélectionner du texte dans une note propose de poser une question sur ce passage.
+- **Demander à propos de cette fiche**, et **Demander à propos de cet exercice** sur chaque exercice, ouvrent le [Coach](../coach.md) avec la note sous les yeux. Sélectionner du texte dans une note propose de poser une question sur ce passage.
 - **Quelque chose cloche ?**, à la fin de la note, envoie un signalement à l'équipe, avec la note jointe.
 
 ## Pour aller plus loin
