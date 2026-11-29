@@ -61,7 +61,7 @@ Las etiquetas agrupan mazos entre carpetas. Añádelas al crear o editar un mazo
 
 ## Marcadores
 
-El icono del marcador en un mazo (en la lista o en la página del mazo) lo marca. **Solo guardadas**, en el menú **…** de la parte superior de la página de Mazos, muestra entonces solo tus mazos marcados.
+El icono del marcador en un mazo (en la lista o en la página del mazo) lo marca. **Solo con marcador**, en el menú **…** de la parte superior de la página de Mazos, muestra entonces solo tus mazos marcados.
 
 ## Editar un mazo
 
@@ -80,7 +80,7 @@ El espacio de trabajo de un mazo de verbos es una sola tabla, **Verbos y tiempos
 - **Quitar** en un verbo, o **Quitar este tiempo** en el menú de un tiempo, lo saca; **Deshacer** lo vuelve a poner.
 - Desmarca una casilla para quitar una tarjeta, márcala para añadir una. **Buscar un verbo** filtra una tabla larga.
 
-No cambia nada hasta que eliges **Guardar**. Una línea al lado dice lo que hará guardar, por ejemplo «24 tarjetas. Al guardar se añaden 3 y se quitan 2.» Una tarjeta que quitas después de estudiarla conserva su historial de repaso: si la vuelves a añadir, vuelve donde la dejaste. Un mazo de verbos conserva al menos una tarjeta; para quitarlas todas, elimina el mazo.
+No cambia nada hasta que eliges **Guardar**. Una línea al lado dice lo que hará guardar, por ejemplo «24 tarjetas. Al guardar, añades 3 y quitas 2.» Una tarjeta que quitas después de estudiarla conserva su historial de repaso: si la vuelves a añadir, vuelve donde la dejaste. Un mazo de verbos conserva al menos una tarjeta; para quitarlas todas, elimina el mazo.
 
 ## Tarjetas suspendidas
 
