@@ -57,9 +57,9 @@ Para responder:
 
 Num telemóvel, **Seguinte** passa ao exercício seguinte depois de um erro. Alguns exercícios mostram uma tradução da frase por baixo, para saber o que está a tentar dizer.
 
-Se uma tradução sua for marcada como errada mas achar que está certa, escolha **A minha resposta estava certa**: «Obrigado. Um editor vai ver a tua resposta e depois diz-te.» A resposta do editor aparece no exercício.
+Se uma tradução sua for marcada como errada mas achar que está certa, escolha **A minha resposta estava certa**: «Obrigado. Um editor vai ver a sua resposta e depois dá-lhe notícias.» A resposta do editor aparece no exercício.
 
-No fim de uma série, o painel mostra quantas acertou à primeira («5 de 6 certas à primeira»), o que falta na nota («Faltam 9 para escrever», ou «Tudo feito nesta nota»), **Mais exercícios** e **Nota seguinte**.
+No fim de uma série, o painel mostra quantas acertou à primeira («Certas à primeira: 5 de 6»), o que falta na nota («Faltam 9 para escrever», ou «Tudo feito nesta nota»), **Mais exercícios** e **Nota seguinte**.
 
 Cada exercício a que responde passa a ser um cartão do seu baralho **Prática de gramática**, e cada resposta conta como uma revisão desse cartão. Ver [Prática de gramática](grammar-practice.md).
 
