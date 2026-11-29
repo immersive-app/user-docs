@@ -50,7 +50,7 @@ Un test tiene hasta diez preguntas en una sola página. Son tus propias tarjetas
 
 Responde a todas y elige **Comprobar todo**. La página muestra entonces:
 
-- tu resultado («7 de 10 correctas») y **Repetir el test**, que saca un test nuevo;
+- tu resultado («7 de 10 correctas») y **Repetir la prueba**, que saca un test nuevo;
 - **Por nota**: cada nota sobre la que preguntaba el test, cuántas de sus preguntas acertaste («1 de 2») y tu dominio de esa nota ahora; el título abre la nota;
 - cada pregunta con la respuesta que diste: **Correcto**, o bien **Incorrecto** o **Sin respuesta** con la respuesta correcta («Respuesta: …»).
 

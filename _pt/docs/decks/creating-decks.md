@@ -48,7 +48,7 @@ Ponha uma palavra ou uma frase em cada linha. Uma linha com uma só palavra pass
 
 Para dar a sua própria tradução, ponha-a depois de uma tabulação ou de « = », por exemplo `marché = market`. Uma lista exportada do Quizlet já traz a tabulação. Uma linha sem tradução recebe uma automaticamente.
 
-Por baixo da caixa, uma contagem mostra o que guardar acrescenta («Ao guardar, adicionas 5 cartões: 3 palavras, 2 frases»). Escolha **Guardar**: guarda também o que tiver mudado em **Editar baralho**. São adicionadas até 500 linhas de cada vez.
+Por baixo da caixa, uma contagem mostra o que guardar acrescenta («Ao guardar, adiciona 5 cartões: 3 palavras, 2 frases»). Escolha **Guardar**: guarda também o que tiver mudado em **Editar baralho**. São adicionadas até 500 linhas de cada vez.
 
 Uma linha que não pôde ser adicionada fica na caixa, com o motivo por baixo: a linha não tem nenhuma palavra (um «=» sozinho, ou um número), não tem tradução e a tradução automática não está disponível, ou o seu cartão não pôde ser guardado. Corrija a linha e escolha **Guardar** outra vez.
 
@@ -64,7 +64,7 @@ Escolha **Carregar uma folha de cálculo** para importar muitos cartões de uma 
 
 Escolha **Um documento ou uma fotografia** para tirar cartões de um texto:
 
-1. Escolha o texto: **Tirar uma fotografia** (num telemóvel) ou **Carregar uma fotografia**, **Carregar um documento**, ou um dos seus documentos em **Dos teus documentos**. Uma fotografia ou um ficheiro que envia passa a ser um documento nos seus [Documentos](../documents.md), e o Immersive lê-o, o que demora alguns segundos («A ler o texto…»).
+1. Escolha o texto: **Tirar uma fotografia** (num telemóvel) ou **Carregar uma fotografia**, **Carregar um documento**, ou um dos seus documentos em **Dos seus documentos**. Uma fotografia ou um ficheiro que envia passa a ser um documento nos seus [Documentos](../documents.md), e o Immersive lê-o, o que demora alguns segundos («A ler o texto…»).
 2. As **Frases** e as **Palavras** do texto aparecem em dois separadores, todas por assinalar. As palavras que já tem ficam de fora. Assinale o que quiser, ou **Selecionar tudo**; **Procurar uma palavra** filtra uma lista longa de palavras.
 3. A barra conta o que assinalou («7 assinalados: 4 frases, 3 palavras»). Escolha **Adicionar 7 cartões**. São adicionados até 500 cartões de cada vez.
 

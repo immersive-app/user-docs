@@ -44,10 +44,10 @@ Numa nota de gramática, o coach oferece mais duas formas de começar, por cima 
 
 O coach guarda as suas conversas, e a lista está no próprio coach:
 
-- Num telemóvel, o botão das conversas no topo do coach (**Todos os chats**) abre a lista. Na app iOS, a lista abre como um ecrã à parte.
+- Num telemóvel, o botão das conversas no topo do coach (**Todas as conversas**) abre a lista. Na app iOS, a lista abre como um ecrã à parte.
 - Num computador, **Ampliar** estica o painel a toda a altura do ecrã, e **Ecrã inteiro** mostra então a lista ao lado da conversa. **Reduzir** e **Sair do ecrã inteiro** voltam atrás.
 
-**Chats** mostra-as das mais recentes para as mais antigas, agrupadas por dia, cada uma com a primeira linha, o assunto (Cartão, Nota, Verbo, Texto...) e a hora; **Mostrar chats anteriores** carrega as mais antigas. Toque numa para a reler e continuar; a etiqueta leva de volta ao assunto. Se esse item tiver sido eliminado entretanto, a conversa guarda o que viu e a lista marca-a como **apagado**. **Novo chat**, no topo da lista, abre uma conversa geral. Enquanto não tiver nenhuma conversa, a lista diz **Ainda sem chats**.
+**Conversas** mostra-as das mais recentes para as mais antigas, agrupadas por dia, cada uma com a primeira linha, o assunto (Cartão, Nota, Verbo, Texto...) e a hora; **Mostrar conversas anteriores** carrega as mais antigas. Toque numa para a reler e continuar; a etiqueta leva de volta ao assunto. Se esse item tiver sido eliminado entretanto, a conversa guarda o que viu e a lista marca-a como **apagado**. **Nova conversa**, no topo da lista, abre uma conversa geral. Enquanto não tiver nenhuma conversa, a lista diz **Ainda sem conversas**.
 
 O botão do caixote do lixo elimina uma conversa, depois de uma confirmação: o coach não se lembrará dela.
 

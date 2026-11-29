@@ -46,7 +46,7 @@ Due luoghi nascondono la navigazione perché tu possa concentrarti:
 
 ## L'email quotidiana di ripasso
 
-Quando i tuoi mazzi hanno carte in attesa, Immersive invia un'email al giorno verso le 7:00 nel tuo fuso orario. L'oggetto dice cosa ti aspetta («3 schede da ripassare oggi» oppure «5 nuove schede da imparare oggi»). L'email elenca ogni mazzo con i suoi conteggi e due richieste di esempio, e ogni mazzo ha il suo link **Inizia il ripasso** che apre la sessione di ripasso di quel mazzo.
+Quando i tuoi mazzi hanno carte in attesa, Immersive invia un'email al giorno verso le 7:00 nel tuo fuso orario. L'oggetto dice cosa ti aspetta («3 carte da ripassare oggi» oppure «5 nuove carte da imparare oggi»). L'email elenca ogni mazzo con i suoi conteggi e due richieste di esempio, e ogni mazzo ha il suo link **Inizia il ripasso** che apre la sessione di ripasso di quel mazzo.
 
 L'email è attiva finché non la fermi. **Smetti di ricevere questa email quotidiana**, in fondo a ogni copia, la disattiva con un clic, e **Profilo → Account → Email** ha lo stesso interruttore, così puoi riattivarla. Fermare l'email non ferma mai i tuoi ripassi.
 

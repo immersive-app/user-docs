@@ -16,7 +16,7 @@ La pagina Mazzi è la tua biblioteca di materiale di studio. Questa pagina spieg
 
 - **Nuove**: carte che non hai ancora visto.
 - **In corso**: carte che stai imparando.
-- **Da rivedere**: carte il cui momento di ripasso è arrivato. Il numero delle carte da rivedere è un link che avvia il ripasso.
+- **Da ripassare**: carte il cui momento di ripasso è arrivato. Il numero delle carte da rivedere è un link che avvia il ripasso.
 
 Questi numeri ti dicono a colpo d'occhio dove serve il tuo tempo di ripasso.
 
@@ -43,7 +43,7 @@ Apri un mazzo per vederne la pagina: **Inizia il ripasso** (vedi [Ripassare le c
 - **Un mazzo di verbi** elenca una sezione per ogni tempo, con una riga per ogni verbo: il suo significato e **Studia** per studiare solo quella carta. Apri un verbo per vederne la carta: le sei forme con il loro audio, poi **Frasi**, la frase di esempio di ogni persona con la sua traduzione e il suo audio. Subito dopo che hai aggiunto dei verbi, la pagina dice «Ricerca di frasi d’esempio per le carte…» finché non sono pronte.
 - **Un mazzo di vocabolario** elenca le sue carte, 25 alla volta. Le carte prese da un testo sono raggruppate sotto il titolo del testo.
 
-Ogni riga comincia con un piccolo cerchio che mostra a che punto è la carta, e dice dove si trova: **Nuova**, **Da rivedere**, oppure quando torna («Domani», «Tra 3 giorni», «Tra 2 settimane»). Una carta sospesa di un mazzo di verbi dice **Sospesa**. Un mazzo con più di 30 righe ha una casella **Cerca carte** (nell'app, nella barra in alto); non bada ad accenti e maiuscole, così «etre» trova «être».
+Ogni riga comincia con un piccolo cerchio che mostra a che punto è la carta, e dice dove si trova: **Nuova**, **Da ripassare**, oppure quando torna («Domani», «Tra 3 giorni», «Tra 2 settimane»). Una carta sospesa di un mazzo di verbi dice **Sospesa**. Un mazzo con più di 30 righe ha una casella **Cerca carte** (nell'app, nella barra in alto); non bada ad accenti e maiuscole, così «etre» trova «être».
 
 ## Cartelle
 
@@ -61,7 +61,7 @@ Le etichette raggruppano i mazzi tra cartelle diverse. Aggiungile quando crei o 
 
 ## Segnalibri
 
-L'icona del segnalibro su un mazzo (nell'elenco, o nella pagina del mazzo) lo contrassegna. **Solo salvate**, nel menu **…** in cima alla pagina Mazzi, mostra poi solo i mazzi che hai salvato tra i segnalibri.
+L'icona del segnalibro su un mazzo (nell'elenco, o nella pagina del mazzo) lo contrassegna. **Solo con segnalibro**, nel menu **…** in cima alla pagina Mazzi, mostra poi solo i mazzi che hai salvato tra i segnalibri.
 
 ## Modificare un mazzo
 
@@ -80,7 +80,7 @@ Lo spazio di lavoro di un mazzo di verbi è una sola tabella, **Verbi e tempi**:
 - **Togli** su un verbo, o **Togli questo tempo** nel menu di un tempo, lo toglie; **Annulla** lo rimette.
 - Togli la spunta da una casella per togliere una carta, spuntala per aggiungerne una. **Trova un verbo** filtra una tabella lunga.
 
-Non cambia nulla finché non scegli **Salva**. Una riga accanto dice cosa farà il salvataggio, per esempio «24 carte. Salvando se ne aggiungono 3 e se ne tolgono 2.» Una carta che togli dopo averla studiata conserva la sua cronologia dei ripassi: se la aggiungi di nuovo, riprende da dove l'avevi lasciata. Un mazzo di verbi tiene almeno una carta; per toglierle tutte, elimina il mazzo.
+Non cambia nulla finché non scegli **Salva**. Una riga accanto dice cosa farà il salvataggio, per esempio «24 carte. Salvando, ne aggiungi 3 e ne togli 2.» Una carta che togli dopo averla studiata conserva la sua cronologia dei ripassi: se la aggiungi di nuovo, riprende da dove l'avevi lasciata. Un mazzo di verbi tiene almeno una carta; per toglierle tutte, elimina il mazzo.
 
 ## Carte sospese
 

@@ -32,7 +32,7 @@ Encallat sense idees? La targeta **Tema**, a dalt de l'assistent d'escriptura, e
 
 ## Correccions
 
-Quan el teu esborrany és a punt, desa'l i tria **Corregeix**. La correcció triga un moment («S'està corregint el vostre text…»); la pàgina **Correcció de l'escriptura** acabada mostra:
+Quan el teu esborrany és a punt, desa'l i tria **Corregeix**. La correcció triga un moment («S'està corregint el teu text…»); la pàgina **Correcció de l'escriptura** acabada mostra:
 
 - **Estimació MECR**: el nivell de l'escriptura del teu text.
 - **Text corregit**, amb **Aplica al document**.

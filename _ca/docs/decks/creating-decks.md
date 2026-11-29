@@ -89,7 +89,7 @@ Les targetes d'una baralla de verbs ja arriben amb les seves frases d'exemple.
 No sempre comences amb una baralla buida:
 
 - **Copia** una baralla de la Biblioteca o una baralla pública a Les meves baralles i passa a ser teva per estudiar. Vegeu [Gestionar baralles](managing-decks.md).
-- **Afegeix a un joc** al lector (des del plafó **Més** d'una paraula) obre l'espai de treball d'una baralla de vocabulari amb la paraula o la frase al quadre.
+- **Afegeix a una baralla** al lector (des del plafó **Més** d'una paraula) obre l'espai de treball d'una baralla de vocabulari amb la paraula o la frase al quadre.
 - **Afegeix a una baralla** a la pàgina d'un verb o d'una forma obre una de les teves baralles de verbs amb el verb com a fila nova o, si encara no tens cap baralla de verbs en aquella llengua, **Baralla de verbs nova** amb el verb marcat. Vegeu [Treballar amb verbs](../verbs/working-with-verbs.md#afegir-un-verb-a-una-baralla).
 - Immersive omple les baralles **El meu vocabulari**, **De la lectura** i **Pràctica de gramàtica** mentre estudies. Vegeu [Baralles i repassos](../decks.md#dos-tipus-de-baralla).
 

@@ -64,7 +64,7 @@ Choisissez **Importer un tableur** pour importer beaucoup de cartes d'un coup :
 
 Choisissez **Un document ou une photo** pour choisir des cartes dans un texte :
 
-1. Choisissez le texte : **Prendre une photo** (sur un téléphone) ou **Importer une photo**, **Importer un document**, ou l'un de vos documents sous **Dans tes documents**. Une photo ou un fichier envoyé devient un document dans vos [Documents](../documents.md), et Immersive le lit, ce qui prend quelques secondes (« Lecture du texte… »).
+1. Choisissez le texte : **Prendre une photo** (sur un téléphone) ou **Importer une photo**, **Importer un document**, ou l'un de vos documents sous **Dans vos documents**. Une photo ou un fichier envoyé devient un document dans vos [Documents](../documents.md), et Immersive le lit, ce qui prend quelques secondes (« Lecture du texte… »).
 2. Les **Phrases** et les **Mots** du texte sont listés dans deux onglets, tous décochés. Les mots que vous avez déjà sont laissés de côté. Cochez ce que vous voulez, ou **Tout sélectionner** ; **Chercher un mot** filtre une longue liste de mots.
 3. La barre compte vos coches (« 7 cochés : 4 phrases, 3 mots »). Choisissez **Ajouter 7 cartes**. Jusqu'à 500 cartes sont ajoutées à la fois.
 

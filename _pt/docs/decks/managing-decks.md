@@ -61,7 +61,7 @@ As etiquetas agrupam baralhos entre pastas. Adicione-as ao criar ou editar um ba
 
 ## Marcadores
 
-O ícone do marcador num baralho (na lista ou na página do baralho) marca-o. **Apenas guardadas**, no menu **…** no topo da página Baralhos, passa então a mostrar apenas os baralhos que marcou.
+O ícone do marcador num baralho (na lista ou na página do baralho) marca-o. **Apenas com marcador**, no menu **…** no topo da página Baralhos, passa então a mostrar apenas os baralhos que marcou.
 
 ## Editar um baralho
 
@@ -80,7 +80,7 @@ O espaço de trabalho de um baralho de verbos é uma só tabela, **Verbos e temp
 - **Retirar** num verbo, ou **Retirar este tempo** no menu de um tempo, tira-o; **Anular** volta a pô-lo.
 - Tire o visto de uma caixa para retirar um cartão, assinale-a para adicionar um. **Procurar um verbo** filtra uma tabela longa.
 
-Nada muda até escolher **Guardar**. Uma linha ao lado diz o que guardar vai fazer, por exemplo «24 cartões. Ao guardar, adicionam-se 3 e retiram-se 2.» Um cartão que retira depois de o ter estudado mantém o seu histórico de revisões: se o voltar a adicionar, retoma onde o deixou. Um baralho de verbos mantém pelo menos um cartão; para os retirar todos, elimine o baralho.
+Nada muda até escolher **Guardar**. Uma linha ao lado diz o que guardar vai fazer, por exemplo «24 cartões. Ao guardar, adiciona 3 e retira 2.» Um cartão que retira depois de o ter estudado mantém o seu histórico de revisões: se o voltar a adicionar, retoma onde o deixou. Um baralho de verbos mantém pelo menos um cartão; para os retirar todos, elimine o baralho.
 
 ## Cartões suspensos
 

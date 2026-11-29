@@ -58,7 +58,7 @@ Le frasi di esempio funzionano come nel lettore: tocca una parola per la traduzi
 Se hai effettuato l'accesso, la pagina di un verbo (e quella di una forma) mostra anche due sezioni sul tuo materiale:
 
 - **Nei tuoi mazzi**: i mazzi che contengono una carta del verbo (o di quella forma esatta), con quante carte del verbo ha ogni mazzo e quante sono da ripassare. Apri un mazzo dalla sua riga.
-- **Nelle tue frasi**: le frasi dei tuoi documenti e del tuo vocabolario che usano una forma del verbo, con la forma in grassetto; **Mostra altre 3** elenca le restanti. La riga della fonte apre il documento su quella frase.
+- **Nelle tue frasi**: le frasi dei tuoi documenti e del tuo vocabolario che usano una forma del verbo, con la forma in grassetto; **Mostra ancora 3** elenca le restanti. La riga della fonte apre il documento su quella frase.
 
 Ogni sezione mantiene il suo titolo quando non c'è ancora nulla, così sai dove si raccoglieranno le cose. Se non hai effettuato l'accesso, la pagina mostra invece un unico invito ad accedere.
 

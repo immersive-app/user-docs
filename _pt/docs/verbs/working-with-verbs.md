@@ -29,7 +29,7 @@ Abra um verbo para ver a sua página:
 
 - As **formas nominais** (infinitivo, particípios, gerúndio) aparecem no topo.
 - Todos os tempos estão na página, agrupados por modo, com todas as pessoas listadas. Debaixo de cada tabela, uma **frase de exemplo** com a sua tradução.
-- Com sessão iniciada, **Para você**, por cima das tabelas, mostra até três frases de exemplo que precisa de praticar: num tempo ou numa forma que tem esquecido nas revisões, ou cujo cartão nos seus baralhos está pendente. Cada uma indica o seu tempo: escolha o nome para saltar para a sua tabela. Quando não há nada para praticar, a secção não aparece.
+- Com sessão iniciada, **Para si**, por cima das tabelas, mostra até três frases de exemplo que precisa de praticar: num tempo ou numa forma que tem esquecido nas revisões, ou cujo cartão nos seus baralhos está pendente. Cada uma indica o seu tempo: escolha o nome para saltar para a sua tabela. Quando não há nada para praticar, a secção não aparece.
 - O **menu de tempos** no topo da tabela lista todos os modos e tempos: escolha um para saltar para a sua tabela. Ao percorrer a página, mostra o tempo que está a ver.
 - Com sessão iniciada, **Pronome** escolhe como são mostradas as formas da terceira pessoa (masculino, feminino ou ambos). O Immersive lembra-se da sua escolha.
 - Com sessão iniciada, **Gramática** ao lado do nome de um tempo abre a nota de gramática que ensina esse tempo, quando existe.
