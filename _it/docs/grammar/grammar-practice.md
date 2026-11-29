@@ -28,7 +28,7 @@ I ripassi di grammatica possono riguardare una nota, un'area, un livello o tutto
 - Nella pagina Grammatica, su uno schermo più largo: **Ripassa 3 carte**, oppure **Esercitati · 5 nuove** quando non c'è nulla da ripassare.
 - Nella pagina di un livello: **Ripassa 3 carte a B1**.
 - Nella pagina di un'area: **Ripassa quest'area · 3 carte**, oppure **Esercitati su quest'area**.
-- In una nota: su un telefono, quando una nota ha esercizi da ripassare, **Continua** nella pagina Grammatica la apre su quegli esercizi. Quando li hai fatti, la nota dice **Ripassata per oggi.**, e **Scheda successiva** passa alla prossima.
+- In una nota: su un telefono, quando una nota ha esercizi da ripassare, **Continua** nella pagina Grammatica la apre su quegli esercizi. Quando li hai fatti, la nota dice **Ripassata per oggi.**, e **Nota successiva** passa alla prossima.
 
 Il ripasso funziona come quello di un mazzo (vedi [Ripassare le carte](../decks/reviewing-cards.md)), con tre modalità:
 

@@ -16,7 +16,7 @@ Apri uno dei tuoi mazzi. Se ci sono carte in attesa, la pagina del mazzo mostra 
 
 Se non c'è nulla da ripassare, il mazzo ti dice quando arriva la prossima carta. Quando le carte nuove del giorno sono fatte, ti dice quante ne restano, e **Studia il mazzo** percorre tutto il mazzo senza limite giornaliero.
 
-Un mazzo con carte da ripassare mostra anche il suo conteggio **Da rivedere** come link nella pagina Mazzi, che avvia direttamente il ripasso.
+Un mazzo con carte da ripassare mostra anche il suo conteggio **Da ripassare** come link nella pagina Mazzi, che avvia direttamente il ripasso.
 
 Per ripassare un mazzo della Biblioteca o pubblico, copialo prima in I miei mazzi.
 

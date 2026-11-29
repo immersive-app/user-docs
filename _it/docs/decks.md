@@ -38,8 +38,8 @@ Puoi ripassare in quattro modalità (**Leggi**, **Scrivi**, **Ascolta** e **Parl
 Aprendo **Mazzi** trovi:
 
 - **Biblioteca**: mazzi pronti nella lingua che stai imparando, aperta finché non hai un mazzo tuo e chiusa quando ne hai qualcuno. Copiane uno in I miei mazzi con il suo pulsante **+**.
-- **I miei mazzi**: i tuoi mazzi e le tue cartelle, con colonne che mostrano quante carte sono **Nuove**, **In corso** e **Da rivedere**.
-- In alto: la casella di ricerca, **+** per creare un nuovo mazzo e il menu **…** (**Altro**) con **Cronologia dei ripassi** e **Solo salvate**, che mostra solo i mazzi che hai salvato tra i segnalibri. Su un telefono e nell'app iOS, anche **Cerca** è nel menu **…**.
+- **I miei mazzi**: i tuoi mazzi e le tue cartelle, con colonne che mostrano quante carte sono **Nuove**, **In corso** e **Da ripassare**.
+- In alto: la casella di ricerca, **+** per creare un nuovo mazzo e il menu **…** (**Altro**) con **Cronologia dei ripassi** e **Solo con segnalibro**, che mostra solo i mazzi che hai salvato tra i segnalibri. Su un telefono e nell'app iOS, anche **Cerca** è nel menu **…**.
 
 ## Anki
 

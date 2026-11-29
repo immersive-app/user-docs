@@ -59,7 +59,7 @@ Su un telefono, **Successivo** passa all'esercizio seguente dopo un errore. Alcu
 
 Se una tua traduzione viene segnata come sbagliata ma pensi che sia giusta, scegli **La mia risposta era giusta**: «Grazie. Un redattore esaminerà la tua risposta e ti farà sapere.» La risposta del redattore compare sull'esercizio.
 
-Alla fine di una serie, il pannello mostra quante risposte erano giuste al primo colpo («5 su 6 giuste al primo colpo»), cosa resta nella nota («Ancora 9 da scrivere», oppure «Tutto fatto su questa scheda»), **Altri esercizi** e **Scheda successiva**.
+Alla fine di una serie, il pannello mostra quante risposte erano giuste al primo colpo («Giuste al primo colpo: 5 su 6»), cosa resta nella nota («Ancora 9 da scrivere», oppure «Tutto fatto su questa nota»), **Altri esercizi** e **Nota successiva**.
 
 Ogni esercizio a cui rispondi diventa una carta del tuo mazzo **Pratica di grammatica**, e ogni risposta conta come un ripasso di quella carta. Vedi [Pratica di grammatica](grammar-practice.md).
 

@@ -86,7 +86,7 @@ Durante la beta è tutto gratuito.
 
 ## Creare un account
 
-1. Scegli **Registrati**. La prima schermata è la tua **griglia delle lingue**: per ognuna delle sei lingue, segna **La parlo** o **La sto imparando** e scegli il tuo livello, da A1 («Conosco alcune parole e frasi.») fino a C2 o **Nativo**. Se ne stai imparando più di una, usa **Imposta come lingua di apprendimento** su quella da studiare adesso. Scegli una **Lingua dell'interfaccia** e premi **Continua**.
+1. Scegli **Registrati**. La prima schermata è la tua **griglia delle lingue**: per ognuna delle sei lingue, segna **La parlo** o **La sto imparando** e scegli il tuo livello, da A1 («Conosco alcune parole e frasi.») fino a C2 o **Nativo**. Se ne stai imparando più di una, usa **Imposta come lingua di apprendimento** su quella da studiare adesso. Scegli una **Lingua di visualizzazione** e premi **Continua**.
 2. Compila il modulo dell'account (nome, cognome, email e una password di almeno 6 caratteri) e scegli **Crea un account**.
 3. Apri l'email di conferma e segui il suo link. Non puoi accedere finché l'indirizzo non è confermato.
 4. Al primo accesso, Immersive ti mostra di nuovo la griglia delle lingue, già compilata, così puoi controllarla. Premi **Conferma** e arrivi sulla **Home**, che ti propone la prima cosa da fare. Se non sei sicuro del tuo livello, scegli invece **Non sai il tuo livello? Fai il test di livello**: la griglia viene salvata allo stesso modo, e il [test di livello](docs/profile.md#test-di-livello) imposta il livello al posto tuo. È proposto quando la lingua che stai imparando ne ha uno.
