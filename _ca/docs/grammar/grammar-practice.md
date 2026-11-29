@@ -50,7 +50,7 @@ Un test té fins a deu preguntes, totes en una pàgina. Són les teves pròpies 
 
 Respon-les totes i tria **Comprova-ho tot**. Aleshores la pàgina mostra:
 
-- la teva puntuació («7 de 10 correctes») i **Torna a fer el test**, que en treu un de nou;
+- la teva puntuació («7 de 10 correctes») i **Torna a fer la prova**, que en treu un de nou;
 - **Per nota**: cada nota sobre la qual preguntava el test, quantes de les seves preguntes has encertat («1 de 2») i el teu domini d'aquella nota ara; el títol obre la nota;
 - cada pregunta amb la resposta que hi has donat: **Correcte**, o bé **Incorrecte** o **Sense resposta** amb la resposta correcta («Resposta: …»).
 

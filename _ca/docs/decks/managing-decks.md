@@ -22,15 +22,15 @@ Aquests números et diuen d'un cop d'ull on cal el teu temps de repàs.
 
 ## La Biblioteca
 
-Damunt de les teves baralles hi ha la **Biblioteca**: baralles ja fetes d'Immersive en la llengua que aprens, amb el recompte de quantes n'hi ha. Mentre no tens cap baralla pròpia, és oberta, amb **O creeu la vostra: Nova baralla** a sota; quan ja en tens, comença plegada. Obre-la o plega-la des de la capçalera, i Immersive se'n recorda.
+Damunt de les teves baralles hi ha la **Biblioteca**: baralles ja fetes d'Immersive en la llengua que aprens, amb el recompte de quantes n'hi ha. Mentre no tens cap baralla pròpia, és oberta, amb **O crea la teva: Nova baralla** a sota; quan ja en tens, comença plegada. Obre-la o plega-la des de la capçalera, i Immersive se'n recorda.
 
 La Biblioteca té baralles de verbs, **Verbs essencials** i **Verbs comuns**, una per temps, amb una targeta per al temps sencer de cada verb. En totes les combinacions de llengües menys dues, la primera baralla de la llista és **Pronunciació**, per als sons que la teva llengua no distingeix; vegeu [Pronunciació](pronunciation.md). Les baralles més fàcils van primer.
 
 Cada fila dona el nom de la baralla i, a sota, el seu nivell i el nombre de targetes («A1 · 12 targetes»). Toca una fila per obrir la pàgina de la baralla.
 
-Les baralles de la Biblioteca s'estudien des de la teva pròpia còpia: prem el **+** al final d'una fila (**Copiar a les meves baralles**) i la còpia apareix a Les meves baralles. Una baralla de la qual ja tens còpia mostra **A les meves baralles** en lloc del **+**, amb un cercle que s'omple a mesura que en comences les targetes, i obre la teva còpia. Una baralla només es copia un cop: si tornes a prémer **+**, s'obre la còpia que ja tens, amb «Aquesta baralla ja és a les vostres baralles.»
+Les baralles de la Biblioteca s'estudien des de la teva pròpia còpia: prem el **+** al final d'una fila (**Copiar a les meves baralles**) i la còpia apareix a Les meves baralles. Una baralla de la qual ja tens còpia mostra **A les meves baralles** en lloc del **+**, amb un cercle que s'omple a mesura que en comences les targetes, i obre la teva còpia. Una baralla només es copia un cop: si tornes a prémer **+**, s'obre la còpia que ja tens, amb «Aquesta baralla ja és a “Les meves baralles”.»
 
-També pots obrir primer una baralla de la Biblioteca: la seva pàgina en mostra les targetes i **Comença · 12 noves**, amb «En començar, aquesta baralla s'afegeix a les vostres baralles.» No es copia res fins que prems Comença; llavors es crea la còpia a Les meves baralles i s'obre el seu primer repàs, i en tancar el repàs vas a la teva còpia. Quan ja en tens una còpia, la pàgina de la baralla de la Biblioteca diu **A les meves baralles** i hi porta.
+També pots obrir primer una baralla de la Biblioteca: la seva pàgina en mostra les targetes i **Comença · 12 noves**, amb «En començar, aquesta baralla s'afegeix a “Les meves baralles”.» No es copia res fins que prems Comença; llavors es crea la còpia a Les meves baralles i s'obre el seu primer repàs, i en tancar el repàs vas a la teva còpia. Quan ja en tens una còpia, la pàgina de la baralla de la Biblioteca diu **A les meves baralles** i hi porta.
 
 ## Baralles públiques
 
@@ -61,7 +61,7 @@ Les etiquetes agrupen baralles entre carpetes. Afegeix-les en crear o editar una
 
 ## Marcadors
 
-La icona del marcador d'una baralla (a la llista o a la pàgina de la baralla) la marca. Llavors, **Només desades**, al menú **…** de dalt de la pàgina de Baralles, mostra només les baralles marcades.
+La icona del marcador d'una baralla (a la llista o a la pàgina de la baralla) la marca. Llavors, **Només amb marcador**, al menú **…** de dalt de la pàgina de Baralles, mostra només les baralles marcades.
 
 ## Editar una baralla
 
@@ -80,7 +80,7 @@ L'espai de treball d'una baralla de verbs és una sola taula, **Verbs i temps**:
 - **Treu** en un verb, o **Treu aquest temps** al menú d'un temps, el treu; **Desfés** el torna a posar.
 - Desmarca una casella per treure una targeta, marca-la per afegir-ne una. **Cerca un verb** filtra una taula llarga.
 
-No canvia res fins que tries **Desar**. Una línia al costat diu què farà desar, per exemple «24 targetes. En desar se n'afegeixen 3 i se'n treuen 2.» Una targeta que treus després d'haver-la estudiat conserva el seu historial de repassos: si la tornes a afegir, torna on la vas deixar. Una baralla de verbs conserva com a mínim una targeta; per treure-les totes, elimina la baralla.
+No canvia res fins que tries **Desar**. Una línia al costat diu què farà desar, per exemple «24 targetes. En desar, n'afegeixes 3 i en treus 2.» Una targeta que treus després d'haver-la estudiat conserva el seu historial de repassos: si la tornes a afegir, torna on la vas deixar. Una baralla de verbs conserva com a mínim una targeta; per treure-les totes, elimina la baralla.
 
 ## Targetes suspeses
 

@@ -39,7 +39,7 @@ Obre un document per llegir-lo. Sota el títol en veus la traducció en la teva 
 - **Gramàtica de la lectura**, quan la frase conté una construcció que tracta, amb un enllaç a la comparació.
 - **En les sis llengües**: els equivalents de la paraula en les sis llengües, amb les teves llengües en tinta plena.
 - **Desa al vocabulari** la marca com a desada al teu Vocabulari i la converteix en una targeta d'**El meu vocabulari**. En una paraula que el teu toc acaba de convertir en targeta, diu **Afegit**, amb **Desfés** per treure la targeta.
-- **Afegeix a un joc** llista les teves baralles en aquesta llengua; tria una baralla de vocabulari per obrir-ne l'espai de treball amb la paraula o la frase al quadre, o comença un **Joc nou**.
+- **Afegeix a una baralla** llista les teves baralles en aquesta llengua; tria una baralla de vocabulari per obrir-ne l'espai de treball amb la paraula o la frase al quadre, o comença una **Baralla nova**.
 - **Pregunta sobre això** obre el [Coach](../coach.md) amb la paraula o la frase a la vista.
 
 ## Ajudes de lectura
@@ -88,7 +88,7 @@ Immersive recorda la mida del text, l'interlineat, el sagnat, la densitat d'ajud
 
 ## Marcadors
 
-La icona del marcador a dalt del lector (a l'app, a la barra de dalt de la pantalla) marca el document; llavors, **Només desades**, al menú **…** de dalt de la pàgina de Documents, llista només els documents marcats.
+La icona del marcador a dalt del lector (a l'app, a la barra de dalt de la pantalla) marca el document; llavors, **Només amb marcador**, al menú **…** de dalt de la pàgina de Documents, llista només els documents marcats.
 
 ## Preguntes
 

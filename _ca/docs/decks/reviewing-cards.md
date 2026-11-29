@@ -84,7 +84,7 @@ En un ordinador:
 
 ## Resultats
 
-Quan s'acaba la cua veus **Sessió completada**: les targetes repassades, quantes has recordat a la primera i el teu temps d'esforç concentrat, i després cada targeta amb quan torna. Les targetes que has qualificat amb **Una altra vegada** es marquen **per repassar**. **Torna al joc** et porta a la baralla.
+Quan s'acaba la cua veus **Sessió completada**: les targetes repassades, quantes has recordat a la primera i el teu temps d'esforç concentrat, i després cada targeta amb quan torna. Les targetes que has qualificat amb **Una altra vegada** es marquen **per repassar**. **Torna a la baralla** et porta a la baralla.
 
 ## Límits diaris
 
