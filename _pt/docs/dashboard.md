@@ -46,7 +46,7 @@ Dois sítios escondem a navegação para que se possa concentrar:
 
 ## O e-mail diário de revisão
 
-Quando os seus baralhos têm cartões à espera, o Immersive envia um e-mail por dia, por volta das 7:00 no seu fuso horário. O assunto diz o que está à espera («3 cartões para revisar hoje», ou «5 cartões novos para aprender hoje»). O e-mail lista cada baralho com as suas contagens e dois enunciados de exemplo, e cada baralho tem a sua própria ligação **Começar a rever**, que abre a sessão de revisão desse baralho.
+Quando os seus baralhos têm cartões à espera, o Immersive envia um e-mail por dia, por volta das 7:00 no seu fuso horário. O assunto diz o que está à espera («3 cartões para rever hoje», ou «5 cartões novos para aprender hoje»). O e-mail lista cada baralho com as suas contagens e dois enunciados de exemplo, e cada baralho tem a sua própria ligação **Começar a rever**, que abre a sessão de revisão desse baralho.
 
 O e-mail está ativo a não ser que o pare. **Deixar de receber este e-mail diário**, no fim de cada e-mail, desativa-o com um clique, e **Perfil → Conta → E-mails** tem o mesmo interruptor, para o poder voltar a ativar. Parar o e-mail nunca para as suas revisões.
 

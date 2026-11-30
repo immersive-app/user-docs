@@ -34,7 +34,7 @@ Com uma conta, as páginas de verbos fazem mais:
 ## Por onde começar
 
 1. Abra **Verbos** na navegação (ou visite a página inicial).
-2. Pesquise um verbo, ou percorra a lista; **Mostrar apenas verbos comuns** mantém-na curta.
+2. Pesquise um verbo, ou percorra a lista; **Mostrar apenas os verbos comuns** mantém-na curta.
 3. Abra um verbo: todos os tempos estão na página. Salte para um tempo com o menu de tempos, toque no altifalante para ouvir uma forma e abra uma forma para ler as suas frases de exemplo.
 
 Ver [Trabalhar com verbos](verbs/working-with-verbs.md).

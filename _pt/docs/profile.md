@@ -44,7 +44,7 @@ O Início só propõe o teste enquanto o seu nível não estiver indicado. Depoi
 O seu estudo, somado — apenas esforço, nunca julgamento:
 
 - **Esta semana** e **Desde o início**: sessões, tempo de estudo e revisões.
-- **Por área**: uma linha por área — os seus baralhos (cartões dominados, em aprendizagem, novos e pendentes), a sua gramática (nível de trabalho, notas começadas, notas fluentes e cartões a rever), os seus documentos, o seu vocabulário e a sua escrita avaliada. As linhas dos baralhos, da gramática, dos documentos e do vocabulário abrem a respetiva secção.
+- **Por área**: uma linha por área — os seus baralhos (cartões dominados, em aprendizagem, novos e pendentes), a sua gramática (nível de estudo, notas começadas, notas fluentes e cartões a rever), os seus documentos, o seu vocabulário e a sua escrita avaliada. As linhas dos baralhos, da gramática, dos documentos e do vocabulário abrem a respetiva secção.
 - Um **mapa de calor** dos últimos 12 meses: um quadrado por dia, mais escuro significa mais estudo, com o seu total de dias de estudo, a maior sequência e a sequência atual.
 - O **registo de estudo**: as suas sessões e revisões, dia a dia, filtrável por tipo de atividade, com um registo completo disponível.
 
