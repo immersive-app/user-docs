@@ -14,14 +14,14 @@ Com sessão iniciada, abra **Gramática** a partir da barra de navegação.
 
 ## A página Gramática
 
-Num telemóvel, a página Gramática mostra um nível de cada vez:
+Num telemóvel ou tablet, a página Gramática mostra um nível de cada vez:
 
 - Os níveis, de **A1** a **C1**, no topo; toque num para o ver.
 - Quanto já fez do nível («A1 · 12 de 40 praticadas») e **Hoje**: quantas notas praticou hoje, com sete pontos para os últimos sete dias, preenchidos nos dias em que praticou.
 - As notas do nível pela ordem do curso, cada uma com a sua área e o seu título na sua língua, e um círculo: enche-se à medida que pratica a nota, e aparece assim que a abre.
 - **Continuar**, no fundo, abre a nota por onde seguir: uma nota com exercícios por rever ou, se não houver, a nota seguinte que ainda não praticou. A lista abre-se nessa nota.
 
-Num ecrã mais largo (um tablet ou um computador):
+Num computador:
 
 - **Onde está**: «Comece em A2» até começar, depois «A trabalhar em B1», com um botão para **Rever** os cartões de gramática pendentes ou **Praticar** cartões novos. Ver [Prática de gramática](grammar/grammar-practice.md).
 - **Por nível e área**: uma linha por nível, de A1 a C1, com uma casa por área sombreada conforme o seu domínio, e quantos cartões estão pendentes.

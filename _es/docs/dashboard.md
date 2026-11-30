@@ -15,7 +15,7 @@ La primera vez que inicias sesión pasas por la comprobación de idiomas. Despu�
 
 ## Las pestañas
 
-En un ordenador o una tableta, las pestañas van en la parte superior de la página; en un teléfono, están en una barra de pestañas en la parte inferior, al alcance del pulgar:
+En un ordenador, las pestañas van en la parte superior de la página; en un teléfono o una tableta, están en una barra de pestañas en la parte inferior, al alcance del pulgar. En la app, en un iPad en horizontal o en un iPad grande, van en la parte superior:
 
 - **Mazos**: tus mazos, la Biblioteca de mazos y tu historial de repasos. Ver [Mazos y repasos](decks.md).
 - **Documentos**: los textos que estás leyendo o escribiendo, más la Biblioteca de documentos. Ver [Documentos](documents.md).

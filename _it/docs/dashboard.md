@@ -15,7 +15,7 @@ Il tuo primissimo accesso ti fa passare dal controllo delle lingue. Poi **Confer
 
 ## Le schede
 
-Su un computer o un tablet le schede corrono lungo la parte alta della pagina; su un telefono stanno in una barra di schede in fondo allo schermo, a portata di pollice:
+Su un computer le schede corrono lungo la parte alta della pagina; su un telefono o un tablet stanno in una barra di schede in fondo allo schermo, a portata di pollice. Nell'app, su un iPad in orizzontale o su un iPad più grande, corrono lungo la parte alta:
 
 - **Mazzi**: i tuoi mazzi, la Biblioteca dei mazzi e la tua cronologia dei ripassi. Vedi [Mazzi e ripassi](decks.md).
 - **Documenti**: i testi che stai leggendo o scrivendo, più la Biblioteca di documenti. Vedi [Documenti](documents.md).
