@@ -27,7 +27,7 @@ Plusieurs langues d'Immersive se parlent dans plus d'un pays, avec des mots et d
 
 La variété concerne la façon dont Immersive vous parle, pas la langue que vous apprenez.
 
-- **Les notes de grammaire** en portugais, et leurs traductions en portugais, sont écrites en portugais européen.
+- **Les fiches de grammaire** en portugais, et leurs traductions en portugais, sont écrites en portugais européen.
 - **Le reste du contenu** ne suit pas une seule variété. Les phrases d'exemple viennent de nombreux locuteurs, et les réponses du coach sont écrites à chaque fois, si bien que les unes comme les autres peuvent employer un mot ou une orthographe d'un autre pays. Elles restent correctes pour ce pays.
 
 ## Changer la langue de l'interface
@@ -36,4 +36,4 @@ Ouvrez **Profil → Compte → Langues** et choisissez votre **Langue d'affichag
 
 ## Un mot semble faux
 
-Si un mot de l'interface appartient à une autre variété, c'est une erreur, comme une traduction manquante. Signalez-le-nous avec le lien **Contact**, dans le pied de page des pages publiques d'Immersive. Pour une erreur dans une note de grammaire, utilisez **Quelque chose cloche ?** sur cette note.
+Si un mot de l'interface appartient à une autre variété, c'est une erreur, comme une traduction manquante. Signalez-le-nous avec le lien **Contact**, dans le pied de page des pages publiques d'Immersive. Pour une erreur dans une fiche de grammaire, utilisez **Quelque chose cloche ?** sur cette fiche.

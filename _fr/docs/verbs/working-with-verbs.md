@@ -32,7 +32,7 @@ Ouvrez un verbe pour voir sa page :
 - Une fois connecté, **Pour vous**, au-dessus des tableaux, montre jusqu'à trois phrases d'exemple à travailler : à un temps ou à une forme que vous oubliez dans vos révisions, ou dont la carte dans vos paquets est à revoir. Chacune nomme son temps : choisissez ce nom pour aller à son tableau. Quand il n'y a rien à travailler, la section n'apparaît pas.
 - Le **menu des temps** en haut du tableau liste tous les modes et tous les temps : choisissez-en un pour aller à son tableau. En faisant défiler, il indique le temps que vous regardez.
 - Une fois connecté, **Pronom** choisit comment les formes de la troisième personne sont affichées (masculin, féminin ou les deux). Immersive se souvient de votre choix.
-- Une fois connecté, **Grammaire** à côté du nom d'un temps ouvre la note de grammaire qui enseigne ce temps, quand il y en a une.
+- Une fois connecté, **Grammaire** à côté du nom d'un temps ouvre la fiche de grammaire qui enseigne ce temps, quand il y en a une.
 
 Le **haut-parleur** à côté d'une forme la fait entendre quand un enregistrement existe déjà ; la propre page de chaque forme peut la faire entendre.
 

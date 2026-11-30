@@ -27,7 +27,7 @@ features:
     ou écrivez les vôtres et recevez des corrections.
   link: "/fr/docs/documents/"
 - title: Grammaire
-  details: Des notes par niveau CECR avec exercices et entraînement, et la grammaire
+  details: Des fiches par niveau CECR avec exercices et entraînement, et la grammaire
     de la lecture.
   link: "/fr/docs/grammar/"
 - title: Verbes
@@ -35,7 +35,7 @@ features:
     les langues que vous connaissez.
   link: "/fr/docs/verbs/"
 - title: Coach
-  details: Posez des questions sur la carte, la note, le verbe, le mot ou le texte
+  details: Posez des questions sur la carte, la fiche, le verbe, le mot ou le texte
     que vous regardez, dans votre propre langue.
   link: "/fr/docs/coach/"
 - title: Profil et progression
@@ -77,7 +77,7 @@ L'inscription débloque les outils d'apprentissage :
 
 - **[Paquets et révisions](docs/decks.md)** : créez des paquets de verbes à partir des verbes et des temps que vous choisissez, et des paquets de vocabulaire à partir de vos propres mots et phrases, puis révisez-les en modes Lire, Écrire, Écouter et Parler, selon un calendrier qui s'adapte à votre mémoire.
 - **[Documents](docs/documents.md)** : apportez un texte (collez-le, importez un fichier ou photographiez une page) et lisez-le avec traduction au toucher, audio et aides à la lecture. Ou écrivez vos propres textes et obtenez corrections et réécritures.
-- **[Grammaire](docs/grammar.md)** : des notes par niveau CECR (A1 à C1) avec exercices, et des cartes d'entraînement qui reviennent en révision.
+- **[Grammaire](docs/grammar.md)** : des fiches par niveau CECR (A1 à C1) avec exercices, et des cartes d'entraînement qui reviennent en révision.
 - **[Verbes](docs/verbs.md)** : vos paquets et vos propres phrases sur chaque page de verbe, et des comparaisons entre les langues que vous connaissez.
 - **[Coach](docs/coach.md)** : posez des questions sur ce que vous regardez.
 - **[Vocabulaire](docs/vocabulary.md)** : les mots et les phrases que vous consultez, rassemblés pour vous ; les mots que vous touchez sont déjà des cartes d'un paquet.
@@ -106,12 +106,12 @@ Un bon premier quart d'heure :
 
 1. **Ouvrez votre premier paquet.** La page Paquets comprend une **Bibliothèque** de paquets prêts à l'emploi dans la langue que vous apprenez, comme les verbes essentiels, un paquet par temps. Copiez-en un dans Mes paquets avec **+** et commencez une révision. Voir [Réviser les cartes](docs/decks/reviewing-cards.md).
 2. **Lisez quelque chose à votre niveau.** Ouvrez Documents et choisissez un texte de la Bibliothèque, ou importez le vôtre. Touchez un mot ou une phrase pour voir sa traduction ; touchez à nouveau pour l'écouter. Voir [Lire des documents](docs/documents/reading-documents.md).
-3. **Lisez une note de grammaire.** Ouvrez Grammaire : elle vous suggère par où commencer. Voir [Grammaire](docs/grammar.md).
+3. **Lisez une fiche de grammaire.** Ouvrez Grammaire : elle vous suggère par où commencer. Voir [Grammaire](docs/grammar.md).
 
 À partir de là, Immersive garde la trace de ce que vous étudiez. Les cartes reviennent selon un calendrier réglé sur votre mémoire, les mots que vous consultez se rassemblent dans votre [Vocabulaire](docs/vocabulary.md), et votre [Profil](docs/profile.md) se remplit de preuves de ce que vous savez faire.
 
 ## Obtenir de l'aide
 
 - Interrogez le **[Coach](docs/coach.md)** sur tout ce que vous étudiez.
-- Vous avez trouvé une erreur dans une note de grammaire, une comparaison ou une correction ? Utilisez **Quelque chose cloche ?** sur cette page ; le signalement est envoyé avec le contenu concerné.
+- Vous avez trouvé une erreur dans une fiche de grammaire, une comparaison ou une correction ? Utilisez **Quelque chose cloche ?** sur cette page ; le signalement est envoyé avec le contenu concerné.
 - Le lien **Contact**, dans le pied de page des pages publiques d'Immersive (la page d'accueil, **À propos**, **FAQ**), ouvre un formulaire : votre nom, votre e-mail et votre message. L'équipe lit tout.
