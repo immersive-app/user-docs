@@ -15,7 +15,7 @@ Votre toute première connexion vous fait passer par la vérification des langue
 
 ## Les onglets
 
-Sur un ordinateur ou une tablette, les onglets s'alignent en haut de la page ; sur un téléphone, ils occupent une barre en bas de l'écran, à portée de pouce :
+Sur un ordinateur, les onglets s'alignent en haut de la page ; sur un téléphone ou une tablette, ils occupent une barre en bas de l'écran, à portée de pouce. Dans l'app, sur un iPad à l'horizontale ou sur un grand iPad, ils s'alignent en haut :
 
 - **Paquets** : vos paquets, la Bibliothèque de paquets et votre historique des révisions. Voir [Paquets et révisions](decks.md).
 - **Documents** : les textes que vous lisez ou écrivez, plus la Bibliothèque de documents. Voir [Documents](documents.md).

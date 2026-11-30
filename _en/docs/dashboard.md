@@ -14,7 +14,7 @@ Your very first sign-in takes you through the language check. **Confirm** then t
 
 ## The tabs
 
-On a computer or tablet, the tabs run along the top of the page; on a phone, they sit in a tab bar at the bottom, within reach of your thumb:
+On a computer, the tabs run along the top of the page; on a phone or a tablet, they sit in a tab bar at the bottom, within reach of your thumb. In the app on an iPad turned on its side, or on a larger iPad, they run along the top:
 
 - **Decks**: your decks, the deck Library, and your review history. See [Decks & Reviews](decks.md).
 - **Documents**: texts you are reading or writing, plus the document Library. See [Documents](documents.md).

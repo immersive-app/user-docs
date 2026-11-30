@@ -14,14 +14,14 @@ Obre **Gramàtica** des de la barra de navegació un cop hagis iniciat sessió.
 
 ## La pàgina de Gramàtica
 
-En un mòbil, la pàgina de Gramàtica mostra un nivell cada vegada:
+En un mòbil o una tauleta, la pàgina de Gramàtica mostra un nivell cada vegada:
 
 - Els nivells, de l'**A1** al **C1**, a dalt; toca'n un per veure'l.
 - Quant has fet del nivell («A1 · 12 de 40 practicades») i **Avui**: quantes notes has practicat avui, amb set punts per als últims set dies, plens els dies que has practicat.
 - Les notes del nivell en l'ordre del curs, cadascuna amb la seva àrea i el seu títol en la teva llengua, i un cercle: s'omple a mesura que practiques la nota, i apareix tan bon punt l'has oberta.
 - **Continua**, al peu, obre la nota per on seguir: una nota amb exercicis pendents de repàs o, si no, la nota següent que encara no has practicat. La llista s'obre en aquesta nota.
 
-En una pantalla més ampla (una tauleta o un ordinador):
+En un ordinador:
 
 - **On ets**: «Comença a A2» fins que comences, després «Treballant a B1», amb un botó: **Repassa** per a les targetes de gramàtica pendents, o **Practica** per començar-ne de noves. Vegeu [Pràctica de gramàtica](grammar/grammar-practice.md).
 - **Per nivell i àrea**: una fila per nivell, de l'A1 al C1, amb una casella per àrea ombrejada segons el teu domini, i quantes targetes són pendents.

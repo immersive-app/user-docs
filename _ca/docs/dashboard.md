@@ -15,7 +15,7 @@ El primer cop que inicies sessió, passes per la comprovació d'idiomes. Despré
 
 ## Les pestanyes
 
-En un ordinador o una tauleta, les pestanyes són a la part superior de la pàgina; en un mòbil, són en una barra de pestanyes a la part inferior, a l'abast del polze:
+En un ordinador, les pestanyes són a la part superior de la pàgina; en un mòbil o una tauleta, són en una barra de pestanyes a la part inferior, a l'abast del polze. A l'app, en un iPad en horitzontal o en un iPad gran, són a la part superior:
 
 - **Baralles**: les teves baralles, la Biblioteca de baralles i el teu historial de repassos. Vegeu [Baralles i repassos](decks.md).
 - **Documents**: els textos que estàs llegint o escrivint, més la Biblioteca de documents. Vegeu [Documents](documents.md).

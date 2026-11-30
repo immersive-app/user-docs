@@ -14,14 +14,14 @@ Una volta effettuato l'accesso, apri **Grammatica** dalla barra di navigazione.
 
 ## La pagina Grammatica
 
-Su un telefono, la pagina Grammatica mostra un livello alla volta:
+Su un telefono o un tablet, la pagina Grammatica mostra un livello alla volta:
 
 - I livelli, da **A1** a **C1**, in alto; toccane uno per vederlo.
 - A che punto sei nel livello («A1 · 12 su 40 esercitate») e **Oggi**: quante note hai esercitato oggi, con sette punti per gli ultimi sette giorni, pieni nei giorni in cui ti sei esercitato.
 - Le note del livello nell'ordine del corso, ciascuna con la sua area e il suo titolo nella tua lingua, e un cerchio: si riempie man mano che eserciti la nota, e compare appena l'hai aperta.
 - **Continua**, in fondo, apre la nota da cui riprendere: una nota con esercizi da ripassare, altrimenti la prossima nota che non hai ancora esercitato. L'elenco si apre su quella nota.
 
-Su uno schermo più largo (un tablet o un computer):
+Su un computer:
 
 - **A che punto sei**: «Inizia da A2» finché non cominci, poi «Stai lavorando su B1», con un pulsante per **Ripassa** le carte di grammatica da ripassare o **Esercitati** su quelle nuove. Vedi [Pratica di grammatica](grammar/grammar-practice.md).
 - **Per livello e area**: una riga per ogni livello, da A1 a C1, con una casella per ogni area colorata secondo la tua padronanza, e quante carte sono da ripassare.

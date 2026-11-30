@@ -14,14 +14,14 @@ Une fois connecté, ouvrez **Grammaire** depuis la barre de navigation.
 
 ## La page Grammaire
 
-Sur un téléphone, la page Grammaire montre un niveau à la fois :
+Sur un téléphone ou une tablette, la page Grammaire montre un niveau à la fois :
 
 - Les niveaux, **A1** à **C1**, en haut ; touchez-en un pour l'afficher.
 - Où vous en êtes dans le niveau (« A1 · 12 sur 40 pratiquées »), et **Aujourd'hui** : combien de notes vous avez pratiquées aujourd'hui, avec sept points pour les sept derniers jours, pleins les jours où vous avez pratiqué.
 - Les notes du niveau dans l'ordre du cours, chacune avec son domaine et son titre dans votre langue, et un cercle : il se remplit à mesure que vous pratiquez la note, et se dessine dès que vous l'avez ouverte.
 - **Continuer**, en bas, ouvre la note à reprendre : une note dont des exercices sont à revoir, sinon la prochaine note que vous n'avez pas encore pratiquée. La liste s'ouvre sur cette note.
 
-Sur un écran plus large (une tablette ou un ordinateur) :
+Sur un ordinateur :
 
 - **Où vous en êtes** : « Commencez au niveau A2 » tant que vous n'avez pas commencé, puis « Vous travaillez le niveau B1 », avec un bouton pour **Réviser** les cartes de grammaire à revoir ou **S'entraîner** sur de nouvelles. Voir [Pratique de grammaire](grammar/grammar-practice.md).
 - **Par niveau et domaine** : une ligne par niveau, de A1 à C1, avec une case par domaine teintée selon votre maîtrise, et le nombre de cartes à revoir.

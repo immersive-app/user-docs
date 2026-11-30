@@ -15,7 +15,7 @@ O seu primeiro início de sessão passa pela verificação das línguas. Depois,
 
 ## Os separadores
 
-Num computador ou tablet, os separadores correm ao longo do topo da página; num telemóvel, ficam numa barra na parte de baixo, ao alcance do polegar:
+Num computador, os separadores correm ao longo do topo da página; num telemóvel ou tablet, ficam numa barra na parte de baixo, ao alcance do polegar. Na app, num iPad na horizontal ou num iPad maior, correm ao longo do topo:
 
 - **Baralhos**: os seus baralhos, a Biblioteca de baralhos e o seu histórico de revisões. Ver [Baralhos e Revisões](decks.md).
 - **Documentos**: textos que está a ler ou a escrever, além da Biblioteca de documentos. Ver [Documentos](documents.md).
