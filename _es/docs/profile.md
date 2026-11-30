@@ -44,7 +44,7 @@ Inicio solo ofrece la prueba mientras no tengas un nivel indicado. Después, **C
 Tu estudio, sumado — solo esfuerzo, nunca juicio:
 
 - **Esta semana** y **Desde el principio**: sesiones, tiempo estudiado y repasos.
-- **Por área**: una fila por área — tus mazos (tarjetas dominadas, en aprendizaje, nuevas y pendientes), tu gramática (nivel de trabajo, notas empezadas, notas fluidas y tarjetas pendientes), tus documentos, tu vocabulario y tu escritura calificada. Las filas de mazos, gramática, documentos y vocabulario abren su sección.
+- **Por área**: una fila por área — tus mazos (tarjetas dominadas, en aprendizaje, nuevas y pendientes), tu gramática (nivel de práctica, notas empezadas, notas fluidas y tarjetas pendientes), tus documentos, tu vocabulario y tu escritura calificada. Las filas de mazos, gramática, documentos y vocabulario abren su sección.
 - Un **mapa de calor** de los últimos 12 meses: un cuadrado por día, más oscuro cuanto más estudio, con tu total de días de estudio, tu racha más larga y tu racha actual.
 - El **registro de estudio**: tus sesiones y repasos, día a día, que puedes filtrar por tipo de actividad, con un registro completo disponible.
 
