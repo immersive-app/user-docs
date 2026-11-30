@@ -19,10 +19,10 @@ Per tancar la sessió: obre la teva foto de perfil a la barra de navegació i tr
 
 ## No pots entrar?
 
-**No pots iniciar sessió?** a la pàgina d'inici de sessió ofereix tres maneres de tornar a entrar:
+**No pots entrar?** a la pàgina d'inici de sessió ofereix tres maneres de tornar a entrar:
 
 - **Has oblidat la contrasenya?** t'envia per correu un enllaç per triar una contrasenya nova. L'enllaç funciona durant sis hores.
-- **Desbloqueja el meu compte**: després de tres contrasenyes incorrectes seguides, el compte es bloqueja, i això t'envia per correu un enllaç de desbloqueig.
+- **Desbloquejar el meu compte**: després de tres contrasenyes incorrectes seguides, el compte es bloqueja, i això t'envia per correu un enllaç de desbloqueig.
 - **Torna a enviar la confirmació del compte**: per quan el correu de confirmació del registre s'ha perdut.
 
 ## Canviar la contrasenya
