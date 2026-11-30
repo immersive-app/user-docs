@@ -40,7 +40,7 @@ Une page de comparaison a trois parties :
 
 Plus bas, **Voir aussi** liste les comparaisons liées, et **Approfondir** renvoie aux notes de grammaire avec exercices qui enseignent la construction, dans la langue que vous apprenez et dans la vôtre.
 
-**Demander à propos de cette comparaison** ouvre le [Coach](../coach.md) avec la comparaison sous les yeux, et **Quelque chose cloche ?** envoie un signalement à l'équipe à son sujet. Quand vous arrivez depuis un document ou une révision, le lien en haut vous y ramène.
+**Poser une question sur cette comparaison** ouvre le [Coach](../coach.md) avec la comparaison sous les yeux, et **Quelque chose cloche ?** envoie un signalement à l'équipe à son sujet. Quand vous arrivez depuis un document ou une révision, le lien en haut vous y ramène.
 
 ## Dans vos lectures
 

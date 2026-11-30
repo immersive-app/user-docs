@@ -35,7 +35,7 @@ Votre photo de profil se trouve au bout de la barre de navigation. La sélection
 
 ## Le bouton du coach
 
-Un bouton rond en bas à droite de l'écran permet d'interroger le coach, dans un navigateur comme dans l'app iOS. Son nom, affiché quand vous le survolez sur un ordinateur, suit ce que vous regardez : **Demander au coach** en général, **Demander à propos de cette fiche** sur une note de grammaire, **Demander à propos de ce verbe** sur une page de verbe. Voir [Coach](coach.md).
+Un bouton rond en bas à droite de l'écran permet d'interroger le coach, dans un navigateur comme dans l'app iOS. Son nom, affiché quand vous le survolez sur un ordinateur, suit ce que vous regardez : **Demander au coach** en général, **Poser une question sur cette fiche** sur une note de grammaire, **Poser une question sur ce verbe** sur une page de verbe. Voir [Coach](coach.md).
 
 ## Pages en plein écran
 

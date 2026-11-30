@@ -14,11 +14,11 @@ Le coach répond aux questions sur ce que vous étudiez. Ouvrez-le depuis l'él�
 Un bouton rond du coach flotte en bas à droite de l'écran, dans un navigateur comme dans l'app iOS ; sur une note de grammaire, il se place juste au-dessus du bouton des réglages de la note (à côté sur un ordinateur). Le lecteur et les sessions de révision placent le leur. Le nom du bouton, qu'un ordinateur affiche quand vous le survolez et qu'un lecteur d'écran lit à voix haute, dit ce que le coach verra :
 
 - **Demander au coach** : une question générale, depuis n'importe quelle page (et, sur un ordinateur, depuis le haut de votre Profil).
-- **Demander à propos de cette carte** : en révision, une fois la réponse affichée ; en haut de la carte sur un téléphone, en bas à droite sur un écran plus large.
-- **Demander à propos de cette fiche**, ou **Demander à propos de cet exercice** sur un exercice : sur une note de grammaire. Sélectionner un passage d'une note propose de poser une question sur ce seul passage.
-- **Demander à propos de ce verbe** : sur une page de verbe ou une page de forme.
-- **Demander à propos de cette comparaison** : sur une comparaison de la grammaire de la lecture.
-- **Demander à propos de ce texte** : le bouton de chat en bas à droite du lecteur et de l'éditeur, et sur une page de correction.
+- **Poser une question sur cette carte** : en révision, une fois la réponse affichée ; en haut de la carte sur un téléphone, en bas à droite sur un écran plus large.
+- **Poser une question sur cette fiche**, ou **Poser une question sur cet exercice** sur un exercice : sur une note de grammaire. Sélectionner un passage d'une note propose de poser une question sur ce seul passage.
+- **Poser une question sur ce verbe** : sur une page de verbe ou une page de forme.
+- **Poser une question sur cette comparaison** : sur une comparaison de la grammaire de la lecture.
+- **Poser une question sur ce texte** : le bouton de chat en bas à droite du lecteur et de l'éditeur, et sur une page de correction.
 - **Poser une question** : dans le panneau **Plus** d'un mot ou d'une phrase, dans le lecteur.
 - **Demander à propos de cette correction** : sur chaque correction de votre écrit.
 
@@ -37,7 +37,7 @@ Si vous envoyez beaucoup de messages d'affilée, le coach vous demande de patien
 
 Sur une note de grammaire, le coach propose deux autres façons de commencer, au-dessus du champ de message :
 
-- **S'entraîner sur cette fiche**, ou **S'entraîner sur cet exercice** sur un exercice, ouvre un chat d'entraînement dans la langue que vous apprenez, qui vous fait employer la grammaire de la note. **Voir l'indice**, sous une réplique, en affiche l'indice.
+- **S'entraîner avec cette fiche**, ou **S'entraîner avec cet exercice** sur un exercice, ouvre un chat d'entraînement dans la langue que vous apprenez, qui vous fait employer la grammaire de la note. **Voir l'indice**, sous une réplique, en affiche l'indice.
 - **Parler de cette fiche** ouvre une conversation libre dans la langue que vous apprenez, guidée par la grammaire de la note. Chaque faute est corrigée sous votre message (**Correction :**).
 
 ## Vos chats

@@ -50,7 +50,7 @@ Un test compte jusqu'à dix questions, sur une seule page. Ce sont vos propres c
 
 Répondez à toutes les questions, puis choisissez **Tout vérifier**. La page affiche alors :
 
-- votre score (« 7 sur 10 justes ») et **Refaire un test**, qui tire un nouveau test ;
+- votre score (« Bonnes réponses : 7 sur 10 ») et **Refaire un test**, qui tire un nouveau test ;
 - **Par fiche** : chaque note sur laquelle portait le test, combien de ses questions vous avez réussies (« 1 sur 2 ») et votre maîtrise de cette note à présent ; le titre ouvre la note ;
 - chaque question avec la réponse que vous avez donnée : **Correct**, ou bien **Incorrect** ou **Sans réponse** avec la bonne réponse (« Réponse : … »).
 

@@ -44,7 +44,7 @@ L'Accueil ne propose le test que tant que votre niveau n'est pas indiqué. Ensui
 Vos études, additionnées — l'effort seulement, jamais le jugement :
 
 - **Cette semaine** et **Depuis le début** : sessions, temps d'étude et révisions.
-- **Par domaine** : une ligne par domaine — vos paquets (cartes maîtrisées, en apprentissage, nouvelles et à réviser), votre grammaire (niveau de travail, notes commencées, notes acquises et cartes à revoir), vos documents, votre vocabulaire et vos écrits notés. Les lignes des paquets, de la grammaire, des documents et du vocabulaire ouvrent leur section.
+- **Par domaine** : une ligne par domaine — vos paquets (cartes maîtrisées, en apprentissage, nouvelles et à réviser), votre grammaire (niveau en cours, notes commencées, notes acquises et cartes à revoir), vos documents, votre vocabulaire et vos écrits notés. Les lignes des paquets, de la grammaire, des documents et du vocabulaire ouvrent leur section.
 - Une **heatmap** des 12 derniers mois : un carré par jour, plus foncé signifie plus d'étude, avec votre total de jours d'étude, votre plus longue série et votre série en cours.
 - Le **journal d'étude** : vos sessions et vos révisions, jour par jour, filtrable par type d'activité, avec un journal complet disponible.
 

@@ -17,7 +17,7 @@ Une fois connecté, ouvrez **Grammaire** depuis la barre de navigation.
 Sur un téléphone, la page Grammaire montre un niveau à la fois :
 
 - Les niveaux, **A1** à **C1**, en haut ; touchez-en un pour l'afficher.
-- Où vous en êtes dans le niveau (« A1 · 12 sur 40 pratiquées »), et **Aujourd'hui** : combien de notes vous avez pratiquées aujourd'hui, avec sept points pour les sept derniers jours, pleins les jours où vous avez pratiqué.
+- Où vous en êtes dans le niveau (« A1 · fiches travaillées : 12 sur 40 »), et **Aujourd'hui** : combien de notes vous avez pratiquées aujourd'hui, avec sept points pour les sept derniers jours, pleins les jours où vous avez pratiqué.
 - Les notes du niveau dans l'ordre du cours, chacune avec son domaine et son titre dans votre langue, et un cercle : il se remplit à mesure que vous pratiquez la note, et se dessine dès que vous l'avez ouverte.
 - **Continuer**, en bas, ouvre la note à reprendre : une note dont des exercices sont à revoir, sinon la prochaine note que vous n'avez pas encore pratiquée. La liste s'ouvre sur cette note.
 
