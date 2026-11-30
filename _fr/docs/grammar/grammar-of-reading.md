@@ -38,9 +38,9 @@ Une page de comparaison a trois parties :
 2. **L'énoncé**, dans la langue que vous lisez le mieux. **Lire dans** le bascule dans n'importe laquelle des six ; votre choix est mémorisé.
 3. **Les exemples** : les mêmes phrases dans les six langues, une ligne par langue dans l'ordre du continuum roman (portugais, espagnol, catalan, italien, français, anglais). Un pointillé marque la langue qui diffère ; vos langues et celle que vous apprenez sont en encre pleine.
 
-Plus bas, **Voir aussi** liste les comparaisons liées, et **Approfondir** renvoie aux notes de grammaire avec exercices qui enseignent la construction, dans la langue que vous apprenez et dans la vôtre.
+Plus bas, **Voir aussi** liste les comparaisons liées, et **Approfondir** renvoie aux fiches de grammaire avec exercices qui enseignent la construction, dans la langue que vous apprenez et dans la vôtre.
 
-**Demander à propos de cette comparaison** ouvre le [Coach](../coach.md) avec la comparaison sous les yeux, et **Quelque chose cloche ?** envoie un signalement à l'équipe à son sujet. Quand vous arrivez depuis un document ou une révision, le lien en haut vous y ramène.
+**Poser une question sur cette comparaison** ouvre le [Coach](../coach.md) avec la comparaison sous les yeux, et **Quelque chose cloche ?** envoie un signalement à l'équipe à son sujet. Quand vous arrivez depuis un document ou une révision, le lien en haut vous y ramène.
 
 ## Dans vos lectures
 
@@ -53,5 +53,5 @@ Toutes les comparaisons publiées sont soulignées, y compris celles où une lan
 ## Pour aller plus loin
 
 - [Grammaire](../grammar.md)
-- [Lire les notes de grammaire](review-grammar.md)
+- [Lire les fiches de grammaire](review-grammar.md)
 - [Lire des documents](../documents/reading-documents.md)

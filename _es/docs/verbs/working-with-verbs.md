@@ -14,7 +14,7 @@ Cómo encontrar un verbo, leer su tabla de conjugación, escucharlo y usarlo a t
 
 1. Abre **Verbos** desde la navegación.
 2. Escribe al menos dos letras en el cuadro **Buscar verbos**: la lista muestra los verbos que empiezan por ellas. La búsqueda mira los verbos en sí, no sus traducciones.
-3. Marca **Mostrar solo verbos comunes** para limitar la lista a los verbos de alta frecuencia, un buen ajuste por defecto mientras estás empezando.
+3. Marca **Mostrar solo los verbos comunes** para limitar la lista a los verbos de alta frecuencia, un buen ajuste por defecto mientras estás empezando.
 4. Con la sesión iniciada, marca **Mostrar solo tus verbos** para listar solo los verbos que ya están en tus mazos.
 
 Cada verbo aparece por su infinitivo, con su traducción en tu idioma, primero los más frecuentes. Al desplazarte hacia abajo se cargan más verbos.

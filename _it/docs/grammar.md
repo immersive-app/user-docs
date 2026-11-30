@@ -17,7 +17,7 @@ Una volta effettuato l'accesso, apri **Grammatica** dalla barra di navigazione.
 Su un telefono o un tablet, la pagina Grammatica mostra un livello alla volta:
 
 - I livelli, da **A1** a **C1**, in alto; toccane uno per vederlo.
-- A che punto sei nel livello («A1 · 12 su 40 esercitate») e **Oggi**: quante note hai esercitato oggi, con sette punti per gli ultimi sette giorni, pieni nei giorni in cui ti sei esercitato.
+- A che punto sei nel livello («A1 · note studiate: 12 su 40») e **Oggi**: quante note hai esercitato oggi, con sette punti per gli ultimi sette giorni, pieni nei giorni in cui ti sei esercitato.
 - Le note del livello nell'ordine del corso, ciascuna con la sua area e il suo titolo nella tua lingua, e un cerchio: si riempie man mano che eserciti la nota, e compare appena l'hai aperta.
 - **Continua**, in fondo, apre la nota da cui riprendere: una nota con esercizi da ripassare, altrimenti la prossima nota che non hai ancora esercitato. L'elenco si apre su quella nota.
 

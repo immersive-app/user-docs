@@ -44,7 +44,7 @@ L'Inici només ofereix la prova mentre no tinguis el nivell indicat. Després, *
 El teu estudi, sumat — només esforç, mai judici:
 
 - **Aquesta setmana** i **Des del principi**: sessions, temps d'estudi i repassos.
-- **Per àrea**: una fila per àrea — les teves baralles (targetes dominades, en aprenentatge, noves i pendents), la teva gramàtica (nivell de treball, notes començades, notes fluides i targetes pendents), els teus documents, el teu vocabulari i la teva escriptura avaluada. Les files de baralles, gramàtica, documents i vocabulari obren la seva secció.
+- **Per àrea**: una fila per àrea — les teves baralles (targetes dominades, en aprenentatge, noves i pendents), la teva gramàtica (nivell actual, notes començades, notes fluides i targetes pendents), els teus documents, el teu vocabulari i la teva escriptura avaluada. Les files de baralles, gramàtica, documents i vocabulari obren la seva secció.
 - Un **mapa de calor** dels últims 12 mesos: un quadrat per dia, més fosc com més estudi, amb el teu total de dies d'estudi, la ratxa més llarga i la ratxa actual.
 - El **registre d'estudi**: les teves sessions i repassos, dia a dia, que pots filtrar per tipus d'activitat, amb un registre complet disponible.
 

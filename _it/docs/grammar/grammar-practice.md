@@ -50,7 +50,7 @@ Un test ha fino a dieci domande, tutte in una pagina. Sono le tue carte di gramm
 
 Rispondi a tutte, poi scegli **Verifica tutto**. La pagina mostra allora:
 
-- il tuo punteggio («7 su 10 corrette») e **Rifai il test**, che estrae un test nuovo;
+- il tuo punteggio («Corrette: 7 su 10») e **Rifai il test**, che estrae un test nuovo;
 - **Per nota**: ogni nota su cui verteva il test, quante delle sue domande hai azzeccato («1 su 2») e la tua padronanza di quella nota adesso; il titolo apre la nota;
 - ogni domanda con la risposta che hai dato: **Corretto**, oppure **Non corretto** o **Nessuna risposta** con la risposta giusta («Risposta: …»).
 

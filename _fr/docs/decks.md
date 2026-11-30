@@ -23,7 +23,7 @@ Immersive remplit aussi des paquets pour vous au fil de vos études. Ils apparai
 
 - **Mon vocabulaire** : une carte pour chaque mot que vous touchez en lisant, et pour chaque mot ou phrase que vous enregistrez. Voir [Vocabulaire](vocabulary.md).
 - **De la lecture (langue)** : une carte chaque fois que vous révélez un mot devinable dans le lecteur. Voir [Lire des documents](documents/reading-documents.md).
-- **Pratique de grammaire (langue)** : les cartes des notes de grammaire que vous pratiquez. Voir [Pratique de grammaire](grammar/grammar-practice.md).
+- **Pratique de grammaire (langue)** : les cartes des fiches de grammaire que vous pratiquez. Voir [Pratique de grammaire](grammar/grammar-practice.md).
 
 La Bibliothèque propose des paquets de verbes prêts à l'emploi, un par temps, et le paquet **Prononciation**. Voir [Gérer les paquets](decks/managing-decks.md#la-bibliothèque).
 

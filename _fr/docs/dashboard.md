@@ -19,7 +19,7 @@ Sur un ordinateur, les onglets s'alignent en haut de la page ; sur un téléph
 
 - **Paquets** : vos paquets, la Bibliothèque de paquets et votre historique des révisions. Voir [Paquets et révisions](decks.md).
 - **Documents** : les textes que vous lisez ou écrivez, plus la Bibliothèque de documents. Voir [Documents](documents.md).
-- **Grammaire** : des notes par niveau CECR, l'entraînement et la grammaire de la lecture. Voir [Grammaire](grammar.md).
+- **Grammaire** : des fiches par niveau CECR, l'entraînement et la grammaire de la lecture. Voir [Grammaire](grammar.md).
 - **Verbes** : tableaux de conjugaison, audio et phrases d'exemple. Voir [Verbes](verbs.md).
 - **Accueil** : votre Profil, ouvert sur son onglet Accueil, avec ce qu'il y a à faire et où vous en êtes ; ses autres onglets sont **Activité**, **Évaluer**, **Vocabulaire** et **Compte**. Voir [Profil et progression](profile.md).
 
@@ -35,7 +35,7 @@ Votre photo de profil se trouve au bout de la barre de navigation. La sélection
 
 ## Le bouton du coach
 
-Un bouton rond en bas à droite de l'écran permet d'interroger le coach, dans un navigateur comme dans l'app iOS. Son nom, affiché quand vous le survolez sur un ordinateur, suit ce que vous regardez : **Demander au coach** en général, **Demander à propos de cette fiche** sur une note de grammaire, **Demander à propos de ce verbe** sur une page de verbe. Voir [Coach](coach.md).
+Un bouton rond en bas à droite de l'écran permet d'interroger le coach, dans un navigateur comme dans l'app iOS. Son nom, affiché quand vous le survolez sur un ordinateur, suit ce que vous regardez : **Demander au coach** en général, **Poser une question sur cette fiche** sur une fiche de grammaire, **Poser une question sur ce verbe** sur une page de verbe. Voir [Coach](coach.md).
 
 ## Pages en plein écran
 

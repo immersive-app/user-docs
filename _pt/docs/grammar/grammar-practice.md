@@ -50,7 +50,7 @@ Um teste tem até dez perguntas, todas numa página. São os seus próprios cart
 
 Responda a todas e escolha **Verificar tudo**. A página mostra então:
 
-- a sua pontuação («7 de 10 certas») e **Repetir o teste**, que tira um teste novo;
+- a sua pontuação («Certas: 7 de 10») e **Repetir o teste**, que tira um teste novo;
 - **Por nota**: cada nota sobre a qual o teste perguntou, quantas das suas perguntas acertou («1 de 2») e o seu domínio dessa nota agora; o título abre a nota;
 - cada pergunta com a resposta que deu: **Correto**, ou então **Incorreto** ou **Sem resposta** com a resposta certa («Resposta: …»).
 

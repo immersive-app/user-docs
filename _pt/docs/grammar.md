@@ -17,7 +17,7 @@ Com sessão iniciada, abra **Gramática** a partir da barra de navegação.
 Num telemóvel ou tablet, a página Gramática mostra um nível de cada vez:
 
 - Os níveis, de **A1** a **C1**, no topo; toque num para o ver.
-- Quanto já fez do nível («A1 · 12 de 40 praticadas») e **Hoje**: quantas notas praticou hoje, com sete pontos para os últimos sete dias, preenchidos nos dias em que praticou.
+- Quanto já fez do nível («A1 · praticadas: 12 de 40») e **Hoje**: quantas notas praticou hoje, com sete pontos para os últimos sete dias, preenchidos nos dias em que praticou.
 - As notas do nível pela ordem do curso, cada uma com a sua área e o seu título na sua língua, e um círculo: enche-se à medida que pratica a nota, e aparece assim que a abre.
 - **Continuar**, no fundo, abre a nota por onde seguir: uma nota com exercícios por rever ou, se não houver, a nota seguinte que ainda não praticou. A lista abre-se nessa nota.
 

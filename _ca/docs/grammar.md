@@ -49,7 +49,7 @@ Si ja coneixes una o més de les sis llengües d'Immersive, Gramàtica també et
 
 Està desactivada fins que l'actives. A **Perfil → Compte**, sota **Idiomes**, marca **Fes servir les llengües que conec per explicar la que estic aprenent** i tria **Desa els idiomes**. A partir de llavors:
 
-- apareix una fila **Gramàtica de la lectura** («Què canvia quan llegeixes francès») al peu de la pàgina de Gramàtica, amb quantes comparacions difereixen de les teves llengües i quantes funcionen com elles;
+- apareix una fila **Gramàtica de la lectura** («Què canvia quan llegeixes francès») al peu de la pàgina de Gramàtica, amb quantes comparacions mostren diferències respecte de les teves llengües i quantes funcionen com elles;
 - les notes gramaticals que pertanyen a una comparació hi mostren una entrada sota **En les teves llengües**;
 - al lector, una frase que conté una d'aquestes construccions rep un **subratllat de punts** (vegeu [Llegir documents](documents/reading-documents.md#ajudes-de-lectura)).
 
