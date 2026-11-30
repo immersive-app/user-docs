@@ -33,7 +33,7 @@ Il test di livello trova il tuo livello nella lingua che stai imparando, così n
 - Parte da A1 e fa fino a cinque domande per livello, una alla volta, tratte dalle note di grammatica di quel livello. Sono le tue carte di grammatica, create in **Pratica di grammatica** come fa un test (vedi [Mettiti alla prova](grammar/grammar-practice.md#mettiti-alla-prova)): scegli un'opzione o scrivi la risposta, poi **Verifica**. **Salta** passa oltre una domanda che non sai.
 - Un livello è superato quando rispondi ad almeno tre delle sue domande e almeno tre risposte su cinque sono giuste. Allora comincia il livello successivo, fino a C1, quindi le domande diventano più difficili finché tieni il passo; un livello non superato chiude il test. Al massimo sono 25 domande.
 - **Termina il test** lo chiude quando hai raggiunto il tuo livello.
-- Ogni risposta viene salvata subito, come un ripasso della carta di quella domanda, quindi puoi fermarti e tornare: la Home ti propone **Riprendi il test**.
+- Ogni risposta conta come un ripasso della carta corrispondente e viene salvata subito. Puoi interrompere il test e riprenderlo più tardi: la Home ti propone **Riprendi il test**.
 
 Il risultato, **Il tuo livello**, mostra il livello in cui vieni collocato: l'ultimo livello superato salendo da A1, oppure A1 se non ne hai superato nessuno. Viene salvato subito come tuo livello in quella lingua, da cui partono la Home e la pagina Grammatica. **Per livello** elenca ogni livello affrontato, con quante risposte giuste e quante date, **Superato** o **Non ancora**. Ogni domanda a cui hai risposto ora è una carta nei tuoi mazzi e torna da ripassare come le altre.
 
@@ -44,7 +44,7 @@ La Home propone il test solo finché il tuo livello non è impostato. Dopo, **Ca
 Il tuo studio, sommato — solo impegno, mai giudizio:
 
 - **Questa settimana** e **Da sempre**: sessioni, tempo di studio e ripassi.
-- **Per area**: una riga per ogni ambito — i tuoi mazzi (carte padroneggiate, in apprendimento, nuove e da ripassare), la tua grammatica (livello di lavoro, note iniziate, note fluenti e carte da ripassare), i tuoi documenti, il tuo vocabolario e i tuoi testi valutati. Le righe di mazzi, grammatica, documenti e vocabolario aprono la loro sezione.
+- **Per area**: una riga per ogni ambito — i tuoi mazzi (carte padroneggiate, in apprendimento, nuove e da ripassare), la tua grammatica (livello di studio, note iniziate, note fluenti e carte da ripassare), i tuoi documenti, il tuo vocabolario e i tuoi testi valutati. Le righe di mazzi, grammatica, documenti e vocabolario aprono la loro sezione.
 - Una **heatmap** degli ultimi 12 mesi: un quadratino per giorno, più scuro significa più studio, con il totale dei giorni di studio, la serie più lunga e quella attuale.
 - Il **registro di studio**: le tue sessioni e i tuoi ripassi, giorno per giorno, filtrabili per tipo di attività, con un registro completo disponibile.
 
