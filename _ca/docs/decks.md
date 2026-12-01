@@ -46,7 +46,8 @@ En obrir **Baralles** hi veus:
 Si també fas servir Anki:
 
 - **Exportar a Anki**, a la pàgina d'una baralla i en un ordinador, prepara un fitxer d'Anki (.apkg) amb tota la baralla i te l'envia per correu. Funciona per a baralles de verbs i de vocabulari, teves o de la Biblioteca. Vegeu [Gestionar baralles](decks/managing-decks.md#exportar-a-anki).
-- La pàgina d'**Anki** (enllaçada al peu de les pàgines públiques d'Immersive) explica l'exportació, amb **Anar a les meves baralles** quan tens la sessió iniciada. Quan hi ha baralles ja fetes, les llista a **Baralles gratuïtes per descarregar**: amb la sessió iniciada, les descarregues directament; sense compte, introdueixes la teva adreça de correu per descarregar-les, i Immersive també t'envia el seu curs gratuït del Mètode Pont per correu, cinc lliçons breus, del qual et pots donar de baixa en qualsevol moment. El curs s'atura quan crees un compte amb aquesta adreça.
+- La pàgina d'**Anki** (enllaçada al peu de les pàgines públiques d'Immersive) explica l'exportació, amb **Anar a les meves baralles** quan tens la sessió iniciada. Quan hi ha baralles ja fetes, les llista a **Baralles gratuïtes per descarregar**. Amb la sessió iniciada, les baixes directament, cada vegada. Si no la tens iniciada, escriu la teva adreça de correu i tria **Envia'm un enllaç d'inici de sessió**: l'enllaç t'inicia la sessió, o et crea el compte si no en tens, i et torna a la baralla. No cal contrasenya. L'enllaç funciona una sola vegada, durant 30 minuts, i no s'envia res més: ni cursos ni butlletins.
+- Les targetes d'una baralla de verbs enllacen amb la nota de gramàtica del seu temps verbal (**Gramàtica: …**, amb la indicació *cal iniciar la sessió*). Les targetes funcionen sense ella. Per llegir la nota cal un compte, i el mateix inici de sessió per correu t'hi porta.
 
 ## En aquesta secció
 

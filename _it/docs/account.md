@@ -38,6 +38,7 @@ Dopo aver effettuato l'accesso, **Invita un amico** nel piè di pagina delle pag
 - **Email dell'account**: conferma dell'indirizzo, reimpostazione della password, sblocco dell'account.
 - **L'email quotidiana di ripasso**, quando i tuoi mazzi hanno carte in attesa; disattivala o riattivala in **Profilo → Account → Email**. Vedi [Navigazione](dashboard.md#lemail-quotidiana-di-ripasso).
 - **Le esportazioni Anki** che richiedi, con il file del mazzo allegato. Vedi [Gestire i mazzi](decks/managing-decks.md#esportare-in-anki).
+- **I link di accesso** che richiedi nella pagina Anki, per scaricare un mazzo o leggere la nota di grammatica di una delle sue carte.
 - **I tuoi dati personali**, quando li richiedi (vedi sotto).
 
 ## I tuoi dati

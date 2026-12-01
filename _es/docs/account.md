@@ -38,6 +38,7 @@ Con la sesión iniciada, **Invitar a un amigo**, en el pie de las páginas públ
 - **Correos de la cuenta**: confirmar tu dirección, restablecer tu contraseña, desbloquear tu cuenta.
 - **El correo diario de repaso**, cuando tus mazos tienen tarjetas esperando; desactívalo o actívalo en **Perfil → Cuenta → Correos**. Ver [Navegación](dashboard.md#el-correo-diario-de-repaso).
 - **Las exportaciones a Anki** que pidas, con el archivo del mazo adjunto. Ver [Gestionar mazos](decks/managing-decks.md#exportar-a-anki).
+- **Los enlaces de inicio de sesión** que pidas en la página Anki, para descargar un mazo o leer la nota de gramática de una de sus tarjetas.
 - **Tus datos personales**, cuando los pidas (abajo).
 
 ## Tus datos

@@ -46,7 +46,8 @@ Ao abrir **Baralhos** vê:
 Se também usa o Anki:
 
 - **Exportar para Anki**, na página de um baralho e num computador, prepara um ficheiro Anki (.apkg) com todo o baralho e envia-lho por e-mail. Funciona para baralhos de verbos e de vocabulário, seus ou da Biblioteca. Ver [Gerir baralhos](decks/managing-decks.md#exportar-para-o-anki).
-- A página **Baralhos Anki** (com ligação no rodapé das páginas públicas do Immersive) explica a exportação, com **Ir para os meus baralhos** quando tem sessão iniciada. Quando há baralhos prontos, lista-os em **Baralhos gratuitos para descarregar**: com sessão iniciada, descarrega diretamente; sem conta, introduz o seu endereço de e-mail para descarregar, e o Immersive envia-lhe também o seu curso gratuito do Método Ponte por e-mail, cinco lições curtas, que pode cancelar a qualquer momento. O curso termina quando cria uma conta com esse endereço.
+- A página **Baralhos Anki** (com ligação no rodapé das páginas públicas do Immersive) explica a exportação, com **Ir para os meus baralhos** quando tem sessão iniciada. Quando há baralhos prontos, lista-os em **Baralhos gratuitos para descarregar**. Com sessão iniciada, descarrega diretamente, sempre. Sem sessão iniciada, introduza o seu endereço de e-mail e escolha **Enviar-me uma ligação de início de sessão**: a ligação inicia a sua sessão, ou cria a sua conta se não tiver uma, e leva de volta ao baralho. Não precisa de palavra-passe. A ligação funciona uma só vez, durante 30 minutos, e não é enviado mais nada: nem cursos nem newsletter.
+- Os cartões de um baralho de verbos têm uma ligação para a nota de gramática do seu tempo verbal (**Gramática: …**, com a indicação *requer início de sessão*). Os cartões funcionam sem ela. Ler a nota exige uma conta, e o mesmo início de sessão por e-mail leva até ela.
 
 ## Nesta secção
 

@@ -38,6 +38,7 @@ Com sessão iniciada, **Convidar um amigo**, no rodapé das páginas públicas d
 - **E-mails da conta**: confirmar o seu endereço, redefinir a palavra-passe, desbloquear a conta.
 - **O e-mail diário de revisão**, quando os seus baralhos têm cartões à espera; desative-o ou ative-o em **Perfil → Conta → E-mails**. Ver [Navegação](dashboard.md#o-e-mail-diário-de-revisão).
 - **Exportações para o Anki** que pedir, com o ficheiro do baralho em anexo. Ver [Gerir baralhos](decks/managing-decks.md#exportar-para-o-anki).
+- **As ligações de início de sessão** que pedir na página Baralhos Anki, para descarregar um baralho ou ler a nota de gramática de um dos seus cartões.
 - **Os seus dados pessoais**, quando os pedir (abaixo).
 
 ## Os seus dados

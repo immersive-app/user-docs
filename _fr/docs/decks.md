@@ -46,7 +46,8 @@ Ouvrir **Paquets** affiche :
 Si vous utilisez aussi Anki :
 
 - **Exporter vers Anki**, sur la page d'un paquet et sur un ordinateur, prépare un fichier Anki (.apkg) de tout le paquet et vous l'envoie par e-mail. Cela fonctionne pour les paquets de verbes comme pour les paquets de vocabulaire, les vôtres ou ceux de la Bibliothèque. Voir [Gérer les paquets](decks/managing-decks.md#exporter-vers-anki).
-- La page **Anki** (en lien dans le pied de page des pages publiques d'Immersive) explique l'export, avec **Voir mes paquets** quand vous êtes connecté. Quand des paquets prêts à l'emploi sont disponibles, elle les liste sous **Paquets gratuits à télécharger** : connecté, vous téléchargez directement ; sans compte, vous saisissez votre adresse e-mail pour télécharger, et Immersive vous envoie aussi son cours gratuit par e-mail sur la Méthode des Ponts, cinq courtes leçons, dont vous pouvez vous désabonner à tout moment. Le cours s'arrête dès que vous créez un compte avec cette adresse.
+- La page **Anki** (en lien dans le pied de page des pages publiques d'Immersive) explique l'export, avec **Voir mes paquets** quand vous êtes connecté. Quand des paquets prêts à l'emploi sont disponibles, elle les liste sous **Paquets gratuits à télécharger**. Connecté, vous téléchargez directement, à chaque fois. Sinon, saisissez votre adresse e-mail et choisissez **M'envoyer un lien de connexion** : le lien vous connecte, ou crée votre compte si vous n'en avez pas, et vous ramène au paquet. Aucun mot de passe n'est nécessaire. Le lien ne fonctionne qu'une fois, pendant 30 minutes, et rien d'autre n'est envoyé : ni cours, ni lettre d'information.
+- Les cartes d'un paquet de verbes mènent à la fiche de grammaire de leur temps (**Grammaire : …**, avec la mention *connexion requise*). Les cartes fonctionnent sans elle. Lire la fiche demande un compte, et la même connexion par e-mail vous y mène.
 
 ## Dans cette section
 

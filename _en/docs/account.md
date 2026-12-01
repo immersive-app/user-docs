@@ -37,6 +37,7 @@ Signed in, **Invite a friend** in the footer of Immersive's public pages sends a
 - **Account emails**: confirming your address, resetting your password, unlocking your account.
 - **The daily review email**, when your decks have cards waiting; turn it off or on in **Profile → Account → Emails**. See [Navigation](dashboard.md#the-daily-review-email).
 - **Anki exports** you ask for, with the deck file attached. See [Managing decks](decks/managing-decks.md#exporting-to-anki).
+- **Sign-in links** you ask for on the Anki page, to download a deck or read a grammar note from one of its cards.
 - **Your personal data**, when you ask for it (below).
 
 ## Your data
