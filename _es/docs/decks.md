@@ -46,7 +46,8 @@ Al abrir **Mazos** verás:
 Si también usas Anki:
 
 - **Exportar a Anki**, en la página de un mazo y en un ordenador, prepara un archivo de Anki (.apkg) con todo el mazo y te lo envía por correo. Sirve para mazos de verbos y de vocabulario, tuyos o de la Biblioteca. Ver [Gestionar mazos](decks/managing-decks.md#exportar-a-anki).
-- La página **Anki** (enlazada en el pie de las páginas públicas de Immersive) explica la exportación, con **Ir a mis mazos** cuando tienes la sesión iniciada. Cuando hay mazos listos para usar, los muestra en **Mazos gratuitos para descargar**: con la sesión iniciada, descargas directamente; sin cuenta, introduces tu dirección de correo para descargar, e Immersive te envía también su curso gratuito del Método Puente por correo, cinco lecciones breves, del que puedes darte de baja en cualquier momento. El curso se detiene cuando creas una cuenta con esa dirección.
+- La página **Anki** (enlazada en el pie de las páginas públicas de Immersive) explica la exportación, con **Ir a mis mazos** cuando tienes la sesión iniciada. Cuando hay mazos listos para usar, los muestra en **Mazos gratuitos para descargar**. Con la sesión iniciada, descargas directamente, siempre. Si no la tienes iniciada, introduce tu dirección de correo y elige **Envíame un enlace de inicio de sesión**: el enlace inicia tu sesión, o crea tu cuenta si no tienes, y te devuelve al mazo. No necesitas contraseña. El enlace funciona una sola vez, durante 30 minutos, y no se envía nada más: ni cursos ni boletines.
+- Las tarjetas de un mazo de verbos enlazan con la nota de gramática de su tiempo verbal (**Gramática: …**, con la indicación *requiere iniciar sesión*). Las tarjetas funcionan sin ella. Para leer la nota necesitas una cuenta, y el mismo inicio de sesión por correo te lleva a ella.
 
 ## En esta sección
 

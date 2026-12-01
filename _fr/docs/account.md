@@ -38,6 +38,7 @@ Une fois connecté, **Inviter un ami**, dans le pied de page des pages publiques
 - **Les e-mails du compte** : confirmer votre adresse, réinitialiser votre mot de passe, débloquer votre compte.
 - **L'e-mail quotidien de révision**, quand vos paquets ont des cartes en attente ; désactivez-le ou réactivez-le dans **Profil → Compte → E-mails**. Voir [Navigation](dashboard.md#le-mail-quotidien-de-révision).
 - **Les exports Anki** que vous demandez, avec le fichier du paquet en pièce jointe. Voir [Gérer les paquets](decks/managing-decks.md#exporter-vers-anki).
+- **Les liens de connexion** que vous demandez sur la page Anki, pour télécharger un paquet ou lire la fiche de grammaire d'une de ses cartes.
 - **Vos données personnelles**, quand vous les demandez (plus bas).
 
 ## Vos données

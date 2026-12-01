@@ -38,6 +38,7 @@ Amb la sessió iniciada, **Convida un amic** al peu de les pàgines públiques d
 - **Correus del compte**: confirmar l'adreça, restablir la contrasenya, desbloquejar el compte.
 - **El correu diari de repàs**, quan les teves baralles tenen targetes esperant; desactiva'l o activa'l a **Perfil → Compte → Correus**. Vegeu [Navegació](dashboard.md#el-correu-diari-de-repàs).
 - Les **exportacions a Anki** que demanes, amb el fitxer de la baralla adjunt. Vegeu [Gestionar baralles](decks/managing-decks.md#exportar-a-anki).
+- **Els enllaços d'inici de sessió** que demanes a la pàgina d'Anki, per baixar una baralla o llegir la nota de gramàtica d'una de les seves targetes.
 - **Les teves dades personals**, quan les demanes (a sota).
 
 ## Les teves dades

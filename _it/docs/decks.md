@@ -46,7 +46,8 @@ Aprendo **Mazzi** trovi:
 Se usi anche Anki:
 
 - **Esporta in Anki**, nella pagina di un mazzo e su un computer, prepara un file Anki (.apkg) con tutto il mazzo e te lo invia per email. Funziona per i mazzi di verbi e per quelli di vocabolario, tuoi o della Biblioteca. Vedi [Gestire i mazzi](decks/managing-decks.md#esportare-in-anki).
-- La pagina **Anki** (collegata nel piè di pagina delle pagine pubbliche di Immersive) spiega l'esportazione, con **Vai ai miei mazzi** se hai effettuato l'accesso. Quando ci sono mazzi pronti, li elenca sotto **Mazzi gratuiti da scaricare**: se hai effettuato l'accesso, scarichi direttamente; senza un account, inserisci il tuo indirizzo email per scaricare, e Immersive ti invia anche il suo corso gratuito del Metodo Ponte via email, cinque brevi lezioni, da cui puoi disiscriverti in qualsiasi momento. Il corso si interrompe quando crei un account con quell'indirizzo.
+- La pagina **Anki** (collegata nel piè di pagina delle pagine pubbliche di Immersive) spiega l'esportazione, con **Vai ai miei mazzi** se hai effettuato l'accesso. Quando ci sono mazzi pronti, li elenca sotto **Mazzi gratuiti da scaricare**. Se hai effettuato l'accesso, scarichi direttamente, ogni volta. Altrimenti, inserisci il tuo indirizzo email e scegli **Inviami un link di accesso**: il link ti fa accedere, o crea il tuo account se non ne hai uno, e ti riporta al mazzo. Non serve nessuna password. Il link funziona una sola volta, per 30 minuti, e non viene inviato nient'altro: né corsi né newsletter.
+- Le carte di un mazzo di verbi rimandano alla nota di grammatica del loro tempo (**Grammatica: …**, con la dicitura *accesso richiesto*). Le carte funzionano anche senza. Per leggere la nota serve un account, e lo stesso accesso via email ti ci porta.
 
 ## In questa sezione
 

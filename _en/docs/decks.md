@@ -45,7 +45,8 @@ Opening **Decks** shows:
 If you also use Anki:
 
 - **Export to Anki** on a deck's page, on a computer, prepares an Anki file (.apkg) of the whole deck and emails it to you. It works for verb decks and vocabulary decks, yours or one from the Library. See [Managing decks](decks/managing-decks.md#exporting-to-anki).
-- The **Anki** page (linked in the footer of Immersive's public pages) explains the export, with **Go to my decks** when you are signed in. When ready-made decks are available, it lists them under **Free decks to download**: signed in, you download directly; without an account, you enter your email address to download, and Immersive also sends you its free Bridge Method email course, five short lessons, which you can unsubscribe from at any time. The course stops when you create an account with that address.
+- The **Anki** page (linked in the footer of Immersive's public pages) explains the export, with **Go to my decks** when you are signed in. When ready-made decks are available, it lists them under **Free decks to download**. Signed in, you download directly, every time. If you are not signed in, enter your email address and choose **Email me a sign-in link**: the link signs you in, or creates your account if you have none, and takes you back to the deck. No password is needed. The link works once, within 30 minutes, and nothing else is sent: no course and no newsletter.
+- The cards of a verb deck link to the grammar note on their tense (**Grammar: …**, marked *sign-in required*). The cards work without it. Reading the note needs an account, and the same email sign-in takes you to it.
 
 ## In this section
 
