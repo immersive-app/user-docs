@@ -1,6 +1,6 @@
 ---
 title: Profile & Progress
-description: Home, your study plan with what to do next, and the pages behind its menu: Progress, Vocabulary, Activity, Evaluate, and Account.
+description: "Home, your study plan with what to do next, and the pages behind its menu: Progress, Vocabulary, Activity, Evaluate, and Account."
 nav_order: 9
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Perfil i progrés
-description: L'Inici, el teu pla d'estudi amb el que cal fer ara, i les pàgines del seu menú: Progrés, Vocabulari, Activitat, Avaluar i Compte.
+description: "L'Inici, el teu pla d'estudi amb el que cal fer ara, i les pàgines del seu menú: Progrés, Vocabulari, Activitat, Avaluar i Compte."
 nav_order: 9
 lang: ca
 ---

@@ -1,6 +1,6 @@
 ---
 title: Perfil y progreso
-description: Inicio, tu plan de estudio con lo siguiente que hacer, y las páginas de su menú: Progreso, Vocabulario, Actividad, Evaluar y Cuenta.
+description: "Inicio, tu plan de estudio con lo siguiente que hacer, y las páginas de su menú: Progreso, Vocabulario, Actividad, Evaluar y Cuenta."
 nav_order: 9
 lang: es
 ---

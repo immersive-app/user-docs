@@ -1,6 +1,6 @@
 ---
 title: Profil et progression
-description: L'accueil, votre plan d'étude avec ce qu'il y a à faire, et les pages de son menu : Progression, Vocabulaire, Activité, Évaluer et Compte.
+description: "L'accueil, votre plan d'étude avec ce qu'il y a à faire, et les pages de son menu : Progression, Vocabulaire, Activité, Évaluer et Compte."
 nav_order: 9
 lang: fr
 ---

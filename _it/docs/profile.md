@@ -1,6 +1,6 @@
 ---
 title: Profilo e progressi
-description: La Home, il tuo piano di studio con la prossima cosa da fare, e le pagine del suo menu: Progressi, Vocabolario, Attività, Valutare e Account.
+description: "La Home, il tuo piano di studio con la prossima cosa da fare, e le pagine del suo menu: Progressi, Vocabolario, Attività, Valutare e Account."
 nav_order: 9
 lang: it
 ---
