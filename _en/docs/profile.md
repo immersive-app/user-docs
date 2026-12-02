@@ -1,33 +1,33 @@
 ---
 title: Profile & Progress
-description: Home, with what to do next, where you stand, and the level test, then your activity, evaluations, vocabulary, and account settings.
+description: "Home, your study plan with what to do next, and the pages behind its menu: Progress, Vocabulary, Activity, Evaluate, and Account."
 nav_order: 9
 ---
 
 # Profile & Progress
 
-Your Profile is the command centre for everything about you as a learner: what to do next, where you stand, what you have done, the words you have collected, and your account itself. Open it with **Home**, the last tab of the navigation, which opens on its Home tab. The tabs are **Home**, **Activity**, **Evaluate**, **Vocabulary**, and **Account**.
+Home is where you start: your study plan, with the one thing to do now. Everything else about you as a learner sits behind it: **Progress**, **Vocabulary**, **Activity**, **Evaluate**, and **Account**. On a phone, open them from **More** (⋯) at the top of Home; on a computer, from the menu behind your profile picture. Each page has a way back to Home.
 
 ---
 
 ## Home
 
-Home puts the one thing to do now at the top, then what is waiting, then where you stand.
+Home is your study plan, with the one thing to do now.
 
-- **At the top**, the next step. With cards due in your decks, it counts them ("3 cards are due"), names the deck with the most, and offers **Start review**. With nothing due, it says **All caught up**, and **Continue** opens the grammar note to carry on with; while you are new, it says "Start at B1" ("Start from A1" until you set a level), and **Start** opens the first note. Due grammar exercises are not counted here: **Continue** leads to the note they are on. Under it, your level ("Level **B1**, set by you"), with **Change**.
-- **Set your level**, until you have one: tap the level that sounds like you, or **Take the level test** where the language has one (see [Level test](#level-test)). A test left unfinished is offered again, with **Resume the test**.
-- **Reading**: the book or text you are reading (**Continue reading**), and the next Library text at your level, with **Start**. With neither, **Browse** leads to the Library.
-- **Grammar by level**: each level with your mastery and its due grammar cards, and each of its areas shaded by your mastery. On a phone, tap a level to show its areas, with **Open B1** and **Test yourself on B1**; on a wider screen, the areas are all shown, and the button with a tick beside a level's mastery is its quiz (see [Test yourself](grammar/grammar-practice.md#test-yourself)).
-- **Decks due**: up to five decks with cards due, most first, and **All decks**. With none due, it says **Nothing due in your decks**; with no deck yet, **Start with a ready-made deck** leads to the Library.
-- **This week**, once you have cards, documents, or vocabulary: the days you studied in the last seven, and the week's sessions, time studied, and reviews. A count, never a streak: a day off loses nothing.
+- **At the top**, the language you are learning and your level (**Set level** until you choose one): tap it to change your level. Beside it, how many cards are due in your decks.
+- **One main button.** With cards due in your decks, **Review 3 due** opens the deck with the most. With nothing due, **Continue** opens the grammar note to carry on with (**Start** while you are new). Due grammar exercises are not counted here: **Continue** leads to the note they are on. A level test left unfinished takes the button's place, with **Resume the test**.
+- **Continue reading**, only while you are reading a book or a text: one row that opens it where you are.
+- **First steps**, in your first days, above the plan.
+- **Your plan**: the ten grammar notes most worth studying next, with **Practise your plan**. See [Your plan](grammar.md#your-plan).
+- **Grammar by level**: one line from A1 to C1, each level with a circle that fills as your mastery grows. It opens the grammar map on the Grammar page.
 
-**Where you stand**, likewise once you have begun. Immersive tracks **comprehension** and **production** separately, because understanding legitimately runs ahead of speaking and writing — that gap is the method working, not a problem. **Comprehension** shows the level you gave yourself, with the evidence gathering under it for Reading and Listening. **Production** shows the middle grade of your corrected writing, with the evidence for Writing and Speaking (graded writing, evaluations from classmates).
+On a computer, Home is two columns: the plan on the left; the main button, Continue reading, and Grammar by level on the right.
 
-**Languages.** The language you are learning first, with its level (**Level not set** until you choose one), then the languages you speak, with **Edit** to change them. Comparisons and hints use these.
+In the iOS app, **Scan** at the top of Home opens the camera's actions: **Scan a page** (into a new text), **Scan a classmate's code**, and **Show my code** (see [Evaluate](#evaluate)).
 
 ### Level test
 
-The level test finds your level in the language you are learning, so you do not have to guess it. It is offered where that language's grammar notes have exercises enough: on Home, under **Set your level**, until you have a level, and on the language grid of your first sign-in (**Not sure of your level? Take the level test**).
+The level test finds your level in the language you are learning, so you do not have to guess it. It is offered where that language's grammar notes have exercises enough: in **First steps** on Home, until you have a level, and on the language grid of your first sign-in (**Not sure of your level? Take the level test**).
 
 - It starts at A1 and asks up to five questions a level, one at a time, from that level's grammar notes. They are your own grammar cards, made in **Grammar practice** as a quiz makes them (see [Test yourself](grammar/grammar-practice.md#test-yourself)): pick an option or type the answer, then **Check**. **Skip** passes over a question you do not know.
 - A level is passed when you answer at least three of its questions and at least three in five of your answers are right. Then the next level starts, up to C1, so the questions get harder while you keep up; a level not passed ends the test. At most it asks 25 questions.
@@ -36,7 +36,17 @@ The level test finds your level in the language you are learning, so you do not 
 
 The result, **Your level**, shows the level you are placed at: the last level you passed, counting up from A1, or A1 if you passed none. It is saved straight away as your level in that language, which Home and the Grammar page start from. **By level** lists each level asked, with how many you got right and how many you answered, **Passed** or **Not yet**. Every question you answered is now a card in your decks and comes back for review like any other.
 
-Home offers the test only while your level is not set. Once it is, **Change** beside your level sets another one by hand.
+Once your level is set, the language and level at the top of Home open a dialog to change it by hand.
+
+## Progress
+
+What you have done and where you stand:
+
+- **This week**, once you have cards, documents, or vocabulary: the days you studied in the last seven, and the week's sessions, time studied, and reviews. A count, never a streak: a day off loses nothing.
+
+**Where you stand**, likewise once you have begun. Immersive tracks **comprehension** and **production** separately, because understanding legitimately runs ahead of speaking and writing — that gap is the method working, not a problem. **Comprehension** shows the level you gave yourself, with the evidence gathering under it for Reading and Listening. **Production** shows the middle grade of your corrected writing, with the evidence for Writing and Speaking (graded writing, evaluations from classmates).
+
+**Languages.** The language you are learning first, with its level (**Level not set** until you choose one), then the languages you speak, with **Edit** to change them. Comparisons and hints use these.
 
 ## Activity
 
@@ -54,13 +64,15 @@ After studying with a classmate, you can trade quick evaluations — one overall
 - **Show my code** shows your code as a QR code, with the code itself underneath. Your classmate scans the QR code with their phone's camera, or types the code. Codes last 10 minutes and work once.
 - To evaluate a classmate, scan the QR code on their screen with your phone's camera, or choose **Enter a code** and type it. Then pick an impression, add a sentence if you like, and send.
 
-Evaluations you give and receive are listed on the tab, and spoken evaluations count as evidence under **Where you stand** on Home.
+Evaluations you give and receive are listed on the page, and spoken evaluations count as evidence under **Where you stand**, on [Progress](#progress).
 
 ## Vocabulary
 
 The words and sentences you have collected while studying, searchable and filterable. The words you tap and the entries you save are cards in your **My vocabulary** deck, with **Study** at the top of the tab. See [Vocabulary](vocabulary.md).
 
 ## Account
+
+At the top, your picture, your name, where you are, and since when you have been learning, with **About you** until you have answered it.
 
 Everything administrative lives here:
 

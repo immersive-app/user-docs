@@ -1,34 +1,34 @@
 ---
 title: Profil et progression
-description: L'accueil, avec ce qu'il y a à faire, où vous en êtes et le test de niveau, puis votre activité, vos évaluations, votre vocabulaire et les réglages de votre compte.
+description: "L'accueil, votre plan d'étude avec ce qu'il y a à faire, et les pages de son menu : Progression, Vocabulaire, Activité, Évaluer et Compte."
 nav_order: 9
 lang: fr
 ---
 
 # Profil et progression
 
-Votre Profil est le centre de commande de tout ce qui vous concerne en tant qu'apprenant : ce qu'il y a à faire, où vous en êtes, ce que vous avez fait, les mots que vous avez collectés et votre compte lui-même. Ouvrez-le avec **Accueil**, le dernier onglet de la navigation, qui l'ouvre sur son onglet Accueil. Les onglets sont **Accueil**, **Activité**, **Évaluer**, **Vocabulaire** et **Compte**.
+L'Accueil est votre point de départ : votre plan d'étude, avec la chose à faire maintenant. Tout le reste de ce qui vous concerne en tant qu'apprenant se trouve derrière : **Progression**, **Vocabulaire**, **Activité**, **Évaluer** et **Compte**. Sur un téléphone, ouvrez ces pages depuis **Plus** (⋯) en haut de l'Accueil ; sur un ordinateur, depuis le menu de votre photo de profil. Chaque page a un lien de retour vers l'Accueil.
 
 ---
 
 ## Accueil
 
-L'accueil place en haut la seule chose à faire maintenant, puis ce qui vous attend, puis où vous en êtes.
+L'Accueil est votre plan d'étude, avec la chose à faire maintenant.
 
-- **En haut**, l'étape suivante. Quand des cartes de vos paquets sont à réviser, il les compte (« 3 cartes à réviser »), nomme le paquet qui en a le plus et propose **Commencer la révision**. Quand rien n'est à réviser, il affiche **Tout est à jour**, et **Continuer** ouvre la fiche de grammaire à reprendre ; tant que vous débutez, il affiche « Commencer au niveau B1 » (« Commencer au niveau A1 » tant que vous n'avez pas indiqué de niveau), et **Commencer** ouvre la première fiche. Les exercices de grammaire à revoir ne sont pas comptés ici : **Continuer** mène à la fiche où ils se trouvent. En dessous, votre niveau (« Niveau **B1**, choisi par vous »), avec **Modifier**.
-- **Indiquez votre niveau**, tant que vous n'en avez pas : touchez le niveau qui vous ressemble, ou **Passer le test de niveau** si la langue en a un (voir [Test de niveau](#test-de-niveau)). Un test commencé et pas terminé vous est proposé de nouveau, avec **Reprendre le test**.
-- **Lecture** : le livre ou le texte que vous lisez (**Reprendre la lecture**), et le prochain texte de la bibliothèque à votre niveau, avec **Commencer**. Sans l'un ni l'autre, **Parcourir** mène à la bibliothèque.
-- **La grammaire par niveau** : chaque niveau avec votre maîtrise et ses cartes de grammaire à revoir, et chacun de ses domaines teinté selon votre maîtrise. Sur un téléphone, touchez un niveau pour afficher ses domaines, avec **Ouvrir B1** et **Testez-vous en B1** ; sur un écran plus large, tous les domaines sont affichés, et le bouton marqué d'une coche à côté de la maîtrise d'un niveau lance son test (voir [Testez-vous](grammar/grammar-practice.md#testez-vous)).
-- **Paquets à revoir** : jusqu'à cinq paquets qui ont des cartes à réviser, le plus chargé d'abord, et **Tous les paquets**. Quand aucun n'a de carte à réviser, il affiche **Rien à réviser dans vos paquets** ; sans aucun paquet, **Commencer avec un paquet tout prêt** mène à la bibliothèque.
-- **Cette semaine**, dès que vous avez des cartes, des documents ou du vocabulaire : les jours où vous avez étudié sur les sept derniers, et les sessions, le temps d'étude et les révisions de la semaine. Un simple décompte, jamais une série : un jour de pause ne vous fait rien perdre.
+- **En haut**, la langue que vous apprenez et votre niveau (**Choisir votre niveau** tant que vous n'en avez pas) : touchez-le pour changer de niveau. À côté, le nombre de cartes à revoir dans vos paquets.
+- **Un bouton principal.** Avec des cartes à revoir dans vos paquets, **Réviser 3 cartes** ouvre le paquet qui en a le plus. Sans rien à revoir, **Continuer** ouvre la fiche de grammaire où vous en êtes (**Commencer** tant que vous débutez). Les exercices de grammaire à revoir ne sont pas comptés ici : **Continuer** mène à la fiche qui les contient. Un test de niveau inachevé prend la place du bouton, avec **Reprendre le test**.
+- **Reprendre la lecture**, seulement pendant que vous lisez un livre ou un texte : une ligne qui l'ouvre là où vous en êtes.
+- **Premiers pas**, pendant vos premiers jours, au-dessus du plan.
+- **Votre plan** : les dix fiches de grammaire les plus utiles à étudier ensuite, avec **S'entraîner avec votre plan**. Voir [Votre plan](grammar.md#votre-plan).
+- **Grammaire par niveau** : une ligne de A1 à C1, chaque niveau avec un cercle qui se remplit à mesure que votre maîtrise grandit. Elle ouvre la carte de grammaire sur la page Grammaire.
 
-**Où vous en êtes**, lui aussi dès que vous avez commencé. Immersive suit la **compréhension** et la **production** séparément, parce que la compréhension prend légitimement de l'avance sur l'expression orale et écrite — cet écart, c'est la méthode qui fonctionne, pas un problème. **Compréhension** montre le niveau que vous vous êtes donné, avec les preuves qui s'accumulent en dessous pour la Lecture et l'Écoute. **Production** montre la note médiane de vos écrits corrigés, avec les preuves pour l'Écriture et l'Expression orale (écrits notés, évaluations de vos camarades).
+Sur un ordinateur, l'Accueil a deux colonnes : le plan à gauche ; le bouton principal, Reprendre la lecture et Grammaire par niveau à droite.
 
-**Langues.** La langue que vous apprenez d'abord, avec son niveau (**Niveau non défini** tant que vous n'en choisissez pas un), puis les langues que vous parlez, avec **Modifier** pour les changer. Les comparaisons et les indices s'appuient dessus.
+Dans l'app iOS, **Scanner**, en haut de l'Accueil, ouvre les actions de l'appareil photo : **Scanner une page** (dans un nouveau texte), **Scanner le code d'un camarade** et **Montrer mon code** (voir [Évaluer](#évaluer)).
 
 ### Test de niveau
 
-Le test de niveau trouve votre niveau dans la langue que vous apprenez, pour que vous n'ayez pas à le deviner. Il est proposé quand les fiches de grammaire de cette langue ont assez d'exercices : sur l'Accueil, sous **Indiquez votre niveau**, tant que vous n'avez pas de niveau, et sur la grille de langues de votre première connexion (**Vous ne connaissez pas votre niveau ? Passez le test de niveau**).
+Le test de niveau trouve votre niveau dans la langue que vous apprenez, pour que vous n'ayez pas à le deviner. Il est proposé quand les fiches de grammaire de cette langue ont assez d'exercices : dans **Premiers pas**, sur l'Accueil, tant que vous n'avez pas de niveau, et sur la grille de langues de votre première connexion (**Vous ne connaissez pas votre niveau ? Passez le test de niveau**).
 
 - Il commence à A1 et pose jusqu'à cinq questions par niveau, une à la fois, tirées des fiches de grammaire de ce niveau. Ce sont vos propres cartes de grammaire, créées dans **Pratique de grammaire** comme le fait un test (voir [Testez-vous](grammar/grammar-practice.md#testez-vous)) : choisissez une option ou tapez la réponse, puis **Vérifier**. **Passer** saute une question que vous ne connaissez pas.
 - Un niveau est réussi quand vous répondez à au moins trois de ses questions et qu'au moins trois réponses sur cinq sont justes. Le niveau suivant commence alors, jusqu'à C1 : les questions deviennent plus difficiles tant que vous suivez, et un niveau non réussi termine le test. Il pose au plus 25 questions.
@@ -37,7 +37,17 @@ Le test de niveau trouve votre niveau dans la langue que vous apprenez, pour que
 
 Le résultat, **Votre niveau**, indique le niveau où vous êtes placé : le dernier niveau réussi en montant depuis A1, ou A1 si vous n'en avez réussi aucun. Il est aussitôt enregistré comme votre niveau dans cette langue, celui dont partent l'Accueil et la page Grammaire. **Par niveau** liste chaque niveau posé, avec le nombre de réponses justes et le nombre de réponses données, **Réussi** ou **Pas encore**. Chaque question à laquelle vous avez répondu est maintenant une carte dans vos paquets et revient en révision comme les autres.
 
-L'Accueil ne propose le test que tant que votre niveau n'est pas indiqué. Ensuite, **Modifier**, à côté de votre niveau, en fixe un autre à la main.
+Une fois votre niveau indiqué, la langue et le niveau en haut de l'Accueil ouvrent une fenêtre pour le changer à la main.
+
+## Progression
+
+Ce que vous avez fait et où vous en êtes :
+
+- **Cette semaine**, dès que vous avez des cartes, des documents ou du vocabulaire : les jours où vous avez étudié sur les sept derniers, et les sessions, le temps d'étude et les révisions de la semaine. Un simple décompte, jamais une série : un jour de pause ne vous fait rien perdre.
+
+**Où vous en êtes**, lui aussi dès que vous avez commencé. Immersive suit la **compréhension** et la **production** séparément, parce que la compréhension prend légitimement de l'avance sur l'expression orale et écrite — cet écart, c'est la méthode qui fonctionne, pas un problème. **Compréhension** montre le niveau que vous vous êtes donné, avec les preuves qui s'accumulent en dessous pour la Lecture et l'Écoute. **Production** montre la note médiane de vos écrits corrigés, avec les preuves pour l'Écriture et l'Expression orale (écrits notés, évaluations de vos camarades).
+
+**Langues.** La langue que vous apprenez d'abord, avec son niveau (**Niveau non défini** tant que vous n'en choisissez pas un), puis les langues que vous parlez, avec **Modifier** pour les changer. Les comparaisons et les indices s'appuient dessus.
 
 ## Activité
 
@@ -55,13 +65,15 @@ Après avoir étudié avec un camarade, vous pouvez échanger des évaluations r
 - **Montrer mon code** affiche votre code sous forme de QR code, avec le code lui-même en dessous. Votre camarade scanne le QR code avec l'appareil photo de son téléphone, ou tape le code. Les codes durent 10 minutes et servent une fois.
 - Pour évaluer un camarade, scannez le QR code sur son écran avec l'appareil photo de votre téléphone, ou choisissez **Saisir un code** et tapez-le. Choisissez ensuite une impression, ajoutez une phrase si vous voulez, et envoyez.
 
-Les évaluations données et reçues sont listées sur l'onglet, et les évaluations orales comptent comme preuves sous **Où vous en êtes**, sur l'accueil.
+Les évaluations données et reçues sont listées sur la page, et les évaluations orales comptent comme preuves sous **Où vous en êtes**, sur la page [Progression](#progression).
 
 ## Vocabulaire
 
 Les mots et les phrases collectés pendant vos études, consultables et filtrables. Les mots que vous touchez et les entrées que vous enregistrez sont des cartes de votre paquet **Mon vocabulaire**, avec **Étudier** en haut de l'onglet. Voir [Vocabulaire](vocabulary.md).
 
 ## Compte
+
+En haut, votre photo, votre prénom, votre lieu et depuis quand vous apprenez, avec **À propos de vous** tant que vous n'y avez pas répondu.
 
 Tout l'administratif se trouve ici :
 
