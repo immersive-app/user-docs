@@ -1,7 +1,7 @@
 ---
 permalink: "/fr/"
-title: Bien démarrer
-description: Ce qu'est Immersive, comment créer un compte, et une bonne première session.
+title: Introduction
+description: Ce qu'est Immersive, la Méthode des Ponts, et comment créer un compte.
 nav_order: 1
 lang: fr
 layout: home
@@ -13,7 +13,7 @@ hero:
   actions:
   - theme: brand
     text: Bien démarrer
-    link: "/fr/#start"
+    link: "/fr/docs/getting-started/"
   - theme: alt
     text: Ouvrir Immersive
     link: https://immersive-app.com
@@ -100,13 +100,7 @@ Vos choix de langues comptent : Immersive utilise les langues que vous connaiss
 
 ## Une première session
 
-Après la première connexion, la connexion vous amène à l'**Accueil**, et la navigation vous donne accès à toute l'application : **Paquets**, **Documents**, **Grammaire**, **Verbes** et **Accueil**. Sur un téléphone, ces onglets se trouvent dans une barre en bas de l'écran. Voir [Navigation](docs/dashboard.md).
-
-Un bon premier quart d'heure :
-
-1. **Ouvrez votre premier paquet.** La page Paquets comprend une **Bibliothèque** de paquets prêts à l'emploi dans la langue que vous apprenez, comme les verbes essentiels, un paquet par temps. Copiez-en un dans Mes paquets avec **+** et commencez une révision. Voir [Réviser les cartes](docs/decks/reviewing-cards.md).
-2. **Lisez quelque chose à votre niveau.** Ouvrez Documents et choisissez un texte de la Bibliothèque, ou importez le vôtre. Touchez un mot ou une phrase pour voir sa traduction ; touchez à nouveau pour l'écouter. Voir [Lire des documents](docs/documents/reading-documents.md).
-3. **Lisez une fiche de grammaire.** Ouvrez Grammaire : elle vous suggère par où commencer. Voir [Grammaire](docs/grammar.md).
+Votre première session, à votre niveau, et l'endroit où se trouve chaque partie de l'application sont décrits dans [Bien démarrer](docs/getting-started.md).
 
 À partir de là, Immersive garde la trace de ce que vous étudiez. Les cartes reviennent selon un calendrier réglé sur votre mémoire, les mots que vous consultez se rassemblent dans votre [Vocabulaire](docs/vocabulary.md), et votre [Profil](docs/profile.md) se remplit de preuves de ce que vous savez faire.
 

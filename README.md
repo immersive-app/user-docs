@@ -9,7 +9,10 @@ root), and Català, Español, Français, Italiano, Português in `_ca/`, `_es/`,
 `_fr/`, `_it/`, `_pt/` (served under `/ca/`, `/es/`, `/fr/`, `/it/`, `/pt/`).
 Each edition mirrors the English page structure; terminology follows the app's
 own locale strings. The app links to each edition's home page
-(`user_guide_url` in the immersive repo), so those URLs must not move.
+(`user_guide_url` in the immersive repo), and its welcome email to
+`docs/getting-started/`, `docs/grammar/`, `docs/profile/` and
+`docs/documents/reading-documents/` under it (immersive#3845), so those URLs
+must not move.
 
 ## Local preview
 
@@ -23,7 +26,9 @@ Then open http://127.0.0.1:4000/user-docs/.
 ## How the site is put together
 
 - **Home pages.** Each edition's `index.md` uses `layout: home`: a hero, one
-  card per section, then the getting-started text.
+  card per section, then the introduction. A new learner's first session, by
+  level, and where everything lives are on `docs/getting-started.md`
+  (immersive#3845), which the hero's first button opens.
 - **Sidebar.** `_data/sidebar.yml` lists one group per edition. The theme
   nests pages by `parent:` (matched by title) and orders them by `nav_order`.
   `_includes/sidebar.html` renders only the page's own edition (immersive#612).
