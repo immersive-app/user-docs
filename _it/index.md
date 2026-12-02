@@ -1,7 +1,7 @@
 ---
 permalink: "/it/"
-title: Per iniziare
-description: Che cos'è Immersive, come creare un account e una buona prima sessione.
+title: Introduzione
+description: Che cos'è Immersive, il Metodo Ponte e come creare un account.
 nav_order: 1
 lang: it
 layout: home
@@ -13,7 +13,7 @@ hero:
   actions:
   - theme: brand
     text: Per iniziare
-    link: "/it/#start"
+    link: "/it/docs/getting-started/"
   - theme: alt
     text: Apri Immersive
     link: https://immersive-app.com
@@ -99,13 +99,7 @@ Le tue scelte linguistiche contano: Immersive usa le lingue che conosci per conf
 
 ## Una prima sessione
 
-Dopo il primo accesso, accedendo arrivi sulla **Home**, e la navigazione ti mette a disposizione l'intera app: **Mazzi**, **Documenti**, **Grammatica**, **Verbi** e **Home**. Su un telefono si trovano in una barra di schede in fondo allo schermo. Vedi [Navigazione](docs/dashboard.md).
-
-Un buon primo quarto d'ora:
-
-1. **Apri il tuo primo mazzo.** La pagina Mazzi ha una **Biblioteca** di mazzi pronti nella lingua che stai imparando, come i verbi essenziali, un mazzo per tempo. Copiane uno in I miei mazzi con **+** e inizia un ripasso. Vedi [Ripassare le carte](docs/decks/reviewing-cards.md).
-2. **Leggi qualcosa al tuo livello.** Apri Documenti e scegli un testo dalla Biblioteca, o importane uno tuo. Tocca una parola o una frase per vederne la traduzione; tocca di nuovo per ascoltarla. Vedi [Leggere documenti](docs/documents/reading-documents.md).
-3. **Leggi una nota di grammatica.** Apri Grammatica: ti suggerisce da dove cominciare. Vedi [Grammatica](docs/grammar.md).
+La tua prima sessione, per il tuo livello, e dove si trova ogni parte dell'app sono spiegate in [Per iniziare](docs/getting-started.md).
 
 Da lì in poi, Immersive tiene traccia di ciò che studi. Le carte tornano secondo un calendario calibrato sulla tua memoria, le parole che consulti si raccolgono nel tuo [Vocabolario](docs/vocabulary.md) e il tuo [Profilo](docs/profile.md) si riempie di prove di ciò che sai fare.
 

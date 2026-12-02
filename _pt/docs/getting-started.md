@@ -1,0 +1,56 @@
+---
+title: Começar
+description: O que é o Immersive, como começar no seu nível e onde encontrar cada parte da aplicação.
+nav_order: 1.5
+---
+
+# Começar
+
+Esta página ajuda nos seus primeiros dias no Immersive: explica o que é a aplicação, como fazer uma primeira sessão no seu nível e onde encontrar cada parte. O e-mail de boas-vindas inclui uma ligação para esta página.
+
+## O que é o Immersive
+
+Com o Immersive, aprende uma de seis línguas (catalão, inglês, francês, italiano, português ou espanhol) e usa a aplicação noutra delas, o seu idioma da interface. Reúne três coisas:
+
+- **Gramática**: notas de A1 a C1 na língua que está a aprender, cada uma com os respetivos exercícios. Cada resposta é uma revisão.
+- **Leitura**: textos da Biblioteca em todos os níveis de A1 a C1, com tradução ao toque e áudio, e também os seus próprios textos.
+- **Revisões**: os cartões dos seus baralhos e os exercícios a que respondeu voltam a aparecer na altura certa, num calendário que se ajusta à sua memória.
+
+As línguas que já conhece ajudam-no a aprender a nova: ver [o Método Ponte](../index.md#o-método-ponte).
+
+## A sua primeira sessão
+
+A sua primeira sessão começa no **Início**, no quadro **Primeiros passos**. O que propõe depende do seu nível na língua que está a aprender.
+
+### Sem nível
+
+O quadro começa por perguntar **Qual é o seu nível?** Escolha o nível que melhor corresponde aos seus conhecimentos, de **A1** a **C2**. **Tem dúvidas? Faça o teste de nível**: o teste define o seu nível com base nas suas respostas e não conta para as suas notas novas do mês. Ver [Teste de nível](profile.md#teste-de-nível). O teste só é proposto se existir para a língua que está a aprender.
+
+### Com nível
+
+O quadro mostra então três passos para o seu nível e marca cada um quando o tiver feito:
+
+1. **Leia a sua primeira nota.** No nível A1 é a nota sobre os pronomes pessoais sujeito, que todas as contas podem ler na íntegra. A partir de A2 é a primeira nota do seu nível.
+2. **Responda aos exercícios da nota.** Cada resposta fica registada como uma revisão e volta a aparecer quando chegar a altura.
+3. **Continue no seu nível**: leia as próximas notas recomendadas e depois um texto da Biblioteca adequado ao seu nível. Os textos da Biblioteca e as respetivas ajudas de leitura não lhe custam nada.
+
+No nível C2, os passos são os de C1, o nível mais avançado das notas de gramática. No Gratuito, um passo que leva a uma nota por desbloquear indica-o antes.
+
+O quadro desaparece quando tiver feito os três passos, ou ao fim de duas semanas. **Ocultar os primeiros passos** (o X) fecha-o mais cedo; nada mais muda.
+
+## Onde fica cada coisa
+
+Cinco separadores, por esta ordem. Num computador ficam em cima; num telemóvel ou num tablet, numa barra em baixo.
+
+- **Início**: o que fazer a seguir, o quadro Primeiros passos nos primeiros dias, o seu plano e as notas de gramática por nível. No menu do Início, pode aceder a Progresso, Vocabulário, Atividade, Avaliar e Conta. Ver [Perfil e Progresso](profile.md).
+- **Gramática**: as notas por nível, com os respetivos exercícios e a prática. Ver [Gramática](grammar.md).
+- **Baralhos**: os seus baralhos, a Biblioteca de baralhos e o histórico das suas revisões. Ver [Baralhos e Revisões](decks.md).
+- **Leitura**: os seus livros e documentos, e a Biblioteca de textos. Ver [Documentos](documents.md).
+- **Verbos**: tabelas de conjugação com áudio e frases de exemplo. Ver [Verbos](verbs.md).
+
+Use o botão redondo no canto inferior direito para fazer perguntas ao coach sobre o que está a ver. Ver [Coach](coach.md).
+
+## E-mails
+
+- **O e-mail de boas-vindas** chega alguns minutos depois de o seu endereço ser confirmado: ao registar-se com a Apple ou a Google, ou ao seguir a ligação do e-mail de confirmação. Indica os seus primeiros passos e inclui uma ligação para este guia no idioma em que usa a aplicação.
+- **O e-mail diário de revisão** chega nas manhãs em que tem cartões para rever nos seus baralhos. Para deixar de o receber, escolha **Deixar de receber este e-mail diário** no final de qualquer uma dessas mensagens, ou desmarque **E-mail diário de revisão** em **Conta**. Ver [O e-mail diário de revisão](dashboard.md#o-e-mail-diário-de-revisão).
