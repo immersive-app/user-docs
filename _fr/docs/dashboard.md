@@ -21,7 +21,7 @@ Sur un ordinateur, les onglets s'alignent en haut de la page ; sur un téléph
 - **Documents** : les textes que vous lisez ou écrivez, plus la Bibliothèque de documents. Voir [Documents](documents.md).
 - **Grammaire** : des fiches par niveau CECR, l'entraînement et la grammaire de la lecture. Voir [Grammaire](grammar.md).
 - **Verbes** : tableaux de conjugaison, audio et phrases d'exemple. Voir [Verbes](verbs.md).
-- **Accueil** : votre Profil, ouvert sur son onglet Accueil, avec ce qu'il y a à faire et où vous en êtes ; ses autres onglets sont **Activité**, **Évaluer**, **Vocabulaire** et **Compte**. Voir [Profil et progression](profile.md).
+- **Accueil** : votre plan d'étude, avec ce qu'il y a à faire ; **Progression**, **Vocabulaire**, **Activité**, **Évaluer** et **Compte** sont derrière son menu. Voir [Profil et progression](profile.md).
 
 L'onglet de la section où vous vous trouvez est mis en évidence.
 
@@ -31,7 +31,7 @@ Le bouton **en | fr** de la barre de navigation montre la langue que vous appren
 
 ## Le menu du compte
 
-Votre photo de profil se trouve au bout de la barre de navigation. La sélectionner ouvre un petit menu avec votre prénom, votre e-mail et **Se déconnecter**.
+Votre photo de profil se trouve au bout de la barre de navigation. La sélectionner ouvre un menu avec votre prénom et votre e-mail, puis **Formule** (Gratuit ou Premium), **Progression**, **Vocabulaire**, **Activité**, **Évaluer**, **Compte**, **Inviter un ami**, **Politique de confidentialité**, **Conditions d'utilisation**, **Contact** et **Se déconnecter**. Sur un téléphone, les mêmes pages sont derrière **Plus** (⋯) en haut de l'Accueil.
 
 ## Le bouton du coach
 

@@ -1,6 +1,6 @@
 ---
-title: Getting started
-description: What Immersive is, how to create an account, and a good first session.
+title: Introduction
+description: What Immersive is, the Bridge Method, and how to create an account.
 nav_order: 1
 permalink: "/"
 layout: home
@@ -12,7 +12,7 @@ hero:
   actions:
   - theme: brand
     text: Get started
-    link: "/#start"
+    link: "/docs/getting-started/"
   - theme: alt
     text: Open Immersive
     link: https://immersive-app.com
@@ -98,13 +98,7 @@ Your language choices matter: Immersive uses the languages you know for comparis
 
 ## A first session
 
-After the first sign-in, signing in takes you to **Home**, and the navigation gives you the whole app: **Decks**, **Documents**, **Grammar**, **Verbs**, and **Home**. On a phone these sit in a tab bar at the bottom of the screen. See [Navigation](docs/dashboard.md).
-
-A good first fifteen minutes:
-
-1. **Open your first deck.** The Decks page has a **Library** of ready-made decks in the language you are learning, such as the essential verbs, one deck for each tense. Copy one to My Decks with **+** and start a review. See [Reviewing cards](docs/decks/reviewing-cards.md).
-2. **Read something at your level.** Open Documents and pick a text from the Library, or import one of your own. Tap a word or sentence to see its translation; tap again to hear it. See [Reading documents](docs/documents/reading-documents.md).
-3. **Read a grammar note.** Open Grammar: it suggests where to start. See [Grammar](docs/grammar.md).
+Your first session, for your level, and where everything lives in the app are on [Getting started](docs/getting-started.md).
 
 From then on, Immersive keeps track of what you study. Cards come due on a schedule tuned to your memory, words you look up collect in your [Vocabulary](docs/vocabulary.md), and your [Profile](docs/profile.md) fills with evidence of what you can do.
 

@@ -1,7 +1,7 @@
 ---
 permalink: "/pt/"
-title: Começar
-description: O que é o Immersive, como criar uma conta e uma boa primeira sessão.
+title: Introdução
+description: O que é o Immersive, o Método Ponte e como criar uma conta.
 nav_order: 1
 lang: pt
 layout: home
@@ -13,7 +13,7 @@ hero:
   actions:
   - theme: brand
     text: Começar
-    link: "/pt/#start"
+    link: "/pt/docs/getting-started/"
   - theme: alt
     text: Abrir o Immersive
     link: https://immersive-app.com
@@ -99,13 +99,7 @@ As suas escolhas de línguas contam: o Immersive usa as línguas que conhece par
 
 ## Uma primeira sessão
 
-Depois do primeiro início de sessão, iniciar sessão leva-o ao **Início**, e a navegação dá-lhe acesso a toda a aplicação: **Baralhos**, **Documentos**, **Gramática**, **Verbos** e **Início**. Num telemóvel, ficam numa barra de separadores na parte de baixo do ecrã. Ver [Navegação](docs/dashboard.md).
-
-Uns bons primeiros quinze minutos:
-
-1. **Abra o seu primeiro baralho.** A página Baralhos tem uma **Biblioteca** de baralhos prontos na língua que está a aprender, como os verbos essenciais, um baralho por tempo. Copie um para **Os meus baralhos** com **+** e comece uma revisão. Ver [Rever cartões](docs/decks/reviewing-cards.md).
-2. **Leia algo do seu nível.** Abra Documentos e escolha um texto da Biblioteca, ou importe um seu. Toque numa palavra ou frase para ver a tradução; toque de novo para a ouvir. Ver [Ler documentos](docs/documents/reading-documents.md).
-3. **Leia uma nota de gramática.** Abra Gramática: sugere-lhe por onde começar. Ver [Gramática](docs/grammar.md).
+A sua primeira sessão, para o seu nível, e onde fica cada parte da aplicação estão explicadas em [Começar](docs/getting-started.md).
 
 A partir daí, o Immersive acompanha o que estuda. Os cartões ficam pendentes segundo um calendário ajustado à sua memória, as palavras que consulta recolhem-se no seu [Vocabulário](docs/vocabulary.md), e o seu [Perfil](docs/profile.md) enche-se de evidências do que consegue fazer.
 

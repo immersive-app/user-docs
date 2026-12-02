@@ -30,6 +30,19 @@ Dans les deux cas, ouvrez un niveau pour voir ses domaines (« Verbes », « 
 
 La **recherche** en haut trouve des fiches par mot-clé ; le bouton signet n'affiche que vos fiches favorites.
 
+## Votre plan
+
+**Votre plan**, sur l'Accueil, liste les dix fiches de grammaire les plus utiles à étudier ensuite dans la langue que vous apprenez, et pourquoi chacune s'y trouve :
+
+- **À revoir** : la fiche a des exercices à revoir.
+- **Mal réussie** : vous avez commencé la fiche, et elle se passe mal.
+- **Prête** : vous maîtrisez son domaine au niveau inférieur.
+- **Suivante** : les fiches suivantes à votre niveau, dans l'ordre du cours.
+
+Chaque ligne montre le cercle et le niveau de la fiche, et une coche une fois que vous l'avez travaillée aujourd'hui. La coche reste jusqu'au lendemain, et la liste ne bouge pas pendant que vous travaillez ; le plan est recalculé à chaque ouverture. Avec l'offre gratuite, une fiche que vous n'avez pas débloquée indique que la lire utilise une de vos nouvelles fiches, et combien il vous en reste ce mois-ci.
+
+**S'entraîner avec votre plan** mélange les exercices des fiches du plan en une seule révision : d'abord ceux à revoir, puis de nouveaux, dans la limite quotidienne de nouvelles cartes. Quand vous avez atteint cette limite et que rien n'est à revoir, il le dit et propose à la place les fiches que vous avez déjà commencées. Une fiche ouverte depuis le plan a **Retour à votre plan** en haut.
+
 ## Maîtrise
 
 À mesure que vous pratiquez, chaque fiche, domaine et niveau reçoit une note de maîtrise : **Pas commencé**, **Débutant**, **En progrès**, **Intermédiaire**, **Maîtrisé** ou **Acquis**. Elle vient de la façon dont se passent vos cartes d'entraînement pour ces fiches. Une fiche que vous avez ouverte sans la pratiquer est **Lue**.

@@ -1,7 +1,7 @@
 ---
 permalink: "/ca/"
-title: Primers passos
-description: Què és Immersive, com crear un compte i una bona primera sessió.
+title: Introducció
+description: Què és Immersive, el Mètode Pont i com crear un compte.
 nav_order: 1
 lang: ca
 layout: home
@@ -13,7 +13,7 @@ hero:
   actions:
   - theme: brand
     text: Primers passos
-    link: "/ca/#start"
+    link: "/ca/docs/getting-started/"
   - theme: alt
     text: Obre Immersive
     link: https://immersive-app.com
@@ -99,13 +99,7 @@ Les teves tries d'idioma importen: Immersive fa servir les llengües que coneixe
 
 ## Una primera sessió
 
-Després del primer inici de sessió, iniciar sessió et porta a l'**Inici**, i la navegació et dona tota l'aplicació: **Baralles**, **Documents**, **Gramàtica**, **Verbs** i **Inici**. En un mòbil, són en una barra de pestanyes a la part inferior de la pantalla. Vegeu [Navegació](docs/dashboard.md).
-
-Uns bons primers quinze minuts:
-
-1. **Obre la teva primera baralla.** La pàgina de Baralles té una **Biblioteca** de baralles ja fetes en la llengua que aprens, com ara els verbs essencials, una baralla per temps. Copia'n una a Les meves baralles amb **+** i comença un repàs. Vegeu [Repassar targetes](docs/decks/reviewing-cards.md).
-2. **Llegeix alguna cosa del teu nivell.** Obre Documents i tria un text de la Biblioteca, o importa'n un de teu. Toca una paraula o frase per veure'n la traducció; toca-la de nou per escoltar-la. Vegeu [Llegir documents](docs/documents/reading-documents.md).
-3. **Llegeix una nota gramatical.** Obre Gramàtica: et suggereix per on començar. Vegeu [Gramàtica](docs/grammar.md).
+La teva primera sessió, per al teu nivell, i on és cada part de l'aplicació s'expliquen a [Com començar](docs/getting-started.md).
 
 A partir d'aquí, Immersive fa el seguiment del que estudies. Les targetes es tornen pendents segons un calendari ajustat a la teva memòria, les paraules que consultes es recullen al teu [Vocabulari](docs/vocabulary.md), i el teu [Perfil](docs/profile.md) s'omple amb proves del que ja saps fer.
 

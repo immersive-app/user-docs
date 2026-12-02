@@ -21,7 +21,7 @@ En un ordenador, las pestañas van en la parte superior de la página; en un tel
 - **Documentos**: los textos que estás leyendo o escribiendo, más la Biblioteca de documentos. Ver [Documentos](documents.md).
 - **Gramática**: notas por nivel MCER, práctica y la gramática de la lectura. Ver [Gramática](grammar.md).
 - **Verbos**: tablas de conjugación, audio y frases de ejemplo. Ver [Verbos](verbs.md).
-- **Inicio**: tu Perfil, abierto en su pestaña Inicio, con lo siguiente que hacer y dónde estás; sus otras pestañas son **Actividad**, **Evaluar**, **Vocabulario** y **Cuenta**. Ver [Perfil y progreso](profile.md).
+- **Inicio**: tu plan de estudio, con lo siguiente que hacer; **Progreso**, **Vocabulario**, **Actividad**, **Evaluar** y **Cuenta** están detrás de su menú. Ver [Perfil y progreso](profile.md).
 
 La pestaña de la sección en la que estás aparece resaltada.
 
@@ -31,7 +31,7 @@ El botón **fr | en** de la barra de navegación muestra el idioma que aprendes 
 
 ## El menú de la cuenta
 
-Tu foto de perfil está al final de la barra de navegación. Al seleccionarla se abre un pequeño menú con tu nombre, tu correo electrónico y **Cerrar sesión**.
+Tu foto de perfil está al final de la barra de navegación. Al seleccionarla se abre un menú con tu nombre y tu correo electrónico, y luego **Plan** (Gratis o Premium), **Progreso**, **Vocabulario**, **Actividad**, **Evaluar**, **Cuenta**, **Invitar a un amigo**, **Política de Privacidad**, **Condiciones de Servicio**, **Contactar** y **Cerrar sesión**. En el móvil, las mismas páginas están detrás de **Más** (⋯) arriba en Inicio.
 
 ## El botón del coach
 

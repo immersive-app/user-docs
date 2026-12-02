@@ -1,7 +1,7 @@
 ---
 permalink: "/es/"
-title: Primeros pasos
-description: Qué es Immersive, cómo crear una cuenta y una buena primera sesión.
+title: Introducción
+description: Qué es Immersive, el Método Puente y cómo crear una cuenta.
 nav_order: 1
 lang: es
 layout: home
@@ -13,7 +13,7 @@ hero:
   actions:
   - theme: brand
     text: Primeros pasos
-    link: "/es/#start"
+    link: "/es/docs/getting-started/"
   - theme: alt
     text: Abrir Immersive
     link: https://immersive-app.com
@@ -99,13 +99,7 @@ Tus elecciones de idiomas importan: Immersive usa los idiomas que conoces para l
 
 ## Una primera sesión
 
-Después de la primera vez, iniciar sesión te lleva a **Inicio**, y la navegación te da toda la aplicación: **Mazos**, **Documentos**, **Gramática**, **Verbos** e **Inicio**. En un teléfono están en una barra de pestañas en la parte inferior de la pantalla. Ver [Navegación](docs/dashboard.md).
-
-Un buen primer cuarto de hora:
-
-1. **Abre tu primer mazo.** La página de Mazos tiene una **Biblioteca** de mazos listos para usar en el idioma que aprendes, como los verbos esenciales, un mazo por tiempo. Copia uno a Mis mazos con **+** y empieza un repaso. Ver [Repasar tarjetas](docs/decks/reviewing-cards.md).
-2. **Lee algo de tu nivel.** Abre Documentos y elige un texto de la Biblioteca, o importa uno tuyo. Toca una palabra o frase para ver su traducción; tócala de nuevo para escucharla. Ver [Leer documentos](docs/documents/reading-documents.md).
-3. **Lee una nota de gramática.** Abre Gramática: te sugiere por dónde empezar. Ver [Gramática](docs/grammar.md).
+Tu primera sesión, para tu nivel, y dónde está cada parte de la aplicación se explican en [Cómo empezar](docs/getting-started.md).
 
 A partir de ahí, Immersive lleva la cuenta de lo que estudias. Las tarjetas vencen según un calendario ajustado a tu memoria, las palabras que consultas se recogen en tu [Vocabulario](docs/vocabulary.md), y tu [Perfil](docs/profile.md) se llena de evidencia de lo que sabes hacer.
 

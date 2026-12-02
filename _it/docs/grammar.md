@@ -30,6 +30,19 @@ In entrambi i casi, apri un livello per vederne le aree («Verbi», «Pronomi».
 
 La **ricerca** in alto trova le note per parola chiave; il pulsante del segnalibro mostra solo le note che hai salvato tra i segnalibri.
 
+## Il tuo piano
+
+**Il tuo piano**, nella Home, elenca le dieci note di grammatica che più conviene studiare adesso nella lingua che stai imparando, e perché c'è ognuna:
+
+- **Da ripassare**: la nota ha esercizi da ripassare.
+- **Andata male**: hai iniziato la nota e sta andando male.
+- **Pronta**: padroneggi la sua area al livello precedente.
+- **Prossima**: le prossime note del tuo livello, nell'ordine del corso.
+
+Ogni riga mostra il cerchio e il livello della nota, e un segno di spunta quando l'hai esercitata oggi. La spunta resta fino a domani e la lista non si sposta mentre lavori; il piano viene ricalcolato ogni volta che lo apri. Con il piano gratuito, una nota che non hai sbloccato indica che leggerla usa una delle tue nuove note, e quante te ne restano questo mese.
+
+**Esercitati con il tuo piano** mescola gli esercizi delle note del piano in un solo ripasso: prima quelli da ripassare, poi quelli nuovi, entro il tuo limite giornaliero di carte nuove. Quando hai raggiunto quel limite e non c'è niente da ripassare, lo dice e ti propone invece le note che hai già iniziato. Una nota aperta dal piano ha **Torna al tuo piano** in alto.
+
 ## Padronanza
 
 Man mano che ti eserciti, ogni nota, area e livello riceve un grado di padronanza: **Non iniziato**, **Principiante**, **In sviluppo**, **Intermedio**, **Competente** o **Fluente**. Dipende da come vanno le tue carte di pratica per quelle note. Una nota che hai aperto ma su cui non ti sei esercitato è **Letta**.
