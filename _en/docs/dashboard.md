@@ -30,7 +30,7 @@ The **fr | en** button in the navigation bar shows the language you are learning
 
 ## The account menu
 
-Your profile picture sits at the end of the navigation bar. Selecting it opens a menu with your first name and your email, then **Progress**, **Vocabulary**, **Activity**, **Evaluate**, **Account**, **Invite a friend**, **Privacy policy**, **Terms of Service**, **Contact**, and **Log out**. On a phone, the same pages are behind **More** (⋯) at the top of Home.
+Your profile picture sits at the end of the navigation bar. Selecting it opens a menu with your first name and your email, then **Plan** (Free or Premium), **Progress**, **Vocabulary**, **Activity**, **Evaluate**, **Account**, **Invite a friend**, **Privacy policy**, **Terms of Service**, **Contact**, and **Log out**. On a phone, the same pages are behind **More** (⋯) at the top of Home.
 
 ## The coach button
 

@@ -31,7 +31,7 @@ El botón **fr | en** de la barra de navegación muestra el idioma que aprendes 
 
 ## El menú de la cuenta
 
-Tu foto de perfil está al final de la barra de navegación. Al seleccionarla se abre un menú con tu nombre y tu correo electrónico, y luego **Progreso**, **Vocabulario**, **Actividad**, **Evaluar**, **Cuenta**, **Invitar a un amigo**, **Política de Privacidad**, **Condiciones de Servicio**, **Contactar** y **Cerrar sesión**. En el móvil, las mismas páginas están detrás de **Más** (⋯) arriba en Inicio.
+Tu foto de perfil está al final de la barra de navegación. Al seleccionarla se abre un menú con tu nombre y tu correo electrónico, y luego **Plan** (Gratis o Premium), **Progreso**, **Vocabulario**, **Actividad**, **Evaluar**, **Cuenta**, **Invitar a un amigo**, **Política de Privacidad**, **Condiciones de Servicio**, **Contactar** y **Cerrar sesión**. En el móvil, las mismas páginas están detrás de **Más** (⋯) arriba en Inicio.
 
 ## El botón del coach
 

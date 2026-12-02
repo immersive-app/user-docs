@@ -31,7 +31,7 @@ O botão **fr | en** na barra de navegação mostra a língua que está a aprend
 
 ## O menu da conta
 
-A sua foto de perfil fica no fim da barra de navegação. Ao selecioná-la, abre-se um menu com o seu nome próprio e o seu e-mail, depois **Progresso**, **Vocabulário**, **Atividade**, **Avaliar**, **Conta**, **Convidar um amigo**, **Política de Privacidade**, **Termos de Serviço**, **Contactar** e **Terminar sessão**. No telemóvel, as mesmas páginas estão em **Mais** (⋯), no topo do Início.
+A sua foto de perfil fica no fim da barra de navegação. Ao selecioná-la, abre-se um menu com o seu nome próprio e o seu e-mail, depois **Plano** (Gratuito ou Premium), **Progresso**, **Vocabulário**, **Atividade**, **Avaliar**, **Conta**, **Convidar um amigo**, **Política de Privacidade**, **Termos de Serviço**, **Contactar** e **Terminar sessão**. No telemóvel, as mesmas páginas estão em **Mais** (⋯), no topo do Início.
 
 ## O botão do coach
 

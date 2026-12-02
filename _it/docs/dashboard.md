@@ -31,7 +31,7 @@ Il pulsante **fr | en** nella barra di navigazione mostra la lingua che stai imp
 
 ## Il menu dell'account
 
-La tua immagine del profilo sta in fondo alla barra di navigazione. Selezionandola si apre un menu con il tuo nome e la tua email, poi **Progressi**, **Vocabolario**, **Attività**, **Valutare**, **Account**, **Invita un amico**, **Informativa sulla privacy**, **Termini di servizio**, **Contatto** ed **Esci**. Sul telefono, le stesse pagine sono dietro **Altro** (⋯) in cima alla Home.
+La tua immagine del profilo sta in fondo alla barra di navigazione. Selezionandola si apre un menu con il tuo nome e la tua email, poi **Piano** (Gratuito o Premium), **Progressi**, **Vocabolario**, **Attività**, **Valutare**, **Account**, **Invita un amico**, **Informativa sulla privacy**, **Termini di servizio**, **Contatto** ed **Esci**. Sul telefono, le stesse pagine sono dietro **Altro** (⋯) in cima alla Home.
 
 ## Il pulsante del coach
 

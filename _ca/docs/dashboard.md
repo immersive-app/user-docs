@@ -31,7 +31,7 @@ El botó **fr | en** de la barra de navegació mostra la llengua que aprens i la
 
 ## El menú del compte
 
-La teva foto de perfil és al final de la barra de navegació. En seleccionar-la s'obre un menú amb el teu nom i el teu correu electrònic, després **Progrés**, **Vocabulari**, **Activitat**, **Avaluar**, **Compte**, **Convida un amic**, **Política de privacitat**, **Condicions del servei**, **Contacte** i **Tancar sessió**. Al mòbil, les mateixes pàgines són darrere de **Més** (⋯) a dalt de l'Inici.
+La teva foto de perfil és al final de la barra de navegació. En seleccionar-la s'obre un menú amb el teu nom i el teu correu electrònic, després **Pla** (Gratuït o Premium), **Progrés**, **Vocabulari**, **Activitat**, **Avaluar**, **Compte**, **Convida un amic**, **Política de privacitat**, **Condicions del servei**, **Contacte** i **Tancar sessió**. Al mòbil, les mateixes pàgines són darrere de **Més** (⋯) a dalt de l'Inici.
 
 ## El botó del coach
 

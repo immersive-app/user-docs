@@ -31,7 +31,7 @@ Le bouton **en | fr** de la barre de navigation montre la langue que vous appren
 
 ## Le menu du compte
 
-Votre photo de profil se trouve au bout de la barre de navigation. La sélectionner ouvre un menu avec votre prénom et votre e-mail, puis **Progression**, **Vocabulaire**, **Activité**, **Évaluer**, **Compte**, **Inviter un ami**, **Politique de confidentialité**, **Conditions d'utilisation**, **Contact** et **Se déconnecter**. Sur un téléphone, les mêmes pages sont derrière **Plus** (⋯) en haut de l'Accueil.
+Votre photo de profil se trouve au bout de la barre de navigation. La sélectionner ouvre un menu avec votre prénom et votre e-mail, puis **Formule** (Gratuit ou Premium), **Progression**, **Vocabulaire**, **Activité**, **Évaluer**, **Compte**, **Inviter un ami**, **Politique de confidentialité**, **Conditions d'utilisation**, **Contact** et **Se déconnecter**. Sur un téléphone, les mêmes pages sont derrière **Plus** (⋯) en haut de l'Accueil.
 
 ## Le bouton du coach
 
