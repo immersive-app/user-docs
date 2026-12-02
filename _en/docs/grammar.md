@@ -29,6 +29,19 @@ Either way, open a level to see its areas ("Verbs", "Pronouns"...), and an area 
 
 **Search** at the top finds notes by keyword; the bookmark button shows only your bookmarked notes.
 
+## Your plan
+
+**Your plan**, on Home, lists the ten grammar notes most worth studying next in the language you are learning, and why each one is there:
+
+- **Due**: the note has exercises due for review.
+- **Went badly**: you have started the note, and it is going badly.
+- **Ready**: you have mastered its area at the level below.
+- **Next**: the next notes at your level, in the course's order.
+
+Each row shows the note's circle and its level, and a tick once you have practised it today. The tick stays until tomorrow, and the list does not move while you work; the plan is worked out again each time you open it. On the free plan, a note you have not unlocked says that reading it uses one of your new notes, and how many are left this month.
+
+**Practise your plan** mixes the exercises of the plan's notes in one review: the ones due first, then new ones, within your daily limit of new cards. When you have reached that limit and nothing is due, it says so and offers the notes you have already started instead. A note opened from the plan has **Back to your plan** at the top.
+
 ## Mastery
 
 As you practise, each note, area, and level gets a mastery rating: **Not started**, **Beginner**, **Developing**, **Intermediate**, **Proficient**, or **Fluent**. It comes from how your practice cards for those notes are going. A note you have opened but not practised is **Seen**.

@@ -1,34 +1,34 @@
 ---
 title: Profilo e progressi
-description: La Home, con la prossima cosa da fare, a che punto sei e il test di livello, poi l'attività, le valutazioni, il vocabolario e le impostazioni dell'account.
+description: La Home, il tuo piano di studio con la prossima cosa da fare, e le pagine del suo menu: Progressi, Vocabolario, Attività, Valutare e Account.
 nav_order: 9
 lang: it
 ---
 
 # Profilo e progressi
 
-Il tuo Profilo è il centro di comando di tutto ciò che ti riguarda come studente: cosa fare adesso, a che punto sei, cosa hai fatto, le parole che hai raccolto e il tuo account stesso. Lo apri con **Home**, l'ultima scheda della navigazione, che lo apre sulla sua scheda Home. Le schede sono **Home**, **Attività**, **Valutare**, **Vocabolario** e **Account**.
+La Home è il punto di partenza: il tuo piano di studio, con l'unica cosa da fare adesso. Tutto il resto che ti riguarda come studente sta dietro: **Progressi**, **Vocabolario**, **Attività**, **Valutare** e **Account**. Sul telefono aprile da **Altro** (⋯) in cima alla Home; sul computer, dal menu della tua immagine del profilo. Ogni pagina ha un modo per tornare alla Home.
 
 ---
 
 ## Home
 
-La Home mette in cima l'unica cosa da fare adesso, poi ciò che ti aspetta, poi a che punto sei.
+La Home è il tuo piano di studio, con l'unica cosa da fare adesso.
 
-- **In cima**, il passo successivo. Se nei tuoi mazzi ci sono carte da ripassare, le conta («Hai 3 carte da ripassare»), nomina il mazzo che ne ha di più e propone **Inizia il ripasso**. Se non c'è niente da ripassare, dice **Tutto in pari**, e **Continua** apre la nota di grammatica da cui riprendere; finché sei agli inizi, dice «Parti dal livello B1» («Parti da A1» finché non indichi un livello), e **Inizia** apre la prima nota. Gli esercizi di grammatica da ripassare non sono contati qui: **Continua** porta alla nota in cui si trovano. Sotto, il tuo livello («Livello **B1**, scelto da te»), con **Cambia**.
-- **Indica il tuo livello**, finché non ne hai uno: tocca il livello che ti somiglia di più, oppure **Fai il test di livello** se la lingua ne ha uno (vedi [Test di livello](#test-di-livello)). Un test iniziato e non finito ti viene riproposto, con **Riprendi il test**.
-- **Lettura**: il libro o il testo che stai leggendo (**Continua a leggere**), e il prossimo testo della biblioteca al tuo livello, con **Inizia**. Se non c'è né l'uno né l'altro, **Sfoglia** porta alla biblioteca.
-- **Grammatica per livello**: ogni livello con la tua padronanza e le sue carte di grammatica da ripassare, e ognuna delle sue aree colorata secondo la tua padronanza. Su un telefono, tocca un livello per vederne le aree, con **Apri B1** e **Mettiti alla prova sul B1**; su uno schermo più largo le aree sono tutte visibili, e il pulsante con il segno di spunta accanto alla padronanza di un livello apre il suo test (vedi [Mettiti alla prova](grammar/grammar-practice.md#mettiti-alla-prova)).
-- **Mazzi da ripassare**: fino a cinque mazzi con carte da ripassare, prima quello che ne ha di più, e **Tutti i mazzi**. Se nessuno ha carte da ripassare, dice **Niente da ripassare nei tuoi mazzi**; se non hai ancora nessun mazzo, **Inizia con un mazzo già pronto** porta alla biblioteca.
-- **Questa settimana**, appena hai carte, documenti o vocabolario: i giorni in cui hai studiato negli ultimi sette, e le sessioni, il tempo di studio e i ripassi della settimana. Un conteggio, mai una serie: un giorno di pausa non ti fa perdere niente.
+- **In alto**, la lingua che stai imparando e il tuo livello (**Scegli il livello** finché non ne hai uno): toccalo per cambiare livello. Accanto, quante carte sono da ripassare nei tuoi mazzi.
+- **Un pulsante principale.** Con carte da ripassare nei tuoi mazzi, **Ripassa 3 carte** apre il mazzo che ne ha di più. Se non c'è niente da ripassare, **Continua** apre la nota di grammatica da cui riprendere (**Inizia** finché sei agli inizi). Gli esercizi di grammatica da ripassare non sono contati qui: **Continua** porta alla nota in cui si trovano. Un test di livello non finito prende il posto del pulsante, con **Riprendi il test**.
+- **Continua a leggere**, solo mentre leggi un libro o un testo: una riga che lo apre dove eri rimasto.
+- **Primi passi**, nei tuoi primi giorni, sopra il piano.
+- **Il tuo piano**: le dieci note di grammatica che più conviene studiare adesso, con **Esercitati con il tuo piano**. Vedi [Il tuo piano](grammar.md#il-tuo-piano).
+- **Grammatica per livello**: una riga da A1 a C1, ogni livello con un cerchio che si riempie man mano che cresce la tua padronanza. Apre la mappa della grammatica nella pagina Grammatica.
 
-**A che punto sei**, anche questo appena hai cominciato. Immersive misura **comprensione** e **produzione** separatamente, perché è legittimo che la comprensione corra davanti al parlare e allo scrivere — quel divario è il metodo che funziona, non un problema. **Comprensione** mostra il livello che ti sei dato, con sotto le prove che si accumulano per Lettura e Ascolto. **Produzione** mostra il voto mediano della tua scrittura corretta, con le prove per Scrittura e Parlato (testi valutati, valutazioni dei compagni).
+Sul computer la Home ha due colonne: il piano a sinistra; il pulsante principale, Continua a leggere e Grammatica per livello a destra.
 
-**Lingue.** Prima la lingua che stai imparando, con il suo livello (**Livello non impostato** finché non ne scegli uno), poi le lingue che parli, con **Modifica** per cambiarle. Confronti e suggerimenti usano queste.
+Nell'app iOS, **Scansiona**, in cima alla Home, apre le azioni della fotocamera: **Scansiona una pagina** (in un nuovo testo), **Scansiona il codice di un compagno** e **Mostra il mio codice** (vedi [Valutare](#valutare)).
 
 ### Test di livello
 
-Il test di livello trova il tuo livello nella lingua che stai imparando, così non devi indovinarlo. È proposto quando le note di grammatica di quella lingua hanno abbastanza esercizi: nella Home, sotto **Indica il tuo livello**, finché non hai un livello, e nella griglia delle lingue del tuo primo accesso (**Non sai il tuo livello? Fai il test di livello**).
+Il test di livello trova il tuo livello nella lingua che stai imparando, così non devi indovinarlo. È proposto quando le note di grammatica di quella lingua hanno abbastanza esercizi: in **Primi passi**, nella Home, finché non hai un livello, e nella griglia delle lingue del tuo primo accesso (**Non sai il tuo livello? Fai il test di livello**).
 
 - Parte da A1 e fa fino a cinque domande per livello, una alla volta, tratte dalle note di grammatica di quel livello. Sono le tue carte di grammatica, create in **Pratica di grammatica** come fa un test (vedi [Mettiti alla prova](grammar/grammar-practice.md#mettiti-alla-prova)): scegli un'opzione o scrivi la risposta, poi **Verifica**. **Salta** passa oltre una domanda che non sai.
 - Un livello è superato quando rispondi ad almeno tre delle sue domande e almeno tre risposte su cinque sono giuste. Allora comincia il livello successivo, fino a C1, quindi le domande diventano più difficili finché tieni il passo; un livello non superato chiude il test. Al massimo sono 25 domande.
@@ -37,7 +37,17 @@ Il test di livello trova il tuo livello nella lingua che stai imparando, così n
 
 Il risultato, **Il tuo livello**, mostra il livello in cui vieni collocato: l'ultimo livello superato salendo da A1, oppure A1 se non ne hai superato nessuno. Viene salvato subito come tuo livello in quella lingua, da cui partono la Home e la pagina Grammatica. **Per livello** elenca ogni livello affrontato, con quante risposte giuste e quante date, **Superato** o **Non ancora**. Ogni domanda a cui hai risposto ora è una carta nei tuoi mazzi e torna da ripassare come le altre.
 
-La Home propone il test solo finché il tuo livello non è impostato. Dopo, **Cambia**, accanto al tuo livello, ne imposta un altro a mano.
+Una volta impostato il livello, la lingua e il livello in cima alla Home aprono una finestra per cambiarlo a mano.
+
+## Progressi
+
+Quello che hai fatto e a che punto sei:
+
+- **Questa settimana**, appena hai carte, documenti o vocabolario: i giorni in cui hai studiato negli ultimi sette, e le sessioni, il tempo di studio e i ripassi della settimana. Un conteggio, mai una serie: un giorno di pausa non ti fa perdere niente.
+
+**A che punto sei**, anche questo appena hai cominciato. Immersive misura **comprensione** e **produzione** separatamente, perché è legittimo che la comprensione corra davanti al parlare e allo scrivere — quel divario è il metodo che funziona, non un problema. **Comprensione** mostra il livello che ti sei dato, con sotto le prove che si accumulano per Lettura e Ascolto. **Produzione** mostra il voto mediano della tua scrittura corretta, con le prove per Scrittura e Parlato (testi valutati, valutazioni dei compagni).
+
+**Lingue.** Prima la lingua che stai imparando, con il suo livello (**Livello non impostato** finché non ne scegli uno), poi le lingue che parli, con **Modifica** per cambiarle. Confronti e suggerimenti usano queste.
 
 ## Attività
 
@@ -55,13 +65,15 @@ Dopo aver studiato con un compagno, potete scambiarvi valutazioni rapide — un'
 - **Mostra il mio codice** visualizza il tuo codice come codice QR, con il codice stesso sotto. Il tuo compagno inquadra il codice QR con la fotocamera del suo telefono, oppure digita il codice. I codici durano 10 minuti e valgono una volta sola.
 - Per valutare un compagno, inquadra il codice QR sul suo schermo con la fotocamera del tuo telefono, oppure scegli **Inserisci un codice** e digitalo. Poi scegli un'impressione, aggiungi una frase se vuoi e invia.
 
-Le valutazioni che dai e ricevi sono elencate nella scheda, e le valutazioni del parlato contano come prove in **A che punto sei**, nella Home.
+Le valutazioni che dai e ricevi sono elencate nella pagina, e le valutazioni orali contano come prove in **A che punto sei**, nella pagina [Progressi](#progressi).
 
 ## Vocabolario
 
 Le parole e le frasi che hai raccolto mentre studiavi, ricercabili e filtrabili. Le parole che tocchi e le voci che salvi sono carte del tuo mazzo **Il mio vocabolario**, con **Studia** in cima alla scheda. Vedi [Vocabolario](vocabulary.md).
 
 ## Account
+
+In alto, la tua immagine, il tuo nome, dove sei e da quando stai imparando, con **Su di te** finché non hai risposto.
 
 Qui vive tutto ciò che è amministrativo:
 

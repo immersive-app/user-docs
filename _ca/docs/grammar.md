@@ -30,6 +30,19 @@ En tots dos casos, obre un nivell per veure'n les àrees («Verbs», «Pronoms»
 
 La **cerca** a dalt troba notes per paraula clau; el botó del marcador mostra només les notes marcades.
 
+## El teu pla
+
+**El teu pla**, a l'Inici, llista les deu notes de gramàtica que més val la pena estudiar ara en la llengua que aprens, i per què hi és cadascuna:
+
+- **Pendent**: la nota té exercicis pendents de repàs.
+- **Ha anat malament**: has començat la nota i va malament.
+- **A punt**: domines la seva àrea al nivell anterior.
+- **Següent**: les notes següents del teu nivell, en l'ordre del curs.
+
+Cada fila mostra el cercle i el nivell de la nota, i una marca quan l'has practicada avui. La marca dura fins demà i la llista no es mou mentre treballes; el pla es torna a calcular cada cop que l'obres. Amb el pla gratuït, una nota que no has desbloquejat indica que llegir-la fa servir una de les teves notes noves, i quantes te'n queden aquest mes.
+
+**Practica amb el teu pla** barreja els exercicis de les notes del pla en un sol repàs: primer els pendents i després els nous, dins del teu límit diari de targetes noves. Quan has arribat a aquest límit i no hi ha res pendent, ho diu i t'ofereix en canvi les notes que ja has començat. Una nota oberta des del pla té **Torna al teu pla** a dalt.
+
 ## Domini
 
 A mesura que practiques, cada nota, àrea i nivell rep una valoració de domini: **Sense començar**, **Principiant**, **En desenvolupament**, **Intermedi**, **Competent** o **Fluid**. Surt de com van les teves targetes de pràctica d'aquelles notes. Una nota que has obert però encara no has practicat és **Llegida**.

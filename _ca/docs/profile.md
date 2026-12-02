@@ -1,34 +1,34 @@
 ---
 title: Perfil i progrés
-description: L'Inici, amb el que cal fer ara, on ets i la prova de nivell, i després la teva activitat, avaluacions, vocabulari i la configuració del compte.
+description: L'Inici, el teu pla d'estudi amb el que cal fer ara, i les pàgines del seu menú: Progrés, Vocabulari, Activitat, Avaluar i Compte.
 nav_order: 9
 lang: ca
 ---
 
 # Perfil i progrés
 
-El teu Perfil és el centre de comandament de tot allò que t'afecta com a estudiant: què fer ara, on ets, què has fet, les paraules que has recollit i el teu propi compte. Obre'l amb **Inici**, l'última pestanya de la navegació, que l'obre a la pestanya Inici. Les pestanyes són **Inici**, **Activitat**, **Avaluar**, **Vocabulari** i **Compte**.
+L'Inici és on comences: el teu pla d'estudi, amb l'única cosa que cal fer ara. Tota la resta sobre tu com a aprenent és al darrere: **Progrés**, **Vocabulari**, **Activitat**, **Avaluar** i **Compte**. Al mòbil, obre-les des de **Més** (⋯) a dalt de l'Inici; a l'ordinador, des del menú de la teva foto de perfil. Cada pàgina té una manera de tornar a l'Inici.
 
 ---
 
 ## Inici
 
-L'Inici posa a dalt l'única cosa que cal fer ara, després el que t'espera i, al final, on ets.
+L'Inici és el teu pla d'estudi, amb l'única cosa que cal fer ara.
 
-- **A dalt**, el pas següent. Quan tens targetes pendents a les teves baralles, les compta («Tens 3 targetes pendents»), diu quina baralla en té més i ofereix **Comença a repassar**. Quan no hi ha res pendent, diu **Tot al dia**, i **Continua** obre la nota de gramàtica per on seguir; mentre comences, diu «Comença al nivell B1» («Comença des de l'A1» fins que indiquis un nivell), i **Comença** obre la primera nota. Els exercicis de gramàtica pendents no es compten aquí: **Continua** porta a la nota on són. A sota, el teu nivell («Nivell **B1**, indicat per tu»), amb **Canvia**.
-- **Indica el teu nivell**, mentre no en tinguis cap: toca el nivell que més s'assembli a tu, o **Fer la prova de nivell** si la llengua en té (vegeu [Prova de nivell](#prova-de-nivell)). Una prova començada i no acabada se't torna a oferir, amb **Reprendre la prova**.
-- **Lectura**: el llibre o el text que estàs llegint (**Continua llegint**), i el text següent de la biblioteca del teu nivell, amb **Comença**. Sense cap dels dos, **Explora** porta a la biblioteca.
-- **Gramàtica per nivell**: cada nivell amb el teu domini i les seves targetes de gramàtica pendents, i cadascuna de les seves àrees ombrejada segons el teu domini. En un mòbil, toca un nivell per veure'n les àrees, amb **Obre B1** i **Posa't a prova al B1**; en una pantalla més ampla s'hi veuen totes les àrees, i el botó amb una marca de verificació al costat del domini d'un nivell n'obre el test (vegeu [Posa't a prova](grammar/grammar-practice.md#posat-a-prova)).
-- **Baralles pendents**: fins a cinc baralles amb targetes pendents, primer la que en té més, i **Totes les baralles**. Quan cap no té res pendent, diu **Res pendent a les teves baralles**; si encara no tens cap baralla, **Comença amb una baralla ja feta** porta a la biblioteca.
-- **Aquesta setmana**, tan bon punt tens targetes, documents o vocabulari: els dies que has estudiat dels últims set, i les sessions, el temps d'estudi i els repassos de la setmana. Un recompte, mai una ratxa: un dia de descans no et fa perdre res.
+- **A dalt**, la llengua que aprens i el teu nivell (**Tria el nivell** mentre no en tinguis): toca'l per canviar de nivell. Al costat, quantes targetes tens pendents a les teves baralles.
+- **Un botó principal.** Amb targetes pendents a les teves baralles, **Repassa 3 targetes** obre la baralla que en té més. Sense res pendent, **Continua** obre la nota de gramàtica per on vas (**Comença** mentre ets nou). Els exercicis de gramàtica pendents no es compten aquí: **Continua** porta a la nota on són. Una prova de nivell sense acabar ocupa el lloc del botó, amb **Reprendre la prova**.
+- **Continua llegint**, només mentre llegeixes un llibre o un text: una fila que l'obre on ho vas deixar.
+- **Primers passos**, els primers dies, damunt del pla.
+- **El teu pla**: les deu notes de gramàtica que més val la pena estudiar ara, amb **Practica amb el teu pla**. Vegeu [El teu pla](grammar.md#el-teu-pla).
+- **Gramàtica per nivell**: una línia de l'A1 al C1, cada nivell amb un cercle que s'omple a mesura que creix el teu domini. Obre el mapa de gramàtica a la pàgina Gramàtica.
 
-**On ets**, també tan bon punt has començat. Immersive fa el seguiment de la **comprensió** i la **producció** per separat, perquè és legítim que entendre vagi per davant de parlar i escriure — aquesta diferència és el mètode funcionant, no un problema. **Comprensió** mostra el nivell que et vas donar, amb les proves que s'hi van acumulant a sota per a Lectura i Escolta. **Producció** mostra la qualificació central de la teva escriptura corregida, amb les proves per a Escriptura i Parla (textos avaluats, avaluacions de companys).
+A l'ordinador, l'Inici té dues columnes: el pla a l'esquerra; el botó principal, Continua llegint i Gramàtica per nivell a la dreta.
 
-**Idiomes.** Primer la llengua que aprens, amb el seu nivell (**Nivell no definit** fins que en tries un), després les llengües que parles, amb **Edita** per canviar-les. Les comparacions i les pistes les fan servir.
+A l'app d'iOS, **Escaneja**, a dalt de l'Inici, obre les accions de la càmera: **Escaneja una pàgina** (en un text nou), **Escaneja el codi d'un company de classe** i **Mostrar el meu codi** (vegeu [Avaluar](#avaluar)).
 
 ### Prova de nivell
 
-La prova de nivell troba el teu nivell en la llengua que aprens, perquè no l'hagis d'endevinar. S'ofereix quan les notes gramaticals d'aquesta llengua tenen prou exercicis: a l'Inici, sota **Indica el teu nivell**, mentre no tinguis nivell, i a la graella d'idiomes del teu primer inici de sessió (**No saps el teu nivell? Fes la prova de nivell**).
+La prova de nivell troba el teu nivell en la llengua que aprens, perquè no l'hagis d'endevinar. S'ofereix quan les notes gramaticals d'aquesta llengua tenen prou exercicis: a **Primers passos**, a l'Inici, mentre no tinguis nivell, i a la graella d'idiomes del teu primer inici de sessió (**No saps el teu nivell? Fes la prova de nivell**).
 
 - Comença a l'A1 i fa fins a cinc preguntes per nivell, una cada vegada, tretes de les notes gramaticals d'aquell nivell. Són les teves pròpies targetes de gramàtica, creades a **Pràctica de gramàtica** com ho fa un test (vegeu [Posa't a prova](grammar/grammar-practice.md#posat-a-prova)): tria una opció o escriu la resposta i prem **Comprovar**. **Saltar** se salta una pregunta que no sàpigues.
 - Un nivell queda superat quan respons almenys a tres de les seves preguntes i almenys tres de cada cinc respostes són correctes. Aleshores comença el nivell següent, fins a C1, de manera que les preguntes es fan més difícils mentre segueixis el ritme; un nivell no superat acaba la prova. Com a molt són 25 preguntes.
@@ -37,7 +37,17 @@ La prova de nivell troba el teu nivell en la llengua que aprens, perquè no l'ha
 
 El resultat, **El teu nivell**, mostra el nivell on quedes: l'últim nivell superat comptant des de l'A1, o l'A1 si no n'has superat cap. Es desa de seguida com el teu nivell en aquella llengua, del qual parteixen l'Inici i la pàgina de Gramàtica. **Per nivell** llista cada nivell preguntat, amb quantes n'has encertat i quantes n'has respost, **Superat** o **Encara no**. Cada pregunta que has respost ara és una targeta a les teves baralles i torna per repassar com qualsevol altra.
 
-L'Inici només ofereix la prova mentre no tinguis el nivell indicat. Després, **Canvia**, al costat del teu nivell, en fixa un altre a mà.
+Un cop indicat el teu nivell, la llengua i el nivell de dalt de l'Inici obren un quadre per canviar-lo a mà.
+
+## Progrés
+
+El que has fet i on ets:
+
+- **Aquesta setmana**, tan bon punt tens targetes, documents o vocabulari: els dies que has estudiat dels últims set, i les sessions, el temps d'estudi i els repassos de la setmana. Un recompte, mai una ratxa: un dia de descans no et fa perdre res.
+
+**On ets**, també tan bon punt has començat. Immersive fa el seguiment de la **comprensió** i la **producció** per separat, perquè és legítim que entendre vagi per davant de parlar i escriure — aquesta diferència és el mètode funcionant, no un problema. **Comprensió** mostra el nivell que et vas donar, amb les proves que s'hi van acumulant a sota per a Lectura i Escolta. **Producció** mostra la qualificació central de la teva escriptura corregida, amb les proves per a Escriptura i Parla (textos avaluats, avaluacions de companys).
+
+**Idiomes.** Primer la llengua que aprens, amb el seu nivell (**Nivell no definit** fins que en tries un), després les llengües que parles, amb **Edita** per canviar-les. Les comparacions i les pistes les fan servir.
 
 ## Activitat
 
@@ -55,13 +65,15 @@ Després d'estudiar amb un company, podeu intercanviar avaluacions ràpides — 
 - **Mostrar el meu codi** mostra el teu codi com a codi QR, amb el codi a sota. El teu company escaneja el codi QR amb la càmera del seu mòbil, o escriu el codi. Els codis duren 10 minuts i serveixen un cop.
 - Per avaluar un company, escaneja el codi QR de la seva pantalla amb la càmera del teu mòbil, o tria **Introduir un codi** i escriu-lo. Després tria una impressió, afegeix-hi una frase si vols, i envia-la.
 
-Les avaluacions que dones i reps apareixen llistades a la pestanya, i les avaluacions de parla compten com a proves a **On ets**, a l'Inici.
+Les avaluacions que fas i reps surten a la pàgina, i les avaluacions orals compten com a prova a **On ets**, a la pàgina [Progrés](#progrés).
 
 ## Vocabulari
 
 Les paraules i frases que has recollit mentre estudiaves, amb cerca i filtres. Les paraules que toques i les entrades que deses són targetes de la teva baralla **El meu vocabulari**, amb **Estudia** a dalt de la pestanya. Vegeu [Vocabulari](vocabulary.md).
 
 ## Compte
+
+A dalt, la teva foto, el teu nom, on ets i des de quan aprens, amb **Sobre tu** mentre no l'hagis respost.
 
 Tot l'administratiu viu aquí:
 

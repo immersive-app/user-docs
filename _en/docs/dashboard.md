@@ -20,7 +20,7 @@ On a computer, the tabs run along the top of the page; on a phone or a tablet, t
 - **Documents**: texts you are reading or writing, plus the document Library. See [Documents](documents.md).
 - **Grammar**: notes by CEFR level, practice, and the grammar of reading. See [Grammar](grammar.md).
 - **Verbs**: conjugation tables, audio, and example sentences. See [Verbs](verbs.md).
-- **Home**: your Profile, opening on its Home tab, with what to do next and where you stand; its other tabs are **Activity**, **Evaluate**, **Vocabulary**, and **Account**. See [Profile & Progress](profile.md).
+- **Home**: your study plan, with what to do next; **Progress**, **Vocabulary**, **Activity**, **Evaluate**, and **Account** are behind its menu. See [Profile & Progress](profile.md).
 
 The tab for the section you are in is highlighted.
 
@@ -30,7 +30,7 @@ The **fr | en** button in the navigation bar shows the language you are learning
 
 ## The account menu
 
-Your profile picture sits at the end of the navigation bar. Selecting it opens a small menu with your first name, your email, and **Log out**.
+Your profile picture sits at the end of the navigation bar. Selecting it opens a menu with your first name and your email, then **Progress**, **Vocabulary**, **Activity**, **Evaluate**, **Account**, **Invite a friend**, **Privacy policy**, **Terms of Service**, **Contact**, and **Log out**. On a phone, the same pages are behind **More** (⋯) at the top of Home.
 
 ## The coach button
 

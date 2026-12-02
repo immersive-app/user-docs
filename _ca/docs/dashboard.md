@@ -21,7 +21,7 @@ En un ordinador, les pestanyes són a la part superior de la pàgina; en un mòb
 - **Documents**: els textos que estàs llegint o escrivint, més la Biblioteca de documents. Vegeu [Documents](documents.md).
 - **Gramàtica**: notes per nivell MECR, pràctica i la gramàtica de la lectura. Vegeu [Gramàtica](grammar.md).
 - **Verbs**: taules de conjugació, àudio i frases d'exemple. Vegeu [Verbs](verbs.md).
-- **Inici**: el teu Perfil, obert a la pestanya Inici, amb el que cal fer ara i on ets; les altres pestanyes són **Activitat**, **Avaluar**, **Vocabulari** i **Compte**. Vegeu [Perfil i progrés](profile.md).
+- **Inici**: el teu pla d'estudi, amb el que cal fer ara; **Progrés**, **Vocabulari**, **Activitat**, **Avaluar** i **Compte** són darrere del seu menú. Vegeu [Perfil i progrés](profile.md).
 
 La pestanya de la secció on ets queda ressaltada.
 
@@ -31,7 +31,7 @@ El botó **fr | en** de la barra de navegació mostra la llengua que aprens i la
 
 ## El menú del compte
 
-La teva foto de perfil és al final de la barra de navegació. En seleccionar-la s'obre un petit menú amb el teu nom, el teu correu electrònic i **Tancar sessió**.
+La teva foto de perfil és al final de la barra de navegació. En seleccionar-la s'obre un menú amb el teu nom i el teu correu electrònic, després **Progrés**, **Vocabulari**, **Activitat**, **Avaluar**, **Compte**, **Convida un amic**, **Política de privacitat**, **Condicions del servei**, **Contacte** i **Tancar sessió**. Al mòbil, les mateixes pàgines són darrere de **Més** (⋯) a dalt de l'Inici.
 
 ## El botó del coach
 

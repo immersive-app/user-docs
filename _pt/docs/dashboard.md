@@ -21,7 +21,7 @@ Num computador, os separadores correm ao longo do topo da página; num telemóve
 - **Documentos**: textos que está a ler ou a escrever, além da Biblioteca de documentos. Ver [Documentos](documents.md).
 - **Gramática**: notas por nível QECR, prática e a gramática da leitura. Ver [Gramática](grammar.md).
 - **Verbos**: tabelas de conjugação, áudio e frases de exemplo. Ver [Verbos](verbs.md).
-- **Início**: o seu Perfil, aberto no separador Início, com o que fazer a seguir e onde está; os outros separadores são **Atividade**, **Avaliar**, **Vocabulário** e **Conta**. Ver [Perfil e Progresso](profile.md).
+- **Início**: o seu plano de estudo, com o que fazer a seguir; **Progresso**, **Vocabulário**, **Atividade**, **Avaliar** e **Conta** estão por detrás do seu menu. Ver [Perfil e Progresso](profile.md).
 
 O separador da secção em que está fica realçado.
 
@@ -31,7 +31,7 @@ O botão **fr | en** na barra de navegação mostra a língua que está a aprend
 
 ## O menu da conta
 
-A sua foto de perfil fica no fim da barra de navegação. Ao selecioná-la, abre-se um pequeno menu com o seu nome próprio, o seu e-mail e **Terminar sessão**.
+A sua foto de perfil fica no fim da barra de navegação. Ao selecioná-la, abre-se um menu com o seu nome próprio e o seu e-mail, depois **Progresso**, **Vocabulário**, **Atividade**, **Avaliar**, **Conta**, **Convidar um amigo**, **Política de Privacidade**, **Termos de Serviço**, **Contactar** e **Terminar sessão**. No telemóvel, as mesmas páginas estão em **Mais** (⋯), no topo do Início.
 
 ## O botão do coach
 

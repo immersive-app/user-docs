@@ -30,6 +30,19 @@ En los dos casos, abre un nivel para ver sus áreas («Verbos», «Pronombres».
 
 La **búsqueda** de la parte superior encuentra notas por palabra clave; el botón del marcador muestra solo tus notas marcadas.
 
+## Tu plan
+
+**Tu plan**, en Inicio, enumera las diez notas de gramática que más vale la pena estudiar ahora en el idioma que aprendes, y por qué está cada una:
+
+- **Pendiente**: la nota tiene ejercicios pendientes de repaso.
+- **Te salió mal**: has empezado la nota y te está costando.
+- **Lista**: dominas su área en el nivel anterior.
+- **Siguiente**: las siguientes notas de tu nivel, en el orden del curso.
+
+Cada fila muestra el círculo y el nivel de la nota, y una marca cuando la has practicado hoy. La marca dura hasta mañana y la lista no se mueve mientras trabajas; el plan se vuelve a calcular cada vez que lo abres. Con el plan gratuito, una nota que no has desbloqueado indica que leerla usa una de tus notas nuevas, y cuántas te quedan este mes.
+
+**Practicar con tu plan** mezcla los ejercicios de las notas del plan en un solo repaso: primero los pendientes y después los nuevos, dentro de tu límite diario de tarjetas nuevas. Cuando has llegado a ese límite y no hay nada pendiente, lo dice y te ofrece en su lugar las notas que ya has empezado. Una nota abierta desde el plan tiene **Volver a tu plan** arriba.
+
 ## Dominio
 
 A medida que practicas, cada nota, área y nivel recibe una valoración de dominio: **Sin empezar**, **Principiante**, **En desarrollo**, **Intermedio**, **Competente** o **Fluido**. Sale de cómo te van las tarjetas de práctica de esas notas. Una nota que has abierto pero no has practicado está **Leída**.

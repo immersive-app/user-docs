@@ -21,7 +21,7 @@ Su un computer le schede corrono lungo la parte alta della pagina; su un telefon
 - **Documenti**: i testi che stai leggendo o scrivendo, più la Biblioteca di documenti. Vedi [Documenti](documents.md).
 - **Grammatica**: note per livello QCER, pratica e la grammatica della lettura. Vedi [Grammatica](grammar.md).
 - **Verbi**: tabelle di coniugazione, audio e frasi di esempio. Vedi [Verbi](verbs.md).
-- **Home**: il tuo Profilo, aperto sulla sua scheda Home, con la prossima cosa da fare e a che punto sei; le altre schede sono **Attività**, **Valutare**, **Vocabolario** e **Account**. Vedi [Profilo e progressi](profile.md).
+- **Home**: il tuo piano di studio, con la prossima cosa da fare; **Progressi**, **Vocabolario**, **Attività**, **Valutare** e **Account** sono dietro il suo menu. Vedi [Profilo e progressi](profile.md).
 
 La scheda della sezione in cui ti trovi è evidenziata.
 
@@ -31,7 +31,7 @@ Il pulsante **fr | en** nella barra di navigazione mostra la lingua che stai imp
 
 ## Il menu dell'account
 
-La tua immagine del profilo sta in fondo alla barra di navigazione. Selezionandola si apre un piccolo menu con il tuo nome, la tua email ed **Esci**.
+La tua immagine del profilo sta in fondo alla barra di navigazione. Selezionandola si apre un menu con il tuo nome e la tua email, poi **Progressi**, **Vocabolario**, **Attività**, **Valutare**, **Account**, **Invita un amico**, **Informativa sulla privacy**, **Termini di servizio**, **Contatto** ed **Esci**. Sul telefono, le stesse pagine sono dietro **Altro** (⋯) in cima alla Home.
 
 ## Il pulsante del coach
 

@@ -1,34 +1,34 @@
 ---
 title: Perfil y progreso
-description: Inicio, con lo siguiente que hacer, dónde estás y la prueba de nivel, y luego tu actividad, evaluaciones, vocabulario y ajustes de la cuenta.
+description: Inicio, tu plan de estudio con lo siguiente que hacer, y las páginas de su menú: Progreso, Vocabulario, Actividad, Evaluar y Cuenta.
 nav_order: 9
 lang: es
 ---
 
 # Perfil y progreso
 
-Tu Perfil es el centro de mando de todo lo que te concierne como estudiante: qué hacer ahora, dónde estás, qué has hecho, las palabras que has recogido y tu propia cuenta. Ábrelo con **Inicio**, la última pestaña de la navegación, que lo abre en su pestaña Inicio. Las pestañas son **Inicio**, **Actividad**, **Evaluar**, **Vocabulario** y **Cuenta**.
+Inicio es donde empiezas: tu plan de estudio, con lo único que hay que hacer ahora. Todo lo demás sobre ti como estudiante está detrás: **Progreso**, **Vocabulario**, **Actividad**, **Evaluar** y **Cuenta**. En el móvil, ábrelas desde **Más** (⋯) arriba en Inicio; en el ordenador, desde el menú de tu foto de perfil. Cada página tiene una forma de volver a Inicio.
 
 ---
 
 ## Inicio
 
-Inicio pone arriba lo único que toca hacer ahora, luego lo que te espera y después dónde estás.
+Inicio es tu plan de estudio, con lo único que hay que hacer ahora.
 
-- **Arriba**, el siguiente paso. Si tienes tarjetas pendientes en tus mazos, las cuenta («Tienes 3 tarjetas pendientes»), nombra el mazo que más tiene y ofrece **Empezar a repasar**. Si no hay nada pendiente, dice **Todo al día**, y **Continuar** abre la nota de gramática por la que seguir; mientras estás empezando, dice «Empieza en B1» («Empieza desde A1» hasta que indiques tu nivel), y **Empezar** abre la primera nota. Los ejercicios de gramática pendientes no se cuentan aquí: **Continuar** lleva a la nota en la que están. Debajo, tu nivel («Nivel **B1**, indicado por ti»), con **Cambiar**.
-- **Indica tu nivel**, hasta que tengas uno: toca el nivel que mejor te describa, o **Hacer la prueba de nivel** si el idioma tiene una (ver [Prueba de nivel](#prueba-de-nivel)). Una prueba empezada y sin terminar se te vuelve a ofrecer, con **Seguir con la prueba**.
-- **Lectura**: el libro o el texto que estás leyendo (**Seguir leyendo**), y el siguiente texto de la biblioteca de tu nivel, con **Empezar**. Si no hay ninguno de los dos, **Explorar** lleva a la biblioteca.
-- **Gramática por nivel**: cada nivel con tu dominio y sus tarjetas de gramática pendientes, y cada una de sus áreas sombreada según tu dominio. En un móvil, toca un nivel para ver sus áreas, con **Abrir B1** y **Ponte a prueba en B1**; en una pantalla más ancha se ven todas las áreas, y el botón con una marca de verificación junto al dominio de un nivel abre su test (ver [Ponte a prueba](grammar/grammar-practice.md#ponte-a-prueba)).
-- **Mazos pendientes**: hasta cinco mazos con tarjetas pendientes, primero el que más tiene, y **Todos los mazos**. Si ninguno tiene nada pendiente, dice **Nada pendiente en tus mazos**; si aún no tienes ningún mazo, **Empieza con un mazo ya hecho** lleva a la biblioteca.
-- **Esta semana**, en cuanto tengas tarjetas, documentos o vocabulario: los días que estudiaste de los últimos siete, y las sesiones, el tiempo de estudio y los repasos de la semana. Una cuenta, nunca una racha: un día libre no te hace perder nada.
+- **Arriba**, el idioma que aprendes y tu nivel (**Elige nivel** mientras no tengas uno): tócalo para cambiar de nivel. Al lado, cuántas tarjetas tienes pendientes en tus mazos.
+- **Un botón principal.** Con tarjetas pendientes en tus mazos, **Repasar 3 tarjetas** abre el mazo que más tiene. Sin nada pendiente, **Continuar** abre la nota de gramática por la que vas (**Empezar** mientras eres nuevo). Los ejercicios de gramática pendientes no se cuentan aquí: **Continuar** lleva a la nota en la que están. Una prueba de nivel sin terminar ocupa el lugar del botón, con **Seguir con la prueba**.
+- **Seguir leyendo**, solo mientras lees un libro o un texto: una fila que lo abre donde lo dejaste.
+- **Primeros pasos**, en tus primeros días, encima del plan.
+- **Tu plan**: las diez notas de gramática que más vale la pena estudiar ahora, con **Practicar con tu plan**. Ver [Tu plan](grammar.md#tu-plan).
+- **Gramática por nivel**: una línea de A1 a C1, cada nivel con un círculo que se llena a medida que crece tu dominio. Abre el mapa de gramática en la página de Gramática.
 
-**Dónde estás**, también en cuanto hayas empezado. Immersive mide la **comprensión** y la **producción** por separado, porque entender va legítimamente por delante de hablar y escribir — esa diferencia es el método funcionando, no un problema. **Comprensión** muestra el nivel que te diste, con la evidencia que se va acumulando debajo para Lectura y Escucha. **Producción** muestra la calificación mediana de tu escritura corregida, con la evidencia para Escritura y Habla (escritura calificada, evaluaciones de compañeros).
+En el ordenador, Inicio tiene dos columnas: el plan a la izquierda; el botón principal, Seguir leyendo y Gramática por nivel a la derecha.
 
-**Idiomas.** Primero el idioma que estás aprendiendo, con su nivel (**Nivel sin definir** hasta que elijas uno), y luego los idiomas que hablas, con **Editar** para cambiarlos. Las comparaciones y las pistas los usan.
+En la app de iOS, **Escanear**, arriba en Inicio, abre las acciones de la cámara: **Escanear una página** (en un texto nuevo), **Escanear el código de un compañero** y **Mostrar mi código** (ver [Evaluar](#evaluar)).
 
 ### Prueba de nivel
 
-La prueba de nivel averigua tu nivel en el idioma que aprendes, para que no tengas que adivinarlo. Se ofrece cuando las notas de gramática de ese idioma tienen ejercicios suficientes: en Inicio, bajo **Indica tu nivel**, mientras no tengas nivel, y en la cuadrícula de idiomas de tu primer inicio de sesión (**¿No sabes tu nivel? Haz la prueba de nivel**).
+La prueba de nivel averigua tu nivel en el idioma que aprendes, para que no tengas que adivinarlo. Se ofrece cuando las notas de gramática de ese idioma tienen ejercicios suficientes: en **Primeros pasos**, en Inicio, mientras no tengas nivel, y en la cuadrícula de idiomas de tu primer inicio de sesión (**¿No sabes tu nivel? Haz la prueba de nivel**).
 
 - Empieza en A1 y hace hasta cinco preguntas por nivel, una a una, sacadas de las notas de gramática de ese nivel. Son tus propias tarjetas de gramática, creadas en **Práctica de gramática** igual que lo hace un test (ver [Ponte a prueba](grammar/grammar-practice.md#ponte-a-prueba)): elige una opción o escribe la respuesta y pulsa **Comprobar**. **Saltar** se salta una pregunta que no sepas.
 - Un nivel queda superado cuando respondes al menos a tres de sus preguntas y al menos tres de cada cinco respuestas son correctas. Entonces empieza el siguiente nivel, hasta C1, así que las preguntas se vuelven más difíciles mientras sigas el ritmo; un nivel no superado termina la prueba. Como mucho son 25 preguntas.
@@ -37,7 +37,17 @@ La prueba de nivel averigua tu nivel en el idioma que aprendes, para que no teng
 
 El resultado, **Tu nivel**, muestra el nivel en el que quedas: el último nivel superado contando desde A1, o A1 si no superaste ninguno. Se guarda enseguida como tu nivel en ese idioma, del que parten Inicio y la página de Gramática. **Por nivel** lista cada nivel preguntado, con cuántas acertaste y cuántas respondiste, **Superado** o **Todavía no**. Cada pregunta que has respondido es ahora una tarjeta en tus mazos y vuelve para repasar como cualquier otra.
 
-Inicio solo ofrece la prueba mientras no tengas un nivel indicado. Después, **Cambiar**, junto a tu nivel, fija otro a mano.
+Una vez indicado tu nivel, el idioma y el nivel de arriba en Inicio abren un cuadro para cambiarlo a mano.
+
+## Progreso
+
+Lo que has hecho y dónde estás:
+
+- **Esta semana**, en cuanto tengas tarjetas, documentos o vocabulario: los días que estudiaste de los últimos siete, y las sesiones, el tiempo de estudio y los repasos de la semana. Una cuenta, nunca una racha: un día libre no te hace perder nada.
+
+**Dónde estás**, también en cuanto hayas empezado. Immersive mide la **comprensión** y la **producción** por separado, porque entender va legítimamente por delante de hablar y escribir — esa diferencia es el método funcionando, no un problema. **Comprensión** muestra el nivel que te diste, con la evidencia que se va acumulando debajo para Lectura y Escucha. **Producción** muestra la calificación mediana de tu escritura corregida, con la evidencia para Escritura y Habla (escritura calificada, evaluaciones de compañeros).
+
+**Idiomas.** Primero el idioma que estás aprendiendo, con su nivel (**Nivel sin definir** hasta que elijas uno), y luego los idiomas que hablas, con **Editar** para cambiarlos. Las comparaciones y las pistas los usan.
 
 ## Actividad
 
@@ -55,13 +65,15 @@ Después de estudiar con un compañero, podéis intercambiar evaluaciones rápid
 - **Mostrar mi código** muestra tu código como un código QR, con el código debajo. Tu compañero escanea el código QR con la cámara de su teléfono, o escribe el código. Los códigos duran 10 minutos y sirven una vez.
 - Para evaluar a un compañero, escanea el código QR de su pantalla con la cámara de tu teléfono, o elige **Introducir un código** y escríbelo. Después elige una impresión, añade una frase si quieres y envíala.
 
-Las evaluaciones que das y recibes se listan en la pestaña, y las evaluaciones de habla cuentan como evidencia en **Dónde estás**, en Inicio.
+Las evaluaciones que das y recibes aparecen en la página, y las evaluaciones orales cuentan como evidencia en **Dónde estás**, en [Progreso](#progreso).
 
 ## Vocabulario
 
 Las palabras y frases que has recogido mientras estudias, con búsqueda y filtros. Las palabras que tocas y las entradas que guardas son tarjetas de tu mazo **Mi vocabulario**, con **Estudiar** en la parte superior de la pestaña. Ver [Vocabulario](vocabulary.md).
 
 ## Cuenta
+
+Arriba, tu foto, tu nombre, dónde estás y desde cuándo aprendes, con **Sobre ti** mientras no lo hayas respondido.
 
 Todo lo administrativo vive aquí:
 

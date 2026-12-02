@@ -30,6 +30,19 @@ Nos dois casos, abra um nível para ver as suas áreas («Verbos», «Pronomes»
 
 A **pesquisa** no topo encontra notas por palavra-chave; o botão do marcador mostra apenas as notas que marcou.
 
+## O seu plano
+
+**O seu plano**, no Início, lista as dez notas de gramática que mais vale a pena estudar a seguir na língua que está a aprender, e porque está lá cada uma:
+
+- **A rever**: a nota tem exercícios para rever.
+- **Correu mal**: começou a nota e está a correr mal.
+- **Pronta**: domina a sua área no nível anterior.
+- **Seguinte**: as notas seguintes do seu nível, pela ordem do curso.
+
+Cada linha mostra o círculo e o nível da nota, e um visto depois de a ter praticado hoje. O visto fica até amanhã e a lista não se mexe enquanto trabalha; o plano é calculado de novo sempre que o abre. No plano gratuito, uma nota que não desbloqueou indica que lê-la usa uma das suas notas novas, e quantas lhe restam este mês.
+
+**Praticar com o seu plano** mistura os exercícios das notas do plano numa só revisão: primeiro os que estão para rever, depois os novos, dentro do seu limite diário de cartões novos. Quando chegou a esse limite e não há nada para rever, di-lo e propõe em vez disso as notas que já começou. Uma nota aberta a partir do plano tem **Voltar ao seu plano** no topo.
+
 ## Domínio
 
 À medida que pratica, cada nota, área e nível recebe uma classificação de domínio: **Por começar**, **Principiante**, **Em desenvolvimento**, **Intermédio**, **Proficiente** ou **Fluente**. Vem de como estão a correr os seus cartões de prática dessas notas. Uma nota que abriu mas ainda não praticou fica **Lida**.
