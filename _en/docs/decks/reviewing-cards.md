@@ -93,10 +93,6 @@ Each deck introduces 20 new cards a day. **Settings**, under the deck's **Start 
 
 On the Decks page, the clock opens your **Review history**: every session, newest first and grouped by day, with the deck, the mode, the number of cards, how many you recalled, and how long it took. When a session had cards graded Again or Hard, **to revisit** starts a short session with just those cards, in the same mode. Revisits are real reviews: they update the schedule like any other.
 
-## The daily review email
-
-When cards are waiting, Immersive can email you each morning. See [Navigation](../dashboard.md#the-daily-review-email).
-
 ## Further reading
 
 - [Creating decks](creating-decks.md)

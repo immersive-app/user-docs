@@ -36,10 +36,24 @@ Con la sesión iniciada, **Invitar a un amigo**, en el pie de las páginas públ
 ## Correos de Immersive
 
 - **Correos de la cuenta**: confirmar tu dirección, restablecer tu contraseña, desbloquear tu cuenta.
-- **El correo diario de repaso**, cuando tus mazos tienen tarjetas esperando; desactívalo o actívalo en **Perfil → Cuenta → Correos**. Ver [Navegación](dashboard.md#el-correo-diario-de-repaso).
+- **Los correos de aprendizaje**: recordatorios para practicar, tu progreso y tus logros, y funciones que probar. Ver [Correos de aprendizaje](#correos-de-aprendizaje), más abajo.
 - **Las exportaciones a Anki** que pidas, con el archivo del mazo adjunto. Ver [Gestionar mazos](decks/managing-decks.md#exportar-a-anki).
 - **Los enlaces de inicio de sesión** que pidas en la página Anki, para descargar un mazo o leer la nota de gramática de una de sus tarjetas.
 - **Tus datos personales**, cuando los pidas (abajo).
+
+## Correos de aprendizaje
+
+Los correos de aprendizaje te recuerdan que practiques, te cuentan cómo avanzas y qué has logrado y, de vez en cuando, te proponen probar algo de Immersive. Están escritos en el idioma de la interfaz y tratan del idioma que aprendes.
+
+Para elegir cada cuánto llegan, abre **Perfil → Cuenta → Correos** y, en **Correos de aprendizaje**, elige **Cada semana**, **Cada dos semanas**, **Cada mes** o **Desactivados**, y después **Guardar**. Llegan cada semana mientras no elijas otra cosa; si habías dejado de recibir el correo diario de repaso, empiezan en **Desactivados**.
+
+Llegan a las 8:00 de tu zona horaria: los lunes si son semanales, un lunes sí y otro no si son cada dos semanas, y el mismo día de cada mes si son mensuales. Después de elegir, el primero llega el lunes siguiente. Immersive solo envía uno cuando tiene algo útil que contar, así que puede pasar una semana sin ninguno.
+
+Cuando varios correos seguidos pasan sin que abras ninguno de sus enlaces, llegan con menos frecuencia: de cada semana pasan a cada dos semanas, luego a cada mes, y después quedan en pausa. Una línea bajo **Correos de aprendizaje** te lo indica. Para volver a recibirlos, o cambiar el ritmo, elige una frecuencia y después **Guardar**. Marca **Mantener esta frecuencia** para que conserven el ritmo que has elegido.
+
+Cada correo tiene un solo propósito: un logro que has alcanzado, tu práctica reciente, una invitación a volver después de una pausa, o un primer paso si aún no has empezado. Cuando has practicado, dice cuántos días, en un periodo como «Tus últimos siete días» o «Desde nuestro último correo», con los textos que has abierto o enviado a corregir. Propone como mucho una cosa que hacer: tu próxima sesión de práctica de gramática, el texto que estabas leyendo o algo nuevo que probar, por ejemplo. Nunca cuenta las tarjetas que tienes pendientes.
+
+Al final, una línea dice cada cuánto recibes el correo. **Cambiar la frecuencia** abre este ajuste en tu cuenta, y **Cancelar suscripción** desactiva los correos de aprendizaje cuando lo confirmas. Los enlaces para darse de baja de los antiguos correos diarios de repaso y semanales de práctica también desactivan los correos de aprendizaje. Para volver a recibirlos, elige una frecuencia en tu cuenta.
 
 ## Tus datos
 

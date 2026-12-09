@@ -1,6 +1,6 @@
 ---
 title: Navegació
-description: Les cinc pestanyes, el menú del compte, el botó del coach, la lectura i el repàs a pantalla completa, i el correu diari de repàs.
+description: Les cinc pestanyes, el menú del compte, el botó del coach, i la lectura i el repàs a pantalla completa.
 nav_order: 2
 lang: ca
 ---
@@ -43,12 +43,6 @@ Dos llocs amaguen la navegació perquè et puguis concentrar:
 
 - **El lector.** Obrir un document només mostra el text i els seus controls. El botó de tancar (X) et torna als teus documents.
 - **Les sessions de repàs.** La targeta ocupa tota la pantalla. La X a la part superior de la targeta et torna a la baralla; cada qualificació que dones es desa a mesura que avances.
-
-## El correu diari de repàs
-
-Quan les teves baralles tenen targetes esperant, Immersive envia un correu al dia cap a les 7:00 de la teva zona horària. L'assumpte diu què t'espera («3 targetes pendents avui» o «5 targetes noves per aprendre avui»). El correu llista cada baralla amb els seus recomptes i dos enunciats d'exemple, i cada baralla té el seu propi enllaç **Comença a repassar** que obre la sessió de repàs d'aquella baralla.
-
-El correu està activat tret que l'aturis. **Deixa de rebre aquest correu diari**, al final de cada correu, el desactiva amb un sol clic, i **Perfil → Compte → Correus** té el mateix interruptor, perquè el puguis tornar a activar. Aturar el correu no atura mai els teus repassos.
 
 ## Per llegir més
 

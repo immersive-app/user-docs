@@ -36,10 +36,24 @@ Com sessão iniciada, **Convidar um amigo**, no rodapé das páginas públicas d
 ## E-mails do Immersive
 
 - **E-mails da conta**: confirmar o seu endereço, redefinir a palavra-passe, desbloquear a conta.
-- **O e-mail diário de revisão**, quando os seus baralhos têm cartões à espera; desative-o ou ative-o em **Perfil → Conta → E-mails**. Ver [Navegação](dashboard.md#o-e-mail-diário-de-revisão).
+- **Os e-mails de aprendizagem**: lembretes para praticar, o seu progresso e as suas conquistas, e funcionalidades a experimentar. Ver [E-mails de aprendizagem](#e-mails-de-aprendizagem), mais abaixo.
 - **Exportações para o Anki** que pedir, com o ficheiro do baralho em anexo. Ver [Gerir baralhos](decks/managing-decks.md#exportar-para-o-anki).
 - **As ligações de início de sessão** que pedir na página Baralhos Anki, para descarregar um baralho ou ler a nota de gramática de um dos seus cartões.
 - **Os seus dados pessoais**, quando os pedir (abaixo).
+
+## E-mails de aprendizagem
+
+Os e-mails de aprendizagem trazem lembretes para praticar, notícias do seu progresso e das suas conquistas e, de vez em quando, uma funcionalidade do Immersive a experimentar. São escritos no idioma em que usa a aplicação e falam da língua que está a aprender.
+
+Para escolher com que frequência chegam, abra **Perfil → Conta → E-mails** e, em **E-mails de aprendizagem**, escolha **Todas as semanas**, **De duas em duas semanas**, **Todos os meses** ou **Desativados** e depois **Guardar**. Chegam todas as semanas enquanto não escolher outra opção; se tinha deixado de receber o e-mail diário de revisão, começam em **Desativados**.
+
+Chegam às 8:00 no seu fuso horário: à segunda-feira se forem semanais, de duas em duas segundas-feiras se forem quinzenais, e no mesmo dia de cada mês se forem mensais. Depois de escolher, o primeiro chega na segunda-feira seguinte. O Immersive só envia um e-mail quando tem algo útil a dizer, por isso pode passar uma semana sem nenhum.
+
+Quando vários e-mails seguidos passam sem que siga nenhuma das ligações que contêm, começam a chegar com menos frequência: de todas as semanas para de duas em duas semanas, depois para todos os meses, e por fim o envio é suspenso. Uma linha em **E-mails de aprendizagem** indica-o. Para voltar a recebê-los, ou mudar o ritmo, escolha uma frequência e depois **Guardar**. Marque **Manter esta frequência** para que mantenham o ritmo que escolheu.
+
+Cada e-mail tem um só objetivo: uma conquista alcançada, a sua prática recente, um convite para voltar depois de uma pausa, ou um primeiro passo se ainda não começou. Quando praticou, indica em quantos dias, num período como «Os seus últimos sete dias» ou «Desde o nosso último e-mail», com os textos que abriu ou enviou para correção. Propõe no máximo uma coisa a fazer: a sua próxima atividade de gramática, o texto que estava a ler ou uma funcionalidade a experimentar, por exemplo. Nunca conta os cartões que tem para rever.
+
+No fim, uma linha indica com que frequência recebe o e-mail. **Alterar a frequência** abre esta definição na sua conta, e **Cancelar inscrição** desativa os e-mails de aprendizagem depois de confirmar. As ligações de cancelamento dos antigos e-mails diários de revisão e semanais de treino também desativam os e-mails de aprendizagem. Para voltar a recebê-los, escolha uma frequência na sua conta.
 
 ## Os seus dados
 

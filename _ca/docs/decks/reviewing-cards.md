@@ -94,10 +94,6 @@ Cada baralla introdueix 20 targetes noves al dia. **Configuració**, sota **Come
 
 A la pàgina de Baralles, el rellotge obre el teu **Historial de repassos**: cada sessió, la més recent primer i agrupades per dia, amb la baralla, el mode, el nombre de targetes, quantes n'has recordat i quant de temps ha durat. Quan una sessió ha tingut targetes qualificades amb Una altra vegada o Difícil, **per repassar** comença una sessió curta només amb aquelles targetes, en el mateix mode. Aquestes revisions són repassos reals: actualitzen el calendari com qualsevol altre.
 
-## El correu diari de repàs
-
-Quan hi ha targetes esperant, Immersive et pot enviar un correu cada matí. Vegeu [Navegació](../dashboard.md#el-correu-diari-de-repàs).
-
 ## Per llegir més
 
 - [Crear baralles](creating-decks.md)

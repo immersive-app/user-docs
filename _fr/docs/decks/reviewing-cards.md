@@ -94,10 +94,6 @@ Chaque paquet introduit 20 nouvelles cartes par jour. **Réglages**, sous **Comm
 
 Sur la page Paquets, l'horloge ouvre votre **Historique des révisions** : chaque session, la plus récente d'abord et regroupée par jour, avec le paquet, le mode, le nombre de cartes, combien retenues et la durée. Quand une session a eu des cartes notées Encore ou Difficile, **à revoir** lance une courte session avec ces seules cartes, dans le même mode. Ces reprises sont de vraies révisions : elles mettent à jour le calendrier comme les autres.
 
-## L'e-mail quotidien de révision
-
-Quand des cartes attendent, Immersive peut vous envoyer un e-mail chaque matin. Voir [Navigation](../dashboard.md#le-mail-quotidien-de-révision).
-
 ## Pour aller plus loin
 
 - [Créer des paquets](creating-decks.md)

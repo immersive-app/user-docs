@@ -36,10 +36,24 @@ Amb la sessió iniciada, **Convida un amic** al peu de les pàgines públiques d
 ## Correus d'Immersive
 
 - **Correus del compte**: confirmar l'adreça, restablir la contrasenya, desbloquejar el compte.
-- **El correu diari de repàs**, quan les teves baralles tenen targetes esperant; desactiva'l o activa'l a **Perfil → Compte → Correus**. Vegeu [Navegació](dashboard.md#el-correu-diari-de-repàs).
+- **Els correus d'aprenentatge**: recordatoris per practicar, el teu progrés i els teus èxits, i funcions per provar. Vegeu [Correus d'aprenentatge](#correus-daprenentatge), més avall.
 - Les **exportacions a Anki** que demanes, amb el fitxer de la baralla adjunt. Vegeu [Gestionar baralles](decks/managing-decks.md#exportar-a-anki).
 - **Els enllaços d'inici de sessió** que demanes a la pàgina d'Anki, per baixar una baralla o llegir la nota de gramàtica d'una de les seves targetes.
 - **Les teves dades personals**, quan les demanes (a sota).
+
+## Correus d'aprenentatge
+
+Els correus d'aprenentatge et recorden que practiquis, t'expliquen com avances i què has aconseguit i, de tant en tant, et proposen alguna funció d'Immersive que val la pena provar. Estan escrits en l'idioma de la interfície i parlen de la llengua que aprens.
+
+Per triar cada quan arriben, obre **Perfil → Compte → Correus** i, a **Correus d'aprenentatge**, tria **Cada setmana**, **Cada dues setmanes**, **Cada mes** o **Desactivats**, i després **Desar**. Arriben cada setmana mentre no triïs una altra opció; si havies deixat de rebre el correu diari de repàs, d'entrada estan **Desactivats**.
+
+Arriben a les 8:00 de la teva zona horària: els dilluns si són setmanals, un dilluns sí i un no si són cada dues setmanes, i el mateix dia de cada mes si són mensuals. Després de triar, el primer arriba el dilluns següent. Immersive només n'envia un quan té alguna cosa útil per explicar-te, de manera que pot passar una setmana sense cap.
+
+Quan diversos correus seguits passen sense que segueixis cap dels seus enllaços, arriben menys sovint: de cada setmana passen a cada dues setmanes, després a cada mes, i finalment s'aturen temporalment. Una línia a **Correus d'aprenentatge** t'ho indica. Per tornar-los a rebre, o canviar el ritme, tria una freqüència i després **Desar**. Marca **Mantén aquesta freqüència** perquè mantinguin el ritme que has triat.
+
+Cada correu té un sol propòsit: una fita que has assolit, la teva pràctica recent, una invitació a tornar després d'una pausa, o un primer pas si encara no has començat. Quan has practicat, diu quants dies, en un període com «Els teus últims set dies» o «Des del nostre últim correu», amb els textos que has obert o enviat a corregir. Proposa com a molt una cosa per fer: la teva pròxima activitat de gramàtica, el text que llegies o una funció per provar, per exemple. No compta mai les targetes que tens pendents.
+
+Al final, una línia diu cada quan reps el correu. **Canvia la freqüència** obre aquest ajust al teu compte, i **Cancel·la la subscripció** desactiva els correus d'aprenentatge quan ho confirmes. Els enllaços per donar-se de baixa dels antics correus diaris de repàs i setmanals de pràctica també desactiven els correus d'aprenentatge. Per tornar-los a rebre, tria una freqüència al teu compte.
 
 ## Les teves dades
 
