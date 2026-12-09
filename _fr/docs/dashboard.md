@@ -11,7 +11,7 @@ Une fois connecté, tout dans Immersive est à un ou deux gestes. Cette page fai
 
 ## Où vous arrivez
 
-Votre toute première connexion vous fait passer par la vérification des langues. **Confirmer** vous amène ensuite à l'**Accueil** ou, si vous avez choisi **Vous ne connaissez pas votre niveau ? Passez le test de niveau**, d'abord au [test de niveau](profile.md#test-de-niveau) (voir [Bien démarrer](../index.md#créer-un-compte)). Par la suite, la connexion vous amène aussi à l'**Accueil**, ou à la page que vous ouvriez quand Immersive vous a demandé de vous connecter. Le logo Immersive mène à la **bibliothèque de verbes**.
+Après l'inscription, vous arrivez sur l'**Accueil**, où l'encadré **Premiers pas** vous demande votre niveau (voir [Créer un compte](../index.md#créer-un-compte)). Par la suite, la connexion vous amène aussi à l'**Accueil**, ou à la page que vous ouvriez quand Immersive vous a demandé de vous connecter. Le logo Immersive mène à la **bibliothèque de verbes**.
 
 ## Les onglets
 

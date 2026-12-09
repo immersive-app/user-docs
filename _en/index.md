@@ -85,12 +85,14 @@ Everything is free during the beta.
 
 ## Creating an account
 
-1. Choose **Sign up**. The first screen is your **language grid**: for each of the six languages, mark **I speak it** or **I'm learning it** and pick your level, from A1 ("I know a few words and phrases.") up to C2 or **Native**. If you are learning more than one, use **Set as learning language** on the one to study now. Pick a **Display language**, and press **Continue**.
-2. Fill in the account form (first name, last name, email, and a password of at least 6 characters) and choose **Create account**.
-3. Open the confirmation email and follow its link. You cannot sign in until the address is confirmed.
-4. On your first sign-in, Immersive shows the language grid again, filled in, so you can check it. Press **Confirm** and you land on **Home**, which offers the first thing to do. If you are not sure of your level, choose **Not sure of your level? Take the level test** instead: the grid is saved the same way, and the [level test](docs/profile.md#level-test) sets your level for you. It is offered where the language you are learning has one.
+1. Choose **Sign up**. The screen asks **Which language do you want to learn?**: tap the language. Under the title, a line says which language Immersive explains it in, the one your device uses ("Explained in English."); **Change** picks another.
+2. Choose **Continue with Apple**, **Continue with Google**, or **Use my email** and enter your email address. Your account is made at once, and you are signed in.
+3. With your email, the next screen asks **Your name**, and a password if you want one (**Password (optional)**). Without a password you stay signed in on that device, and **Forgot password?** on the log-in page sets one later. Choose **Continue** and you land on **Home**.
+4. With your email, a banner at the top of the app asks you to confirm your address: follow the link in the email Immersive sent you. **Send it again** sends the link again. You can use Immersive in the meantime.
 
-Or choose **Continue with Apple** or **Continue with Google** on the sign-up page: your Apple ID or Google account creates the account, already confirmed, and you go straight to the language grid. See [Your account](docs/account.md#signing-in).
+With Apple or Google, your account is already confirmed and you go straight to **Home**. See [Your account](docs/account.md#signing-in). In the iOS and Android apps, the screen offers **Continue with Apple or Google**, which takes you to the app's own sign-in screen.
+
+On **Home**, the **First steps** box asks your level in the language you are learning, or offers the [level test](docs/profile.md#level-test) to find it. See [Getting started](docs/getting-started.md#your-first-session).
 
 A friend who already uses Immersive can also invite you by email; see [Your account](docs/account.md#invitations).
 

@@ -11,7 +11,7 @@ Un cop has iniciat sessió, tot a Immersive és a un o dos tocs de distància. A
 
 ## On arribes
 
-El primer cop que inicies sessió, passes per la comprovació d'idiomes. Després, **Confirma** et porta a l'**Inici** o, si has triat **No saps el teu nivell? Fes la prova de nivell**, primer a la [prova de nivell](profile.md#prova-de-nivell) (vegeu [Primers passos](../index.md#crear-un-compte)). A partir d'aleshores, iniciar sessió també et porta a l'**Inici**, o a la pàgina que anaves a obrir quan Immersive et va demanar que iniciessis sessió. El logotip d'Immersive porta a la **biblioteca de verbs**.
+Quan et registres arribes a l'**Inici**, on el quadre **Primers passos** et pregunta el teu nivell (vegeu [Crear un compte](../index.md#crear-un-compte)). A partir d'aleshores, iniciar sessió també et porta a l'**Inici**, o a la pàgina que anaves a obrir quan Immersive et va demanar que iniciessis sessió. El logotip d'Immersive porta a la **biblioteca de verbs**.
 
 ## Les pestanyes
 

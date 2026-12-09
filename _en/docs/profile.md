@@ -27,7 +27,7 @@ In the iOS app, **Scan** at the top of Home opens the camera's actions: **Scan a
 
 ### Level test
 
-The level test finds your level in the language you are learning, so you do not have to guess it. It is offered where that language's grammar notes have exercises enough: in **First steps** on Home, until you have a level, and on the language grid of your first sign-in (**Not sure of your level? Take the level test**).
+The level test finds your level in the language you are learning, so you do not have to guess it. It is offered where that language's grammar notes have exercises enough: in **First steps** on Home, until you have a level.
 
 - It starts at A1 and asks up to five questions a level, one at a time, from that level's grammar notes. They are your own grammar cards, made in **Grammar practice** as a quiz makes them (see [Test yourself](grammar/grammar-practice.md#test-yourself)): pick an option or type the answer, then **Check**. **Skip** passes over a question you do not know.
 - A level is passed when you answer at least three of its questions and at least three in five of your answers are right. Then the next level starts, up to C1, so the questions get harder while you keep up; a level not passed ends the test. At most it asks 25 questions.

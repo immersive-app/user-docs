@@ -11,7 +11,7 @@ Depois de iniciar sessão, tudo no Immersive fica a um ou dois toques de distân
 
 ## Onde começa
 
-O seu primeiro início de sessão passa pela verificação das línguas. Depois, **Confirmar** leva-o ao **Início** ou, se escolheu **Não sabe o seu nível? Faça o teste de nível**, primeiro ao [teste de nível](profile.md#teste-de-nível) (ver [Começar](../index.md#criar-uma-conta)). A partir daí, iniciar sessão também o leva ao **Início**, ou à página que estava a abrir quando o Immersive lhe pediu para iniciar sessão. O logótipo do Immersive leva à **biblioteca de verbos**.
+Depois de se registar, chega ao **Início**, onde o quadro **Primeiros passos** pergunta o seu nível (ver [Criar uma conta](../index.md#criar-uma-conta)). A partir daí, iniciar sessão também o leva ao **Início**, ou à página que estava a abrir quando o Immersive lhe pediu para iniciar sessão. O logótipo do Immersive leva à **biblioteca de verbos**.
 
 ## Os separadores
 

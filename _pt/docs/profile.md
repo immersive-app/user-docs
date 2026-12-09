@@ -28,7 +28,7 @@ Na app iOS, **Digitalizar**, no topo do Início, abre as ações da câmara: **D
 
 ### Teste de nível
 
-O teste de nível descobre o seu nível na língua que está a aprender, para que não tenha de o adivinhar. É proposto quando as notas de gramática dessa língua têm exercícios suficientes: em **Primeiros passos**, no Início, enquanto não tiver um nível, e na grelha de idiomas do seu primeiro início de sessão (**Não sabe o seu nível? Faça o teste de nível**).
+O teste de nível descobre o seu nível na língua que está a aprender, para que não tenha de o adivinhar. É proposto quando as notas de gramática dessa língua têm exercícios suficientes: em **Primeiros passos**, no Início, enquanto não tiver um nível.
 
 - Começa no A1 e faz até cinco perguntas por nível, uma de cada vez, tiradas das notas de gramática desse nível. São os seus próprios cartões de gramática, criados em **Prática de gramática** como faz um teste (ver [Teste-se](grammar/grammar-practice.md#teste-se)): escolha uma opção ou escreva a resposta e prima **Verificar**. **Saltar** passa à frente uma pergunta que não saiba.
 - Um nível fica aprovado quando responde a pelo menos três das suas perguntas e pelo menos três em cada cinco respostas estão certas. Começa então o nível seguinte, até ao C1, por isso as perguntas ficam mais difíceis enquanto acompanhar; um nível não aprovado termina o teste. No máximo, são 25 perguntas.

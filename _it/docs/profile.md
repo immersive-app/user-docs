@@ -28,7 +28,7 @@ Nell'app iOS, **Scansiona**, in cima alla Home, apre le azioni della fotocamera:
 
 ### Test di livello
 
-Il test di livello trova il tuo livello nella lingua che stai imparando, così non devi indovinarlo. È proposto quando le note di grammatica di quella lingua hanno abbastanza esercizi: in **Primi passi**, nella Home, finché non hai un livello, e nella griglia delle lingue del tuo primo accesso (**Non sai il tuo livello? Fai il test di livello**).
+Il test di livello trova il tuo livello nella lingua che stai imparando, così non devi indovinarlo. È proposto quando le note di grammatica di quella lingua hanno abbastanza esercizi: in **Primi passi**, nella Home, finché non hai un livello.
 
 - Parte da A1 e fa fino a cinque domande per livello, una alla volta, tratte dalle note di grammatica di quel livello. Sono le tue carte di grammatica, create in **Pratica di grammatica** come fa un test (vedi [Mettiti alla prova](grammar/grammar-practice.md#mettiti-alla-prova)): scegli un'opzione o scrivi la risposta, poi **Verifica**. **Salta** passa oltre una domanda che non sai.
 - Un livello è superato quando rispondi ad almeno tre delle sue domande e almeno tre risposte su cinque sono giuste. Allora comincia il livello successivo, fino a C1, quindi le domande diventano più difficili finché tieni il passo; un livello non superato chiude il test. Al massimo sono 25 domande.

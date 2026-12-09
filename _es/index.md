@@ -86,12 +86,14 @@ Todo es gratuito durante la beta.
 
 ## Crear una cuenta
 
-1. Elige **Registrarse**. La primera pantalla es tu **cuadrícula de idiomas**: para cada uno de los seis idiomas, marca **Lo hablo** o **Lo estoy aprendiendo** y elige tu nivel, desde A1 («Conozco algunas palabras y frases.») hasta C2 o **Nativo**. Si aprendes más de uno, usa **Establecer como idioma de aprendizaje** en el que quieras estudiar ahora. Elige un **Idioma de la interfaz** y pulsa **Continuar**.
-2. Rellena el formulario de la cuenta (nombre, apellido, correo electrónico y una contraseña de al menos 6 caracteres) y elige **Crear cuenta**.
-3. Abre el correo de confirmación y sigue su enlace. No puedes iniciar sesión hasta que la dirección esté confirmada.
-4. La primera vez que inicias sesión, Immersive vuelve a mostrar la cuadrícula de idiomas, ya rellenada, para que la compruebes. Pulsa **Confirmar** y llegas a **Inicio**, que te propone lo primero que hacer. Si no tienes claro tu nivel, elige en su lugar **¿No sabes tu nivel? Haz la prueba de nivel**: la cuadrícula se guarda igual, y la [prueba de nivel](docs/profile.md#prueba-de-nivel) fija tu nivel por ti. Se ofrece cuando el idioma que aprendes tiene una.
+1. Elige **Registrarse**. La pantalla pregunta **¿Qué idioma quieres aprender?**: toca el idioma. Bajo el título, una línea indica en qué idioma te lo explica Immersive, el de tu dispositivo («Explicado en español.»); **Cambiar** elige otro.
+2. Elige **Continuar con Apple**, **Continuar con Google**, o **Usar mi email** y escribe tu dirección de correo. Tu cuenta se crea al momento y ya tienes la sesión iniciada.
+3. Con tu correo, la pantalla siguiente pide **Tu nombre**, y una contraseña si quieres (**Contraseña (opcional)**). Sin contraseña sigues con la sesión iniciada en ese dispositivo, y **¿Olvidaste tu contraseña?**, en la página de acceso, te permite crear una más adelante. Elige **Continuar** y llegas a **Inicio**.
+4. Con tu correo, un aviso en la parte superior de la aplicación te pide que confirmes tu dirección: sigue el enlace del correo que te ha enviado Immersive. **Volver a enviar el enlace** te lo envía de nuevo. Mientras tanto, puedes usar Immersive.
 
-O elige **Continuar con Apple** o **Continuar con Google** en la página de registro: tu Apple ID o tu cuenta de Google crea la cuenta, ya confirmada, y pasas directamente a la cuadrícula de idiomas. Ver [Tu cuenta](docs/account.md#iniciar-sesión).
+Con Apple o Google, tu cuenta ya está confirmada y pasas directamente a **Inicio**. Ver [Tu cuenta](docs/account.md#iniciar-sesión). En las aplicaciones de iOS y Android, la pantalla ofrece **Continuar con Apple o Google**, que te lleva a la pantalla de inicio de sesión de la aplicación.
+
+En **Inicio**, el recuadro **Primeros pasos** te pregunta tu nivel en el idioma que aprendes, o te ofrece la [prueba de nivel](docs/profile.md#prueba-de-nivel) para averiguarlo. Ver [Cómo empezar](docs/getting-started.md#tu-primera-sesión).
 
 Un amigo que ya usa Immersive también puede invitarte por correo; ver [Tu cuenta](docs/account.md#invitaciones).
 

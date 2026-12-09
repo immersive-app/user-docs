@@ -11,7 +11,7 @@ Una vez que has iniciado sesión, todo en Immersive está a uno o dos toques. Es
 
 ## Dónde llegas
 
-La primera vez que inicias sesión pasas por la comprobación de idiomas. Después, **Confirmar** te lleva a **Inicio** o, si elegiste **¿No sabes tu nivel? Haz la prueba de nivel**, primero a la [prueba de nivel](profile.md#prueba-de-nivel) (ver [Primeros pasos](../index.md#crear-una-cuenta)). A partir de entonces, iniciar sesión también te lleva a **Inicio**, o a la página que ibas a abrir cuando Immersive te pidió que iniciaras sesión. El logotipo de Immersive lleva a la **biblioteca de verbos**.
+Al registrarte llegas a **Inicio**, donde el recuadro **Primeros pasos** te pregunta tu nivel (ver [Crear una cuenta](../index.md#crear-una-cuenta)). A partir de entonces, iniciar sesión también te lleva a **Inicio**, o a la página que ibas a abrir cuando Immersive te pidió que iniciaras sesión. El logotipo de Immersive lleva a la **biblioteca de verbos**.
 
 ## Las pestañas
 

@@ -11,7 +11,7 @@ Una volta effettuato l'accesso, tutto in Immersive è a uno o due tocchi di dist
 
 ## Dove arrivi
 
-Il tuo primissimo accesso ti fa passare dal controllo delle lingue. Poi **Conferma** ti porta sulla **Home** oppure, se hai scelto **Non sai il tuo livello? Fai il test di livello**, prima al [test di livello](profile.md#test-di-livello) (vedi [Per iniziare](../index.md#creare-un-account)). In seguito, anche l'accesso ti porta sulla **Home**, o sulla pagina che stavi aprendo quando Immersive ti ha chiesto di accedere. Il logo di Immersive porta alla **biblioteca dei verbi**.
+Dopo la registrazione arrivi sulla **Home**, dove il riquadro **Primi passi** ti chiede il tuo livello (vedi [Creare un account](../index.md#creare-un-account)). In seguito, anche l'accesso ti porta sulla **Home**, o sulla pagina che stavi aprendo quando Immersive ti ha chiesto di accedere. Il logo di Immersive porta alla **biblioteca dei verbi**.
 
 ## Le schede
 

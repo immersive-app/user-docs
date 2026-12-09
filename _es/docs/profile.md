@@ -28,7 +28,7 @@ En la app de iOS, **Escanear**, arriba en Inicio, abre las acciones de la cámar
 
 ### Prueba de nivel
 
-La prueba de nivel averigua tu nivel en el idioma que aprendes, para que no tengas que adivinarlo. Se ofrece cuando las notas de gramática de ese idioma tienen ejercicios suficientes: en **Primeros pasos**, en Inicio, mientras no tengas nivel, y en la cuadrícula de idiomas de tu primer inicio de sesión (**¿No sabes tu nivel? Haz la prueba de nivel**).
+La prueba de nivel averigua tu nivel en el idioma que aprendes, para que no tengas que adivinarlo. Se ofrece cuando las notas de gramática de ese idioma tienen ejercicios suficientes: en **Primeros pasos**, en Inicio, mientras no tengas nivel.
 
 - Empieza en A1 y hace hasta cinco preguntas por nivel, una a una, sacadas de las notas de gramática de ese nivel. Son tus propias tarjetas de gramática, creadas en **Práctica de gramática** igual que lo hace un test (ver [Ponte a prueba](grammar/grammar-practice.md#ponte-a-prueba)): elige una opción o escribe la respuesta y pulsa **Comprobar**. **Saltar** se salta una pregunta que no sepas.
 - Un nivel queda superado cuando respondes al menos a tres de sus preguntas y al menos tres de cada cinco respuestas son correctas. Entonces empieza el siguiente nivel, hasta C1, así que las preguntas se vuelven más difíciles mientras sigas el ritmo; un nivel no superado termina la prueba. Como mucho son 25 preguntas.

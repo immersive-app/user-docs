@@ -87,12 +87,14 @@ Tout est gratuit pendant la bêta.
 
 ## Créer un compte
 
-1. Choisissez **S'inscrire**. Le premier écran est votre **grille de langues** : pour chacune des six langues, cochez **Je le parle** ou **Je l'apprends** et choisissez votre niveau, de A1 (« Je connais quelques mots et expressions. ») jusqu'à C2 ou **Langue maternelle**. Si vous en apprenez plusieurs, utilisez **Définir comme langue d'apprentissage** sur celle à étudier maintenant. Choisissez une **Langue d'affichage**, et appuyez sur **Continuer**.
-2. Remplissez le formulaire du compte (prénom, nom de famille, e-mail et un mot de passe d'au moins 6 caractères) et choisissez **Créer un compte**.
-3. Ouvrez l'e-mail de confirmation et suivez son lien. Vous ne pouvez pas vous connecter tant que l'adresse n'est pas confirmée.
-4. À votre première connexion, Immersive affiche de nouveau la grille de langues, remplie, pour que vous la vérifiiez. Appuyez sur **Confirmer** et vous arrivez sur l'**Accueil**, qui vous propose la première chose à faire. Si vous n'êtes pas sûr de votre niveau, choisissez plutôt **Vous ne connaissez pas votre niveau ? Passez le test de niveau** : la grille est enregistrée de la même façon, et le [test de niveau](docs/profile.md#test-de-niveau) fixe votre niveau à votre place. Il est proposé quand la langue que vous apprenez en a un.
+1. Choisissez **S'inscrire**. L'écran demande **Quelle langue voulez-vous apprendre ?** : touchez la langue. Sous le titre, une ligne indique dans quelle langue Immersive vous l'explique, celle de votre appareil (« Explications en français. ») ; **Changer** en choisit une autre.
+2. Choisissez **Continuer avec Apple**, **Continuer avec Google**, ou **Utiliser mon adresse e-mail** et saisissez votre adresse. Votre compte est créé aussitôt, et vous êtes connecté.
+3. Avec votre adresse e-mail, l'écran suivant demande **Votre nom**, et un mot de passe si vous le souhaitez (**Mot de passe (facultatif)**). Sans mot de passe, vous restez connecté sur cet appareil, et **Mot de passe oublié ?** sur la page de connexion vous permet d'en définir un plus tard. Choisissez **Continuer** et vous arrivez sur l'**Accueil**.
+4. Avec votre adresse e-mail, un bandeau en haut de l'application vous demande de confirmer votre adresse : suivez le lien de l'e-mail qu'Immersive vous a envoyé. **Renvoyer le lien** vous l'envoie de nouveau. Vous pouvez utiliser Immersive en attendant.
 
-Ou choisissez **Continuer avec Apple** ou **Continuer avec Google** sur la page d'inscription : votre identifiant Apple ou votre compte Google crée le compte, déjà confirmé, et vous arrivez directement sur la grille de langues. Voir [Votre compte](docs/account.md#se-connecter).
+Avec Apple ou Google, votre compte est déjà confirmé et vous arrivez directement sur l'**Accueil**. Voir [Votre compte](docs/account.md#se-connecter). Dans les applications iOS et Android, l'écran propose **Continuer avec Apple ou Google**, qui mène à l'écran de connexion de l'application.
+
+Sur l'**Accueil**, l'encadré **Premiers pas** vous demande votre niveau dans la langue que vous apprenez, ou vous propose le [test de niveau](docs/profile.md#test-de-niveau) pour le trouver. Voir [Bien démarrer](docs/getting-started.md#votre-première-session).
 
 Un ami qui utilise déjà Immersive peut aussi vous inviter par e-mail ; voir [Votre compte](docs/account.md#invitations).
 

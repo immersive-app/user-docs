@@ -10,7 +10,7 @@ Once you are signed in, everything in Immersive is one or two taps away. This pa
 
 ## Where you land
 
-Your very first sign-in takes you through the language check. **Confirm** then takes you to **Home**, or, if you chose **Not sure of your level? Take the level test**, to the [level test](profile.md#level-test) first (see [Getting started](../index.md#creating-an-account)). After that, signing in takes you to **Home** too, or to the page you were opening when Immersive asked you to sign in. The Immersive logo leads to the **verb library**.
+After you sign up you land on **Home**, where the **First steps** box asks your level (see [Creating an account](../index.md#creating-an-account)). After that, signing in takes you to **Home** too, or to the page you were opening when Immersive asked you to sign in. The Immersive logo leads to the **verb library**.
 
 ## The tabs
 

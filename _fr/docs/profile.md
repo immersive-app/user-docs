@@ -28,7 +28,7 @@ Dans l'app iOS, **Scanner**, en haut de l'Accueil, ouvre les actions de l'appare
 
 ### Test de niveau
 
-Le test de niveau trouve votre niveau dans la langue que vous apprenez, pour que vous n'ayez pas à le deviner. Il est proposé quand les fiches de grammaire de cette langue ont assez d'exercices : dans **Premiers pas**, sur l'Accueil, tant que vous n'avez pas de niveau, et sur la grille de langues de votre première connexion (**Vous ne connaissez pas votre niveau ? Passez le test de niveau**).
+Le test de niveau trouve votre niveau dans la langue que vous apprenez, pour que vous n'ayez pas à le deviner. Il est proposé quand les fiches de grammaire de cette langue ont assez d'exercices : dans **Premiers pas**, sur l'Accueil, tant que vous n'avez pas de niveau.
 
 - Il commence à A1 et pose jusqu'à cinq questions par niveau, une à la fois, tirées des fiches de grammaire de ce niveau. Ce sont vos propres cartes de grammaire, créées dans **Pratique de grammaire** comme le fait un test (voir [Testez-vous](grammar/grammar-practice.md#testez-vous)) : choisissez une option ou tapez la réponse, puis **Vérifier**. **Passer** saute une question que vous ne connaissez pas.
 - Un niveau est réussi quand vous répondez à au moins trois de ses questions et qu'au moins trois réponses sur cinq sont justes. Le niveau suivant commence alors, jusqu'à C1 : les questions deviennent plus difficiles tant que vous suivez, et un niveau non réussi termine le test. Il pose au plus 25 questions.

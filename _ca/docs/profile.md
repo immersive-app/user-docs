@@ -28,7 +28,7 @@ A l'app d'iOS, **Escaneja**, a dalt de l'Inici, obre les accions de la càmera: 
 
 ### Prova de nivell
 
-La prova de nivell troba el teu nivell en la llengua que aprens, perquè no l'hagis d'endevinar. S'ofereix quan les notes gramaticals d'aquesta llengua tenen prou exercicis: a **Primers passos**, a l'Inici, mentre no tinguis nivell, i a la graella d'idiomes del teu primer inici de sessió (**No saps el teu nivell? Fes la prova de nivell**).
+La prova de nivell troba el teu nivell en la llengua que aprens, perquè no l'hagis d'endevinar. S'ofereix quan les notes gramaticals d'aquesta llengua tenen prou exercicis: a **Primers passos**, a l'Inici, mentre no tinguis nivell.
 
 - Comença a l'A1 i fa fins a cinc preguntes per nivell, una cada vegada, tretes de les notes gramaticals d'aquell nivell. Són les teves pròpies targetes de gramàtica, creades a **Pràctica de gramàtica** com ho fa un test (vegeu [Posa't a prova](grammar/grammar-practice.md#posat-a-prova)): tria una opció o escriu la resposta i prem **Comprovar**. **Saltar** se salta una pregunta que no sàpigues.
 - Un nivell queda superat quan respons almenys a tres de les seves preguntes i almenys tres de cada cinc respostes són correctes. Aleshores comença el nivell següent, fins a C1, de manera que les preguntes es fan més difícils mentre segueixis el ritme; un nivell no superat acaba la prova. Com a molt són 25 preguntes.
