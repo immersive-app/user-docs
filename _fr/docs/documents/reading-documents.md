@@ -1,6 +1,6 @@
 ---
 title: Lire des documents
-description: Apporter un texte, toucher les mots et les phrases, la carte Mot et Phrase, les aides à la lecture, les réglages de lecture et la lecture à voix haute.
+description: Apporter un texte, scanner une page, toucher les mots et les phrases, la carte Mot et Phrase, les aides à la lecture, les réglages de lecture et la lecture à voix haute.
 parent: Documents
 nav_order: 1
 lang: fr
@@ -19,6 +19,15 @@ Le lecteur repose sur un principe : vous réussissez en comprenant le texte, pa
 Pas de texte sous la main ? Ouvrez la **Bibliothèque** pour des textes au niveau et au nombre de mots connus.
 
 Pour un livre entier, lu par chapitres, utilisez plutôt **Ajouter un livre** : voir [Livres](books.md).
+
+## Scanner une page
+
+Pour lire une page imprimée, prenez-la en photo. **Scanner une page**, sous **Importer depuis un fichier** quand vous créez un document, ouvre l'écran **Scanner une page** ; dans l'app iOS, **Scanner**, en haut de l'Accueil, l'ouvre aussi.
+
+- Dans l'app iOS, le scanner de page s'ouvre aussitôt : l'appareil photo trouve la page, la recadre et la redresse. Là où le scanner n'est pas disponible, dans un navigateur ou une version plus ancienne de l'app, **Prendre une photo** le remplace.
+- **Choisir une photo ou un PDF** en prend une dans vos photos ou vos fichiers, jusqu'à 10 Mo.
+
+L'image est envoyée aussitôt : il n'y a ni titre à remplir ni **Enregistrer**. « Envoi de votre page… » montre la progression, avec **Réessayer** si l'envoi a échoué. Le nouveau document s'appelle « Photo, » suivi de la date et de l'heure, et s'ouvre dans le lecteur, qui affiche « Lecture de votre page… » pendant que l'IA lit le texte. Vérifiez le texte par rapport à la page.
 
 ## Lire
 

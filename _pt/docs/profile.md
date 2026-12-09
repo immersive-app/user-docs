@@ -24,7 +24,7 @@ O Início é o seu plano de estudo, com a única coisa a fazer agora.
 
 No computador, o Início tem duas colunas: o plano à esquerda; o botão principal, Continuar a ler e Gramática por nível à direita.
 
-Na app iOS, **Digitalizar**, no topo do Início, abre as ações da câmara: **Digitalizar uma página** (para um texto novo), **Ler o código de um colega** e **Mostrar o meu código** (ver [Avaliar](#avaliar)).
+Na app iOS, **Digitalizar**, no topo do Início, abre as ações da câmara: **Digitalizar uma página** (ver [Digitalizar uma página](documents/reading-documents.md#digitalizar-uma-página)), **Ler o código de um colega** e **Mostrar o meu código** (ver [Avaliar](#avaliar)).
 
 ### Teste de nível
 

@@ -24,7 +24,7 @@ Inicio es tu plan de estudio, con lo único que hay que hacer ahora.
 
 En el ordenador, Inicio tiene dos columnas: el plan a la izquierda; el botón principal, Seguir leyendo y Gramática por nivel a la derecha.
 
-En la app de iOS, **Escanear**, arriba en Inicio, abre las acciones de la cámara: **Escanear una página** (en un texto nuevo), **Escanear el código de un compañero** y **Mostrar mi código** (ver [Evaluar](#evaluar)).
+En la app de iOS, **Escanear**, arriba en Inicio, abre las acciones de la cámara: **Escanear una página** (ver [Escanear una página](documents/reading-documents.md#escanear-una-página)), **Escanear el código de un compañero** y **Mostrar mi código** (ver [Evaluar](#evaluar)).
 
 ### Prueba de nivel
 

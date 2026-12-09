@@ -1,6 +1,6 @@
 ---
 title: Ler documentos
-description: Trazer um texto, tocar em palavras e frases, o cartão Palavra e Frase, as ajudas de leitura, as definições de leitura e Ler em voz alta.
+description: Trazer um texto, digitalizar uma página, tocar em palavras e frases, o cartão Palavra e Frase, as ajudas de leitura, as definições de leitura e Ler em voz alta.
 parent: Documentos
 nav_order: 1
 lang: pt
@@ -19,6 +19,15 @@ O leitor assenta num princípio: tem êxito quando compreende o texto, não quan
 Não tem nenhum texto seu à mão? Abra a **Biblioteca** para textos com nível e contagem de palavras conhecidos.
 
 Para um livro inteiro, lido por capítulos, use antes **Adicionar um livro**: ver [Livros](books.md).
+
+## Digitalizar uma página
+
+Para ler uma página impressa, tire-lhe uma fotografia. **Digitalizar uma página**, por baixo de **Importar de um ficheiro** quando cria um documento, abre o ecrã **Digitalizar uma página**; na app iOS, **Digitalizar**, no topo do Início, também o abre.
+
+- Na app iOS, o digitalizador de páginas abre logo: a câmara encontra a página, recorta-a e endireita-a. Onde o digitalizador não está disponível, num navegador ou numa versão anterior da app, aparece **Tirar uma fotografia** no seu lugar.
+- **Escolher uma fotografia ou um PDF** escolhe uma das suas fotografias ou ficheiros, até 10 MB.
+
+A imagem é enviada logo: não há título a preencher nem **Guardar**. «A enviar a sua página…» mostra o progresso, com **Tentar de novo** se não for possível enviá-la. O novo documento chama-se «Fotografia,» seguido da data e da hora, e abre no leitor, que mostra «A ler a sua página…» enquanto a IA lê o texto. Confira o texto com a página.
 
 ## Ler
 

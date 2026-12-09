@@ -1,6 +1,6 @@
 ---
 title: Llegir documents
-description: Porta-hi un text, toca paraules i frases, la targeta Paraula i Frase, les ajudes de lectura, els controls de lectura i Llegeix en veu alta.
+description: Porta-hi un text, escaneja una pàgina, toca paraules i frases, la targeta Paraula i Frase, les ajudes de lectura, els controls de lectura i Llegeix en veu alta.
 parent: Documents
 nav_order: 1
 lang: ca
@@ -19,6 +19,15 @@ El lector es basa en un principi: reeixir vol dir entendre el text, no traduir c
 No tens cap text a mà? Obre la **Biblioteca** per trobar textos amb un nivell i un recompte de paraules coneguts.
 
 Per a un llibre sencer, llegit per capítols, fes servir **Afegeix un llibre**: vegeu [Llibres](books.md).
+
+## Escanejar una pàgina
+
+Per llegir una pàgina impresa, fes-ne una foto. **Escaneja una pàgina**, sota **Importa des d'un fitxer** quan crees un document, obre la pantalla **Escaneja una pàgina**; a l'app d'iOS, **Escaneja**, a dalt de l'Inici, també l'obre.
+
+- A l'app d'iOS, l'escàner de pàgines s'obre de seguida: la càmera troba la pàgina, la retalla i l'endreça. On l'escàner no està disponible, en un navegador o en una versió anterior de l'app, hi ha **Fes una foto** al seu lloc.
+- **Tria una foto o un PDF** n'agafa una de les teves fotos o fitxers, fins a 10 MB.
+
+La imatge s'envia de seguida: no hi ha cap títol per omplir ni **Desa**. «S’està enviant la teva pàgina…» en mostra el progrés, amb **Torna-ho a provar** si no s'ha pogut enviar. El document nou es diu «Foto,» seguit de la data i l'hora, i s'obre al lector, que mostra «S’està llegint la teva pàgina…» mentre la IA en llegeix el text. Comprova el text amb la pàgina.
 
 ## Llegir
 

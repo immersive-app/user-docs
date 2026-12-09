@@ -23,7 +23,7 @@ Home is your study plan, with the one thing to do now.
 
 On a computer, Home is two columns: the plan on the left; the main button, Continue reading, and Grammar by level on the right.
 
-In the iOS app, **Scan** at the top of Home opens the camera's actions: **Scan a page** (into a new text), **Scan a classmate's code**, and **Show my code** (see [Evaluate](#evaluate)).
+In the iOS app, **Scan** at the top of Home opens the camera's actions: **Scan a page** (see [Scanning a page](documents/reading-documents.md#scanning-a-page)), **Scan a classmate's code**, and **Show my code** (see [Evaluate](#evaluate)).
 
 ### Level test
 

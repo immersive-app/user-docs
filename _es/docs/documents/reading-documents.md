@@ -1,6 +1,6 @@
 ---
 title: Leer documentos
-description: Trae un texto, toca palabras y frases, la tarjeta Palabra y Frase, las ayudas de lectura, los controles de lectura y Leer en voz alta.
+description: Trae un texto, escanea una página, toca palabras y frases, la tarjeta Palabra y Frase, las ayudas de lectura, los controles de lectura y Leer en voz alta.
 parent: Documentos
 nav_order: 1
 lang: es
@@ -19,6 +19,15 @@ El lector se basa en un principio: triunfas entendiendo el texto, no traduciendo
 ¿No tienes ningún texto a mano? Abre la **Biblioteca** para encontrar textos con nivel y recuento de palabras conocidos.
 
 Para un libro entero, leído por capítulos, usa **Añadir un libro**: ver [Libros](books.md).
+
+## Escanear una página
+
+Para leer una página impresa, hazle una foto. **Escanear una página**, bajo **Importar desde un archivo** al crear un documento, abre la pantalla **Escanear una página**; en la app de iOS, **Escanear**, arriba en Inicio, también la abre.
+
+- En la app de iOS, el escáner de páginas se abre enseguida: la cámara encuentra la página, la recorta y la endereza. Donde el escáner no está disponible, en un navegador o en una versión anterior de la app, aparece **Hacer una foto** en su lugar.
+- **Elegir una foto o un PDF** toma una de tus fotos o archivos, de hasta 10 MB.
+
+La imagen se envía enseguida: no hay título que rellenar ni **Guardar**. «Enviando tu página…» muestra el progreso, con **Intentar de nuevo** si no se pudo enviar. El documento nuevo se llama «Foto,» seguido de la fecha y la hora, y se abre en el lector, que muestra «Leyendo tu página…» mientras la IA lee el texto. Comprueba el texto con la página.
 
 ## Leer
 

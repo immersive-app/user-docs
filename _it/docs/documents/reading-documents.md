@@ -1,6 +1,6 @@
 ---
 title: Leggere documenti
-description: Portare dentro un testo, toccare parole e frasi, la scheda Parola e Frase, gli aiuti alla lettura, le impostazioni di lettura e Leggi ad alta voce.
+description: Portare dentro un testo, scansionare una pagina, toccare parole e frasi, la scheda Parola e Frase, gli aiuti alla lettura, le impostazioni di lettura e Leggi ad alta voce.
 parent: Documenti
 nav_order: 1
 lang: it
@@ -19,6 +19,15 @@ Il lettore è costruito su un principio: riesci quando capisci il testo, non qua
 Non hai un testo tuo sottomano? Apri la **Biblioteca** per testi con livello e conteggio di parole noti.
 
 Per un libro intero, letto a capitoli, usa invece **Aggiungi un libro**: vedi [Libri](books.md).
+
+## Scansionare una pagina
+
+Per leggere una pagina stampata, fotografala. **Scansiona una pagina**, sotto **Importa da un file** quando crei un documento, apre la schermata **Scansiona una pagina**; nell'app iOS la apre anche **Scansiona**, in cima alla Home.
+
+- Nell'app iOS, lo scanner di pagine si apre subito: la fotocamera trova la pagina, la ritaglia e la raddrizza. Dove lo scanner non è disponibile, in un browser o in una versione precedente dell'app, al suo posto c'è **Scatta una foto**.
+- **Scegli una foto o un PDF** ne prende una dalle tue foto o dai tuoi file, fino a 10 MB.
+
+L'immagine viene inviata subito: non c'è un titolo da compilare né **Salva**. «Invio della tua pagina…» ne mostra l'avanzamento, con **Riprova** se l'invio non è riuscito. Il nuovo documento si chiama «Foto,» seguito dalla data e dall'ora, e si apre nel lettore, che mostra «Lettura della tua pagina…» mentre l'IA legge il testo. Controlla il testo con la pagina.
 
 ## Leggere
 

@@ -24,7 +24,7 @@ L'Accueil est votre plan d'étude, avec la chose à faire maintenant.
 
 Sur un ordinateur, l'Accueil a deux colonnes : le plan à gauche ; le bouton principal, Reprendre la lecture et Grammaire par niveau à droite.
 
-Dans l'app iOS, **Scanner**, en haut de l'Accueil, ouvre les actions de l'appareil photo : **Scanner une page** (dans un nouveau texte), **Scanner le code d'un camarade** et **Montrer mon code** (voir [Évaluer](#évaluer)).
+Dans l'app iOS, **Scanner**, en haut de l'Accueil, ouvre les actions de l'appareil photo : **Scanner une page** (voir [Scanner une page](documents/reading-documents.md#scanner-une-page)), **Scanner le code d'un camarade** et **Montrer mon code** (voir [Évaluer](#évaluer)).
 
 ### Test de niveau
 

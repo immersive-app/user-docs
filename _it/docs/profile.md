@@ -24,7 +24,7 @@ La Home è il tuo piano di studio, con l'unica cosa da fare adesso.
 
 Sul computer la Home ha due colonne: il piano a sinistra; il pulsante principale, Continua a leggere e Grammatica per livello a destra.
 
-Nell'app iOS, **Scansiona**, in cima alla Home, apre le azioni della fotocamera: **Scansiona una pagina** (in un nuovo testo), **Scansiona il codice di un compagno** e **Mostra il mio codice** (vedi [Valutare](#valutare)).
+Nell'app iOS, **Scansiona**, in cima alla Home, apre le azioni della fotocamera: **Scansiona una pagina** (vedi [Scansionare una pagina](documents/reading-documents.md#scansionare-una-pagina)), **Scansiona il codice di un compagno** e **Mostra il mio codice** (vedi [Valutare](#valutare)).
 
 ### Test di livello
 

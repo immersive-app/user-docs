@@ -24,7 +24,7 @@ L'Inici és el teu pla d'estudi, amb l'única cosa que cal fer ara.
 
 A l'ordinador, l'Inici té dues columnes: el pla a l'esquerra; el botó principal, Continua llegint i Gramàtica per nivell a la dreta.
 
-A l'app d'iOS, **Escaneja**, a dalt de l'Inici, obre les accions de la càmera: **Escaneja una pàgina** (en un text nou), **Escaneja el codi d'un company de classe** i **Mostrar el meu codi** (vegeu [Avaluar](#avaluar)).
+A l'app d'iOS, **Escaneja**, a dalt de l'Inici, obre les accions de la càmera: **Escaneja una pàgina** (vegeu [Escanejar una pàgina](documents/reading-documents.md#escanejar-una-pàgina)), **Escaneja el codi d'un company de classe** i **Mostrar el meu codi** (vegeu [Avaluar](#avaluar)).
 
 ### Prova de nivell
 

@@ -1,6 +1,6 @@
 ---
 title: Reading documents
-description: Bring a text in, tap words and sentences, the Word and Sentence card, reading aids, reading controls, and Read to me.
+description: Bring a text in, scan a page, tap words and sentences, the Word and Sentence card, reading aids, reading controls, and Read to me.
 parent: Documents
 nav_order: 1
 ---
@@ -18,6 +18,15 @@ The reader is built on one principle: you succeed by understanding the text, not
 No text of your own handy? Open the **Library** for texts with a known level and word count.
 
 For a whole book, read in chapters, use **Add a book** instead: see [Books](books.md).
+
+## Scanning a page
+
+To read a printed page, take a picture of it. **Scan a page**, under **Import from a file** when you create a document, opens the **Scan a page** screen; in the iOS app, **Scan** at the top of Home opens it too.
+
+- In the iOS app, the page scanner opens at once: the camera finds the page, crops it and straightens it. Where the scanner is not available, in a browser or an earlier build of the app, **Take a photo** takes its place.
+- **Choose a photo or PDF** takes one from your photos or files, up to 10 MB.
+
+The picture is sent at once: there is no title to fill in and no **Save**. "Sending your page…" shows its progress, with **Try again** if it could not be sent. The new document is named "Photo," with the date and time, and opens in the reader, which shows "Reading your page…" while AI reads the text. Check the text against the page.
 
 ## Reading
 
