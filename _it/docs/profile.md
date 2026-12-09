@@ -96,6 +96,8 @@ Qui vive tutto ciò che è amministrativo:
 
 Nell'app iOS, in fondo alla scheda ci sono anche **Informativa sulla privacy**, **Termini di servizio**, **Contatto** ed **Esci**.
 
+Nell'app iOS, Account ha anche **Download**, che apre l'elenco di ciò che è scaricato su questo telefono, e in fondo **Dati offline**, con **Azzera i dati offline**. Vedi [Offline](offline.md).
+
 ---
 
 ## Per approfondire

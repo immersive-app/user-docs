@@ -96,6 +96,8 @@ Tudo o que é administrativo vive aqui:
 
 Na app iOS, o fim do separador tem ainda **Política de Privacidade**, **Termos de Serviço**, **Contactar** e **Terminar sessão**.
 
+Na app iOS, Conta tem também **Transferências**, que abre a lista do que está descarregado neste telemóvel, e no fundo **Dados offline**, com **Repor os dados offline**. Ver [Offline](offline.md).
+
 ---
 
 ## Para saber mais
