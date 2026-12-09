@@ -17,11 +17,11 @@ Dopo la registrazione arrivi sulla **Home**, dove il riquadro **Primi passi** ti
 
 Su un computer le schede corrono lungo la parte alta della pagina; su un telefono o un tablet stanno in una barra di schede in fondo allo schermo, a portata di pollice. Nell'app, su un iPad in orizzontale o su un iPad più grande, corrono lungo la parte alta:
 
-- **Mazzi**: i tuoi mazzi, la Biblioteca dei mazzi e la tua cronologia dei ripassi. Vedi [Mazzi e ripassi](decks.md).
-- **Documenti**: i testi che stai leggendo o scrivendo, più la Biblioteca di documenti. Vedi [Documenti](documents.md).
 - **Grammatica**: note per livello QCER, pratica e la grammatica della lettura. Vedi [Grammatica](grammar.md).
-- **Verbi**: tabelle di coniugazione, audio e frasi di esempio. Vedi [Verbi](verbs.md).
+- **Mazzi**: i tuoi mazzi, la Biblioteca dei mazzi e la tua cronologia dei ripassi. Vedi [Mazzi e ripassi](decks.md).
 - **Home**: il tuo piano di studio, con la prossima cosa da fare; **Progressi**, **Vocabolario**, **Attività**, **Valutare** e **Account** sono dietro il suo menu. Vedi [Profilo e progressi](profile.md).
+- **Lettura**: i tuoi libri, i testi che stai leggendo o scrivendo, e la Biblioteca dei testi. Vedi [Documenti](documents.md).
+- **Verbi**: tabelle di coniugazione, audio e frasi di esempio. Vedi [Verbi](verbs.md).
 
 La scheda della sezione in cui ti trovi è evidenziata.
 

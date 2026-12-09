@@ -10,11 +10,11 @@ lang: it
 
 Un libro è un testo lungo in capitoli: un romanzo, una raccolta di racconti, un manuale. Lo leggi un capitolo alla volta, nello stesso lettore di qualsiasi documento, con la stessa traduzione al tocco, gli stessi aiuti e **Leggi ad alta voce**. Immersive conserva la tua posizione, così apri il libro dove l'avevi lasciato.
 
-I libri compaiono per primi nella pagina **Documenti**, sopra i tuoi documenti e la **Biblioteca**. I capitoli di un libro non compaiono tra i tuoi documenti: li raggiungi dal libro. Un libro è privato: lo vedi solo tu.
+I libri compaiono per primi nella pagina **Lettura**, sopra i tuoi documenti e la **Biblioteca**. I capitoli di un libro non compaiono tra i tuoi documenti: li raggiungi dal libro. Un libro è privato: lo vedi solo tu.
 
 ## Aggiungere un libro
 
-1. In **Documenti**, scegli **Aggiungi un libro** nella sezione **Libri**. Lo offre anche il menu **…** in cima alla pagina.
+1. In **Lettura**, scegli **Aggiungi un libro** nella sezione **Libri**. Lo offre anche il menu **…** in cima alla pagina.
 2. **Carica un file** (**Scegli un file**, oppure su un computer trascinane uno nel riquadro: EPUB, testo, Markdown o PDF, fino a 25 MB), oppure **Incolla un link di Project Gutenberg**. Usa l'uno o l'altro, non entrambi.
 3. **Titolo** e **Autore** sono facoltativi. Se li lasci vuoti, vengono presi dal file.
 4. **Aggiungi il libro**. Si apre la pagina del libro.
@@ -33,13 +33,13 @@ Puoi aggiungere un libro da link alla volta, e fino a dieci in 24 ore. Se il dow
 
 ## Importazione
 
-La pagina del libro mostra l'importazione man mano che procede: prima legge il file, poi prepara i capitoli («Preparazione del capitolo 4 di 24»). Puoi iniziare a leggere i capitoli pronti; gli altri dicono **In attesa**. Nella pagina **Documenti** il libro mostra **Importazione…** finché non è finita.
+La pagina del libro mostra l'importazione man mano che procede: prima legge il file, poi prepara i capitoli («Preparazione del capitolo 4 di 24»). Puoi iniziare a leggere i capitoli pronti; gli altri dicono **In attesa**. Nella pagina **Lettura** il libro mostra **Importazione…** finché non è finita.
 
 Se l'importazione non riesce, la pagina dice perché. **Riprova** importa lo stesso file da capo.
 
 ## Leggere
 
-Nella pagina **Documenti**, la riga di un libro mostra a che punto sei, con **Inizia** per un libro nuovo e **Continua** per uno che stai leggendo. Tocca la riga per la pagina del libro: la copertina, l'indice e la via d'ingresso, **Leggi il capitolo 1** o **Continua**. Un libro mostra **Continua** dal primo capitolo che apri. **Documenti**, sopra il titolo, riporta alla pagina Documenti con il libro evidenziato.
+Nella pagina **Lettura**, la riga di un libro mostra a che punto sei, con **Inizia** per un libro nuovo e **Continua** per uno che stai leggendo. Tocca la riga per la pagina del libro: la copertina, l'indice e la via d'ingresso, **Leggi il capitolo 1** o **Continua**. Un libro mostra **Continua** dal primo capitolo che apri. **Lettura**, sopra il titolo, riporta alla pagina Lettura con il libro evidenziato.
 
 Un capitolo si apre nel lettore:
 

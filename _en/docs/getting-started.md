@@ -42,9 +42,9 @@ The box goes once all three steps are done, or after two weeks. **Hide first ste
 
 Five tabs, in this order. On a computer they run along the top; on a phone or a tablet they sit in a bar at the bottom.
 
-- **Home**: what to do next, the First steps box in your first days, your plan, and the grammar notes by level. Its menu leads to Progress, Vocabulary, Activity, Evaluate and Account. See [Profile & Progress](profile.md).
 - **Grammar**: the notes by level, with their exercises and practice. See [Grammar](grammar.md).
 - **Decks**: your decks, the deck Library, and your review history. See [Decks & Reviews](decks.md).
+- **Home**: what to do next, the First steps box in your first days, your plan, and the grammar notes by level. Its menu leads to Progress, Vocabulary, Activity, Evaluate and Account. See [Profile & Progress](profile.md).
 - **Reading**: your books and documents, and the Library of texts. See [Documents](documents.md).
 - **Verbs**: conjugation tables with audio and example sentences. See [Verbs](verbs.md).
 

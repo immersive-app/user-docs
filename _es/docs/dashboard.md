@@ -17,11 +17,11 @@ Al registrarte llegas a **Inicio**, donde el recuadro **Primeros pasos** te preg
 
 En un ordenador, las pestañas van en la parte superior de la página; en un teléfono o una tableta, están en una barra de pestañas en la parte inferior, al alcance del pulgar. En la app, en un iPad en horizontal o en un iPad grande, van en la parte superior:
 
-- **Mazos**: tus mazos, la Biblioteca de mazos y tu historial de repasos. Ver [Mazos y repasos](decks.md).
-- **Documentos**: los textos que estás leyendo o escribiendo, más la Biblioteca de documentos. Ver [Documentos](documents.md).
 - **Gramática**: notas por nivel MCER, práctica y la gramática de la lectura. Ver [Gramática](grammar.md).
-- **Verbos**: tablas de conjugación, audio y frases de ejemplo. Ver [Verbos](verbs.md).
+- **Mazos**: tus mazos, la Biblioteca de mazos y tu historial de repasos. Ver [Mazos y repasos](decks.md).
 - **Inicio**: tu plan de estudio, con lo siguiente que hacer; **Progreso**, **Vocabulario**, **Actividad**, **Evaluar** y **Cuenta** están detrás de su menú. Ver [Perfil y progreso](profile.md).
+- **Lectura**: tus libros, los textos que estás leyendo o escribiendo, y la Biblioteca de textos. Ver [Documentos](documents.md).
+- **Verbos**: tablas de conjugación, audio y frases de ejemplo. Ver [Verbos](verbs.md).
 
 La pestaña de la sección en la que estás aparece resaltada.
 

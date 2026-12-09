@@ -17,11 +17,11 @@ Quan et registres arribes a l'**Inici**, on el quadre **Primers passos** et preg
 
 En un ordinador, les pestanyes són a la part superior de la pàgina; en un mòbil o una tauleta, són en una barra de pestanyes a la part inferior, a l'abast del polze. A l'app, en un iPad en horitzontal o en un iPad gran, són a la part superior:
 
-- **Baralles**: les teves baralles, la Biblioteca de baralles i el teu historial de repassos. Vegeu [Baralles i repassos](decks.md).
-- **Documents**: els textos que estàs llegint o escrivint, més la Biblioteca de documents. Vegeu [Documents](documents.md).
 - **Gramàtica**: notes per nivell MECR, pràctica i la gramàtica de la lectura. Vegeu [Gramàtica](grammar.md).
-- **Verbs**: taules de conjugació, àudio i frases d'exemple. Vegeu [Verbs](verbs.md).
+- **Baralles**: les teves baralles, la Biblioteca de baralles i el teu historial de repassos. Vegeu [Baralles i repassos](decks.md).
 - **Inici**: el teu pla d'estudi, amb el que cal fer ara; **Progrés**, **Vocabulari**, **Activitat**, **Avaluar** i **Compte** són darrere del seu menú. Vegeu [Perfil i progrés](profile.md).
+- **Lectura**: els teus llibres, els textos que estàs llegint o escrivint, i la Biblioteca de textos. Vegeu [Documents](documents.md).
+- **Verbs**: taules de conjugació, àudio i frases d'exemple. Vegeu [Verbs](verbs.md).
 
 La pestanya de la secció on ets queda ressaltada.
 

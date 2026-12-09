@@ -17,11 +17,11 @@ Après l'inscription, vous arrivez sur l'**Accueil**, où l'encadré **Premiers 
 
 Sur un ordinateur, les onglets s'alignent en haut de la page ; sur un téléphone ou une tablette, ils occupent une barre en bas de l'écran, à portée de pouce. Dans l'app, sur un iPad à l'horizontale ou sur un grand iPad, ils s'alignent en haut :
 
-- **Paquets** : vos paquets, la Bibliothèque de paquets et votre historique des révisions. Voir [Paquets et révisions](decks.md).
-- **Documents** : les textes que vous lisez ou écrivez, plus la Bibliothèque de documents. Voir [Documents](documents.md).
 - **Grammaire** : des fiches par niveau CECR, l'entraînement et la grammaire de la lecture. Voir [Grammaire](grammar.md).
-- **Verbes** : tableaux de conjugaison, audio et phrases d'exemple. Voir [Verbes](verbs.md).
+- **Paquets** : vos paquets, la Bibliothèque de paquets et votre historique des révisions. Voir [Paquets et révisions](decks.md).
 - **Accueil** : votre plan d'étude, avec ce qu'il y a à faire ; **Progression**, **Vocabulaire**, **Activité**, **Évaluer** et **Compte** sont derrière son menu. Voir [Profil et progression](profile.md).
+- **Lecture** : vos livres, les textes que vous lisez ou écrivez, et la Bibliothèque de textes. Voir [Documents](documents.md).
+- **Verbes** : tableaux de conjugaison, audio et phrases d'exemple. Voir [Verbes](verbs.md).
 
 L'onglet de la section où vous vous trouvez est mis en évidence.
 

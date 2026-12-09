@@ -17,11 +17,11 @@ Depois de se registar, chega ao **Início**, onde o quadro **Primeiros passos** 
 
 Num computador, os separadores correm ao longo do topo da página; num telemóvel ou tablet, ficam numa barra na parte de baixo, ao alcance do polegar. Na app, num iPad na horizontal ou num iPad maior, correm ao longo do topo:
 
-- **Baralhos**: os seus baralhos, a Biblioteca de baralhos e o seu histórico de revisões. Ver [Baralhos e Revisões](decks.md).
-- **Documentos**: textos que está a ler ou a escrever, além da Biblioteca de documentos. Ver [Documentos](documents.md).
 - **Gramática**: notas por nível QECR, prática e a gramática da leitura. Ver [Gramática](grammar.md).
-- **Verbos**: tabelas de conjugação, áudio e frases de exemplo. Ver [Verbos](verbs.md).
+- **Baralhos**: os seus baralhos, a Biblioteca de baralhos e o seu histórico de revisões. Ver [Baralhos e Revisões](decks.md).
 - **Início**: o seu plano de estudo, com o que fazer a seguir; **Progresso**, **Vocabulário**, **Atividade**, **Avaliar** e **Conta** estão por detrás do seu menu. Ver [Perfil e Progresso](profile.md).
+- **Leitura**: os seus livros, os textos que está a ler ou a escrever, e a Biblioteca de textos. Ver [Documentos](documents.md).
+- **Verbos**: tabelas de conjugação, áudio e frases de exemplo. Ver [Verbos](verbs.md).
 
 O separador da secção em que está fica realçado.
 

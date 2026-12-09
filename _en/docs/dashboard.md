@@ -16,11 +16,11 @@ After you sign up you land on **Home**, where the **First steps** box asks your 
 
 On a computer, the tabs run along the top of the page; on a phone or a tablet, they sit in a tab bar at the bottom, within reach of your thumb. In the app on an iPad turned on its side, or on a larger iPad, they run along the top:
 
-- **Decks**: your decks, the deck Library, and your review history. See [Decks & Reviews](decks.md).
-- **Documents**: texts you are reading or writing, plus the document Library. See [Documents](documents.md).
 - **Grammar**: notes by CEFR level, practice, and the grammar of reading. See [Grammar](grammar.md).
-- **Verbs**: conjugation tables, audio, and example sentences. See [Verbs](verbs.md).
+- **Decks**: your decks, the deck Library, and your review history. See [Decks & Reviews](decks.md).
 - **Home**: your study plan, with what to do next; **Progress**, **Vocabulary**, **Activity**, **Evaluate**, and **Account** are behind its menu. See [Profile & Progress](profile.md).
+- **Reading**: your books, the texts you are reading or writing, and the Library of texts. See [Documents](documents.md).
+- **Verbs**: conjugation tables, audio, and example sentences. See [Verbs](verbs.md).
 
 The tab for the section you are in is highlighted.
 
