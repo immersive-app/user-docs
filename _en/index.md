@@ -59,7 +59,7 @@ You meet it throughout the app:
 - The [grammar of reading](docs/grammar/grammar-of-reading.md) covers only the points where the language you are learning differs from yours.
 - Your Profile tracks understanding and producing separately, because understanding runs ahead. **Where you stand**, on Home, says it plainly: that gap is the method working.
 
-The cross-language comparisons are off until you turn them on (see [Profile → Account](docs/profile.md#account)); most people learn one language at a time.
+The cross-language comparisons are off until you turn them on (see [Your languages](docs/dashboard.md#your-languages)); most people learn one language at a time.
 
 ## Without an account
 
@@ -96,7 +96,7 @@ On **Home**, the **First steps** box asks your level in the language you are lea
 
 A friend who already uses Immersive can also invite you by email; see [Your account](docs/account.md#invitations).
 
-Your language choices matter: Immersive uses the languages you know for comparisons and hints throughout the app. You can change them at any time in [Profile → Account](docs/profile.md#account).
+Your language choices matter: Immersive uses the languages you know for comparisons and hints throughout the app. Sign-up records two of them, the one you learn and the one Immersive explains it in. Add the others you know, and change any of them, in your [language settings](docs/dashboard.md#your-languages).
 
 ## A first session
 

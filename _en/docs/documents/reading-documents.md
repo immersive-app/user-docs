@@ -60,7 +60,7 @@ On a sentence, its aids shown under **The sentence** on the card of any word in 
 
 **Aids** in the reading controls switches between **Full** and **Light**; Light keeps only the aids that matter most. Aids fade as your level rises (beginners see many, advanced readers few), and a language you marked as native has none. Aids are prepared in the background, so a document you just added may show them a little later.
 
-The six-language equivalents and the dotted underlines are part of the cross-language comparisons, which are off until you turn them on in **Profile → Account → Languages**.
+The six-language equivalents and the dotted underlines are part of the cross-language comparisons, which are off until you turn them on in your [language settings](../dashboard.md#your-languages).
 
 When you reveal a guessable word, Immersive creates a review card from that moment (the sentence with the word blanked out) in a **From reading** deck for the language, so your reading discoveries come back as reviews.
 

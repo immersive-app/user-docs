@@ -10,7 +10,7 @@ lang: es
 
 Una referencia breve a los puntos donde la lengua que aprendes difiere de las que ya conoces, y a los puntos donde no. Es el Método Puente aplicado a la gramática: solo los puntos donde un lector tropieza, cada uno enunciado de la misma manera en las seis lenguas, con las formas lado a lado.
 
-Es para quienes conocen más de una de las lenguas de Immersive, así que las comparaciones están desactivadas hasta que las actives: **Perfil → Cuenta → Idiomas → Usar las lenguas que conozco para explicar la que estoy aprendiendo**. Con ellas desactivadas, las páginas se pueden abrir igualmente, pero nada se compara con tus lenguas ni se subraya en tus lecturas.
+Es para quienes conocen más de una de las lenguas de Immersive, así que las comparaciones están desactivadas hasta que las actives: en tus [ajustes de idioma](../dashboard.md#tus-idiomas), en **Más ajustes de idioma**, marca **Usar las lenguas que conozco para explicar la que estoy aprendiendo**. Con ellas desactivadas, las páginas se pueden abrir igualmente, pero nada se compara con tus lenguas ni se subraya en tus lecturas.
 
 ---
 
@@ -26,7 +26,7 @@ En la práctica se reduce a tres cosas:
 
 ## Navegar por secciones
 
-Abre **Gramática** y elige la fila **Gramática de la lectura** al pie de la página (o ve a `/grammar/reading`). La página muestra tus lenguas junto a la que aprendes, con **Editar en el perfil** para cambiarlas. Las 26 secciones aparecen por temas bajo siete encabezados: Léxico, Sonido y grafía, Sintaxis, Sistema verbal, Determinantes, Palabras funcionales y Morfología. Cada sección muestra cuántas comparaciones tiene y, una vez que has registrado lenguas que conoces, cuántas **difieren de las tuyas** y cuántas funcionan **como las tuyas**.
+Abre **Gramática** y elige la fila **Gramática de la lectura** al pie de la página (o ve a `/grammar/reading`). La página muestra tus lenguas junto a la que aprendes, con **Editar idiomas**, que abre tus ajustes de idioma, para cambiarlas. Las 26 secciones aparecen por temas bajo siete encabezados: Léxico, Sonido y grafía, Sintaxis, Sistema verbal, Determinantes, Palabras funcionales y Morfología. Cada sección muestra cuántas comparaciones tiene y, una vez que has registrado lenguas que conoces, cuántas **difieren de las tuyas** y cuántas funcionan **como las tuyas**.
 
 Abre una sección para ver sus comparaciones. Cada fila nombra las lenguas que difieren y dice **Difiere de las tuyas** o **Igual que en** la lengua tuya que funciona del mismo modo. Las filas marcadas **Tabla de formas** son tablas de conjugación: abren la sección de Verbos.
 
@@ -46,7 +46,7 @@ Debajo, **Ver también** enumera las comparaciones relacionadas, y **Aprenderlo 
 
 Cuando una frase de un documento contiene una de estas construcciones, el lector le pone un **subrayado de puntos**. Tócala: el panel muestra la traducción, luego el resumen de la comparación en tu lengua de lectura, cuál de tus lenguas funciona igual si alguna lo hace, el ejemplo en tus lenguas y **Abrir la comparación**. La página de la comparación te devuelve a la misma frase. **Más** abre la comparación completa sin salir de la página. En una página de comparación, cada frase de ejemplo se puede tocar en su propia lengua, con su propio audio.
 
-Todas las comparaciones publicadas se subrayan, también aquellas en las que una lengua que conoces ya funciona como la que aprendes: el panel entonces lo dice (*Igual que en español*), y eso es la tranquilidad, no un hueco. Los subrayados solo aparecen con las comparaciones entre lenguas activadas en tu perfil.
+Todas las comparaciones publicadas se subrayan, también aquellas en las que una lengua que conoces ya funciona como la que aprendes: el panel entonces lo dice (*Igual que en español*), y eso es la tranquilidad, no un hueco. Los subrayados solo aparecen con las comparaciones entre lenguas activadas en tus ajustes de idioma.
 
 ---
 

@@ -25,9 +25,19 @@ En un ordenador, las pestañas van en la parte superior de la página; en un tel
 
 La pestaña de la sección en la que estás aparece resaltada.
 
-## El par de idiomas
+## Tus idiomas
 
-El botón **fr | en** de la barra de navegación muestra el idioma que aprendes y el idioma en que te habla la aplicación. Tócalo para cambiar cualquiera de los dos: **Aprendo** alterna entre los idiomas que marcaste como en aprendizaje, **Hablo** fija tu idioma de la interfaz. Cada elección se guarda al hacerla. Los mismos dos ajustes están en **Perfil → Cuenta → Idiomas**, donde también puedes ocultar el botón.
+La barra de navegación muestra el idioma que aprendes y tu nivel, por ejemplo **Italiano B1**. En las aplicaciones de iOS y Android están arriba en **Inicio**, e **Idiomas**, en el menú **…** de Inicio, abre los mismos ajustes. Tócalos para abrir **Elegir idiomas**:
+
+- **Idioma de aprendizaje** cambia a otro de tus idiomas, o añade uno. Los idiomas que añadas empiezan en el nivel A1.
+- **Idioma de visualización** es el idioma en que te habla Immersive.
+
+Cada elección se guarda al hacerla. **Más ajustes de idioma** muestra el resto:
+
+- Una ficha por cada uno de los seis idiomas, con tu nivel. Toca una para elegir su nivel (**Nativo**, o de A1 a C2) y **Guardar**, o para **Quitar** el idioma.
+- **Usar las lenguas que conozco para explicar la que estoy aprendiendo** activa las comparaciones entre lenguas: el cuadro *En tus idiomas* de las notas de gramática y de las formas verbales, los equivalentes en seis idiomas del lector y la [gramática de la lectura](grammar/grammar-of-reading.md) con sus subrayados de puntos. Está desactivado hasta que lo marques, y se guarda al marcarlo: la mayoría de la gente aprende un idioma a la vez.
+
+La interfaz usa la variedad europea de cada idioma; ver [Variedades de idioma](language-varieties.md).
 
 ## El menú de la cuenta
 

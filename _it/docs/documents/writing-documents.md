@@ -52,7 +52,7 @@ Il pulsante dei cursori apre l'**Assistente**: un pannello accanto all'editor su
 - **Riscrivi** prende la frase in cui si trova il cursore, o un passaggio che selezioni (fino a 4.000 caratteri): scegli **Suggerisci riscrittura**. Immersive lo riscrive un livello sopra il tuo livello di scrittura, con lo stesso significato. Il suggerimento appare sotto il paragrafo; **Sostituisci** lo adotta, **Ignora** lascia il tuo testo com'è. Su un telefono, mentre l'assistente è aperto, toccare il testo mette il cursore senza far salire la tastiera, e l'assistente si sposta per mostrare il suggerimento.
 - **Tono** riscrive l'intera bozza per una situazione che descrivi con parole tue in **Riscrivi questo come…** («un'email formale al mio padrone di casa sul riscaldamento guasto»), poi **Riscrivi**. La riscrittura resta vicina al tuo livello: la tua voce, aggiustata. **Applica al documento** la mette nell'editor, ed **Esporta .docx** la scarica come file Word (nell'app si apre il foglio di condivisione del telefono, sopra l'editor).
 
-Il tuo livello di scrittura viene dalla stima QCER della tua ultima correzione; prima della prima correzione, è il livello che hai indicato per la lingua nel tuo profilo.
+Il tuo livello di scrittura viene dalla stima QCER della tua ultima correzione; prima della prima correzione, è il livello che hai indicato per la lingua nelle tue impostazioni della lingua.
 
 ## Sali di livello
 

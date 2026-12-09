@@ -61,7 +61,7 @@ En una frase, cuyas ayudas se muestran bajo **La frase** en la tarjeta de cualqu
 
 **Ayudas**, en los controles de lectura, alterna entre **Completa** y **Ligera**; Ligera conserva solo las ayudas más importantes. Las ayudas se reducen a medida que sube tu nivel (los principiantes ven muchas, los lectores avanzados pocas), y un idioma que marcaste como nativo no tiene ninguna. Las ayudas se preparan en segundo plano, así que un documento que acabas de añadir puede mostrarlas un poco más tarde.
 
-Los equivalentes en seis idiomas y los subrayados de puntos forman parte de las comparaciones entre idiomas, que están desactivadas hasta que las actives en **Perfil → Cuenta → Idiomas**.
+Los equivalentes en seis idiomas y los subrayados de puntos forman parte de las comparaciones entre idiomas, que están desactivadas hasta que las actives en tus [ajustes de idioma](../dashboard.md#tus-idiomas).
 
 Cuando revelas una palabra deducible, Immersive crea una tarjeta de repaso a partir de ese momento (la frase con la palabra en blanco) en un mazo **De la lectura** para ese idioma, para que tus descubrimientos de lectura vuelvan como repasos.
 

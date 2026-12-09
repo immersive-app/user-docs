@@ -60,7 +60,7 @@ Voir [Lire les fiches de grammaire](grammar/review-grammar.md).
 
 Si vous connaissez déjà une ou plusieurs des six langues d'Immersive, Grammaire peut aussi vous montrer où la langue que vous apprenez **diffère de celles que vous connaissez** : les endroits où un lecteur trébuche, et rien d'autre. C'est la *grammaire de la lecture* : la [Méthode des Ponts](grammar/grammar-of-reading.md#la-méthode-des-ponts) appliquée à la grammaire, une courte référence organisée par thème plutôt que par niveau.
 
-Elle est désactivée tant que vous ne l'activez pas. Dans **Profil → Compte**, sous **Langues**, cochez **Utiliser les langues que je connais pour expliquer celle que j'apprends** et choisissez **Enregistrer les langues**. Dès lors :
+Elle est désactivée tant que vous ne l'activez pas. Ouvrez vos [réglages de langue](dashboard.md#vos-langues), choisissez **Plus de réglages de langue** et cochez **Utiliser les langues que je connais pour expliquer celle que j'apprends** : c'est enregistré dès que vous cochez. Dès lors :
 
 - une ligne **Grammaire de la lecture** (« Ce qui change quand vous lisez le français ») apparaît au pied de la page Grammaire, avec le nombre de comparaisons qui diffèrent de vos langues et le nombre qui fonctionnent comme elles ;
 - les fiches de grammaire qui appartiennent à une comparaison y donnent accès sous **Dans vos langues** ;

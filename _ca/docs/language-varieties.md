@@ -32,7 +32,7 @@ La varietat té a veure amb com et parla Immersive, no amb la llengua que aprens
 
 ## Canviar l'idioma de la interfície
 
-Obre **Perfil → Compte → Idiomes** i tria la teva **Llengua de visualització**. Vegeu [Perfil i progrés](profile.md#compte).
+Obre les teves opcions d'idioma (la llengua i el nivell a la barra de navegació, o **Idiomes** al menú **…** de l'Inici a les aplicacions) i tria la teva **Llengua de visualització**. Vegeu [Navegació](dashboard.md#les-teves-llengües).
 
 ## Una paraula sembla incorrecta
 

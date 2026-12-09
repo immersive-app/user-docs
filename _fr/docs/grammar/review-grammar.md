@@ -34,7 +34,7 @@ Les réglages de la fiche contiennent aussi la **Taille du texte** : le petit A
 
 ### Dans vos langues
 
-Avec les comparaisons activées (**Profil → Compte → Langues**), une fiche affiche un encadré **Dans vos langues** quand le même point a une fiche dans une langue que vous connaissez : « Le même point, dans une langue que vous connaissez déjà », à un geste. Quand la fiche appartient à une comparaison de la [grammaire de la lecture](grammar-of-reading.md), l'encadré se termine par une ligne qui l'ouvre.
+Avec les comparaisons activées (dans vos [réglages de langue](../dashboard.md#vos-langues)), une fiche affiche un encadré **Dans vos langues** quand le même point a une fiche dans une langue que vous connaissez : « Le même point, dans une langue que vous connaissez déjà », à un geste. Quand la fiche appartient à une comparaison de la [grammaire de la lecture](grammar-of-reading.md), l'encadré se termine par une ligne qui l'ouvre.
 
 ## Exercices
 

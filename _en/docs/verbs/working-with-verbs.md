@@ -48,7 +48,7 @@ Every form in the table is a link. Open one to get its own page:
 
 ## Across your languages
 
-With comparisons turned on (**Profile → Account → Languages**), a form's page shows **Across your languages**: the same tense and person aligned in the language you are learning and the other languages you know, ordered so that neighbouring columns are the most similar. Seeing *falo – hablo – parlo – parle* in one row is often all it takes for a form to stick. It appears when at least one of your recorded languages (your display language counts) has the matching form.
+With comparisons turned on (in your [language settings](../dashboard.md#your-languages)), a form's page shows **Across your languages**: the same tense and person aligned in the language you are learning and the other languages you know, ordered so that neighbouring columns are the most similar. Seeing *falo – hablo – parlo – parle* in one row is often all it takes for a form to stick. It appears when at least one of your recorded languages (your display language counts) has the matching form.
 
 Example sentences work as in the reader: tap a word for its translation and audio.
 

@@ -15,7 +15,7 @@ L'Accueil est votre point de départ : votre plan d'étude, avec la chose à fa
 
 L'Accueil est votre plan d'étude, avec la chose à faire maintenant.
 
-- **En haut**, la langue que vous apprenez et votre niveau (**Choisir votre niveau** tant que vous n'en avez pas) : touchez-le pour changer de niveau. À côté, le nombre de cartes à revoir dans vos paquets.
+- **En haut**, le nombre de cartes à revoir dans vos paquets. Dans les applications iOS et Android, la langue que vous apprenez et votre niveau viennent d'abord, et ouvrent vos [réglages de langue](dashboard.md#vos-langues) ; dans un navigateur, ils sont dans la barre de navigation.
 - **Un bouton principal.** Avec des cartes à revoir dans vos paquets, **Réviser 3 cartes** ouvre le paquet qui en a le plus. Sans rien à revoir, **Continuer** ouvre la fiche de grammaire où vous en êtes (**Commencer** tant que vous débutez). Les exercices de grammaire à revoir ne sont pas comptés ici : **Continuer** mène à la fiche qui les contient. Un test de niveau inachevé prend la place du bouton, avec **Reprendre le test**.
 - **Reprendre la lecture**, seulement pendant que vous lisez un livre ou un texte : une ligne qui l'ouvre là où vous en êtes.
 - **Premiers pas**, pendant vos premiers jours, au-dessus du plan.
@@ -37,7 +37,7 @@ Le test de niveau trouve votre niveau dans la langue que vous apprenez, pour que
 
 Le résultat, **Votre niveau**, indique le niveau où vous êtes placé : le dernier niveau réussi en montant depuis A1, ou A1 si vous n'en avez réussi aucun. Il est aussitôt enregistré comme votre niveau dans cette langue, celui dont partent l'Accueil et la page Grammaire. **Par niveau** liste chaque niveau posé, avec le nombre de réponses justes et le nombre de réponses données, **Réussi** ou **Pas encore**. Chaque question à laquelle vous avez répondu est maintenant une carte dans vos paquets et revient en révision comme les autres.
 
-Une fois votre niveau indiqué, la langue et le niveau en haut de l'Accueil ouvrent une fenêtre pour le changer à la main.
+Pour changer votre niveau à la main, ouvrez vos [réglages de langue](dashboard.md#vos-langues), puis **Plus de réglages de langue**, et touchez la tuile de la langue.
 
 ## Progression
 
@@ -80,7 +80,6 @@ Tout l'administratif se trouve ici :
 - **Compte** — prénom, nom de famille et **Comment s'adresser à vous**. Votre adresse e-mail est affichée ici.
   Comment s'adresser à vous est facultatif : **Non indiqué** (par défaut), **Féminin** ou **Masculin**. Certaines langues accordent les mots selon la personne dont ils parlent, comme *prêt* et *prête* ; ce choix fixe la forme employée pour vous.
 - **Profil** — localisation et photo de profil.
-- **Langues** — une tuile pour chacune des six langues avec votre niveau ; touchez-en une pour dire si vous la parlez ou l'apprenez, et à quel niveau. Sous la grille, **Langue d'apprentissage** et **Langue d'affichage** sont la paire que montre la barre de navigation, et un interrupteur masque ce bouton si vous préférez. **Utiliser les langues que je connais pour expliquer celle que j'apprends** active les comparaisons entre langues : l'encadré *Dans vos langues* des fiches de grammaire et des formes verbales, les équivalents dans les six langues du lecteur, et la [grammaire de la lecture](grammar/grammar-of-reading.md) avec ses soulignements pointillés. Désactivé par défaut : la plupart apprennent une langue à la fois. La variété de chaque langue qu'utilise l'interface est décrite dans [Variétés de langue](language-varieties.md).
 - **Voix**, sur un compte premium seulement — **Voix premium** fait entendre les voix ElevenLabs sur les phrases, les mots et les formes verbales à la place des voix habituelles. Le clip est créé à la première lecture ; d'ici là, vous entendez la voix habituelle. L'activer fait d'une voix premium la **Voix de lecture** du lecteur dans chaque langue qui en a une, et vous pouvez toujours en choisir une autre là-bas ; la désactiver ramène les voix habituelles.
 - **E-mails** — deux e-mails, chacun avec sa case et **Sauvegarder** :
   - **E-mail quotidien de révision**, activé tant que vous ne le désactivez pas : ce qui est à réviser dans vos paquets, chaque matin. Voir [Navigation](dashboard.md#le-mail-quotidien-de-révision).

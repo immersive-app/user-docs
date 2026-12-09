@@ -34,7 +34,7 @@ As definições da nota têm também o **Tamanho do texto**: o A pequeno e o A g
 
 ### Nas suas línguas
 
-Com as comparações ativadas (**Perfil → Conta → Idiomas**), uma nota mostra uma caixa **Nas suas línguas** quando o mesmo ponto tem uma nota numa língua que conhece: «O mesmo ponto, numa língua que já conhece.», a um toque de distância. Quando a nota pertence a uma comparação da [gramática da leitura](grammar-of-reading.md), a caixa termina com uma linha que a abre.
+Com as comparações ativadas (nas suas [definições de idioma](../dashboard.md#as-suas-línguas)), uma nota mostra uma caixa **Nas suas línguas** quando o mesmo ponto tem uma nota numa língua que conhece: «O mesmo ponto, numa língua que já conhece.», a um toque de distância. Quando a nota pertence a uma comparação da [gramática da leitura](grammar-of-reading.md), a caixa termina com uma linha que a abre.
 
 ## Exercícios
 

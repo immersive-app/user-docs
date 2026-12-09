@@ -60,7 +60,7 @@ El trobes arreu de l'aplicació:
 - La [gramàtica de la lectura](docs/grammar/grammar-of-reading.md) només tracta els punts on la llengua que aprens difereix de la teva.
 - El teu Perfil segueix la comprensió i la producció per separat, perquè entendre va per davant. **On ets**, a l'Inici, ho diu clarament: aquesta diferència és el mètode funcionant.
 
-Les comparacions entre llengües estan desactivades fins que les actives (vegeu [Perfil → Compte](docs/profile.md#compte)); la majoria aprèn una llengua a la vegada.
+Les comparacions entre llengües estan desactivades fins que les actives (vegeu [Les teves llengües](docs/dashboard.md#les-teves-llengües)); la majoria aprèn una llengua a la vegada.
 
 ## Sense compte
 
@@ -97,7 +97,7 @@ A l'**Inici**, el quadre **Primers passos** et pregunta el teu nivell en la llen
 
 Un amic que ja fa servir Immersive també et pot convidar per correu; vegeu [El teu compte](docs/account.md#invitacions).
 
-Les teves tries d'idioma importen: Immersive fa servir les llengües que coneixes per a comparacions i pistes a tota l'aplicació. Pots canviar-les en qualsevol moment a [Perfil → Compte](docs/profile.md#compte).
+Les teves tries d'idioma importen: Immersive fa servir les llengües que coneixes per a comparacions i pistes a tota l'aplicació. El registre en desa dues, la que aprens i la llengua en què Immersive te l'explica. Afegeix les altres que coneixes, i canvia-les quan vulguis, a les teves [opcions d'idioma](docs/dashboard.md#les-teves-llengües).
 
 ## Una primera sessió
 

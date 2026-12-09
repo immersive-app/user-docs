@@ -59,7 +59,7 @@ See [Reading grammar notes](grammar/review-grammar.md).
 
 If you already know one or more of Immersive's six languages, Grammar can also show you where the language you are learning **differs from the ones you know**: the places a reader trips, and nothing else. This is the *grammar of reading*: the [Bridge Method](grammar/grammar-of-reading.md#the-bridge-method) applied to grammar, a short reference organised by topic rather than by level.
 
-It is off until you turn it on. In **Profile → Account**, under **Languages**, tick **Use the languages I know to explain the one I'm learning** and choose **Save languages**. From then on:
+It is off until you turn it on. Open your [language settings](dashboard.md#your-languages), choose **More language settings**, and tick **Use the languages I know to explain the one I'm learning**: it saves as you tick it. From then on:
 
 - a **Grammar of reading** row ("What differs when you read French") appears at the foot of the Grammar page, counting how many comparisons differ from your languages and how many work like them;
 - grammar notes that belong to a comparison show a door into it under **Across your languages**;

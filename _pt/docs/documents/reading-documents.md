@@ -61,7 +61,7 @@ Numa frase, cujas ajudas aparecem em **A frase** no cartão de qualquer uma das 
 
 **Ajudas**, nas definições de leitura, alterna entre **Completa** e **Leve**; Leve mantém apenas as ajudas mais importantes. As ajudas rareiam à medida que o seu nível sobe (os iniciantes veem muitas, os leitores avançados poucas), e uma língua que marcou como nativa não tem nenhuma. As ajudas são preparadas em segundo plano, por isso um documento que acabou de adicionar pode mostrá-las um pouco mais tarde.
 
-Os equivalentes nas seis línguas e os sublinhados tracejados fazem parte das comparações entre línguas, que estão desativadas até as ativar em **Perfil → Conta → Idiomas**.
+Os equivalentes nas seis línguas e os sublinhados tracejados fazem parte das comparações entre línguas, que estão desativadas até as ativar nas suas [definições de idioma](../dashboard.md#as-suas-línguas).
 
 Quando revela uma palavra dedutível, o Immersive cria um cartão de revisão a partir desse momento (a frase com a palavra em branco) num baralho **Da leitura** da língua, para que as suas descobertas de leitura voltem como revisões.
 

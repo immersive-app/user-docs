@@ -61,7 +61,7 @@ En una frase, les ajudes de la qual es mostren sota **La frase** a la targeta de
 
 **Ajudes**, als controls de lectura, canvia entre **Completa** i **Lleugera**; Lleugera només conserva les ajudes més importants. Les ajudes s'esvaeixen a mesura que el teu nivell puja (els principiants en veuen moltes, els lectors avançats poques), i una llengua que has marcat com a nativa no en té cap. Les ajudes es preparen en segon pla, així que un document que acabes d'afegir pot mostrar-les una mica més tard.
 
-Els equivalents en les sis llengües i els subratllats de punts formen part de les comparacions entre llengües, que estan desactivades fins que les actives a **Perfil → Compte → Idiomes**.
+Els equivalents en les sis llengües i els subratllats de punts formen part de les comparacions entre llengües, que estan desactivades fins que les actives a les teves [opcions d'idioma](../dashboard.md#les-teves-llengües).
 
 Quan reveles una paraula deduïble, Immersive crea una targeta de repàs d'aquell moment (la frase amb la paraula en blanc) en una baralla **De la lectura** per a la llengua, perquè els teus descobriments de lectura tornin com a repassos.
 

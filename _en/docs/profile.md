@@ -14,7 +14,7 @@ Home is where you start: your study plan, with the one thing to do now. Everythi
 
 Home is your study plan, with the one thing to do now.
 
-- **At the top**, the language you are learning and your level (**Set level** until you choose one): tap it to change your level. Beside it, how many cards are due in your decks.
+- **At the top**, how many cards are due in your decks. In the iOS and Android apps, the language you are learning and your level come first, and open your [language settings](dashboard.md#your-languages); in a browser, they are in the navigation bar.
 - **One main button.** With cards due in your decks, **Review 3 due** opens the deck with the most. With nothing due, **Continue** opens the grammar note to carry on with (**Start** while you are new). Due grammar exercises are not counted here: **Continue** leads to the note they are on. A level test left unfinished takes the button's place, with **Resume the test**.
 - **Continue reading**, only while you are reading a book or a text: one row that opens it where you are.
 - **First steps**, in your first days, above the plan.
@@ -36,7 +36,7 @@ The level test finds your level in the language you are learning, so you do not 
 
 The result, **Your level**, shows the level you are placed at: the last level you passed, counting up from A1, or A1 if you passed none. It is saved straight away as your level in that language, which Home and the Grammar page start from. **By level** lists each level asked, with how many you got right and how many you answered, **Passed** or **Not yet**. Every question you answered is now a card in your decks and comes back for review like any other.
 
-Once your level is set, the language and level at the top of Home open a dialog to change it by hand.
+To change your level by hand, open your [language settings](dashboard.md#your-languages), then **More language settings**, and tap the language's tile.
 
 ## Progress
 
@@ -79,7 +79,6 @@ Everything administrative lives here:
 - **Account** — first name, last name, and **How we address you**. Your email address is shown here.
   How we address you is optional: **Not indicated** (the default), **Feminine**, or **Masculine**. Some languages change words for the person they are about, like French *prêt* and *prête*; it sets the form used for you.
 - **Profile** — location and profile picture.
-- **Languages** — a tile for each of the six languages with your level; tap one to say whether you speak it or are learning it, and at what level. Under the grid, **Learning language** and **Display language** are the pair the navigation bar shows, and a switch hides that button if you prefer. **Use the languages I know to explain the one I'm learning** turns on the cross-language comparisons: the *Across your languages* box on grammar notes and verb forms, the six-language equivalents in the reader, and the [grammar of reading](grammar/grammar-of-reading.md) with its dotted underlines. It is off by default — most people learn one language at a time. Which variety of each language the interface uses is on [Language varieties](language-varieties.md).
 - **Voices**, on a premium account only — **Premium voices** plays ElevenLabs voices on sentences, words, and verb forms instead of the usual ones. A clip is made the first time you play it; until then you hear the usual voice. Turning it on makes a premium voice the reader's **Reading voice** in each language that has one, and you can still pick another there; turning it off goes back to the usual voices.
 - **Emails** — two emails, each with its switch and **Save**:
   - **Daily review email**, on unless you turn it off: what is due in your decks, each morning. See [Navigation](dashboard.md#the-daily-review-email).

@@ -34,7 +34,7 @@ La configuració de la nota també té la **Mida del text**: la A petita i la A 
 
 ### En les teves llengües
 
-Amb les comparacions activades (**Perfil → Compte → Idiomes**), una nota mostra un requadre **En les teves llengües** quan el mateix punt té una nota en una llengua que coneixes: «El mateix punt, en una llengua que ja coneixes», a un toc de distància. Quan la nota pertany a una comparació de la [gramàtica de la lectura](grammar-of-reading.md), el requadre acaba amb una fila que l'obre.
+Amb les comparacions activades (a les teves [opcions d'idioma](../dashboard.md#les-teves-llengües)), una nota mostra un requadre **En les teves llengües** quan el mateix punt té una nota en una llengua que coneixes: «El mateix punt, en una llengua que ja coneixes», a un toc de distància. Quan la nota pertany a una comparació de la [gramàtica de la lectura](grammar-of-reading.md), el requadre acaba amb una fila que l'obre.
 
 ## Exercicis
 

@@ -25,9 +25,19 @@ En un ordinador, les pestanyes són a la part superior de la pàgina; en un mòb
 
 La pestanya de la secció on ets queda ressaltada.
 
-## El parell de llengües
+## Les teves llengües
 
-El botó **fr | en** de la barra de navegació mostra la llengua que aprens i la llengua en què et parla l'aplicació. Toca'l per canviar qualsevol de les dues: **Aprenc** canvia entre les llengües que has marcat com a aprenent, **Parlo** estableix l'idioma de la interfície. Cada tria es desa en fer-la. Els mateixos dos ajustos són a **Perfil → Compte → Idiomes**, on també pots amagar el botó.
+La barra de navegació mostra la llengua que aprens i el teu nivell, per exemple **English B1**. A les aplicacions per a iOS i Android són a dalt de l'**Inici**, i **Idiomes**, al menú **…** de l'Inici, obre les mateixes opcions. Toca'ls per obrir **Tria les llengües**:
+
+- **Llengua d'aprenentatge** canvia a una altra de les teves llengües, o n'afegeix una. Una llengua que afegeixis comença al nivell A1.
+- **Llengua de visualització** és la llengua en què et parla Immersive.
+
+Cada tria es desa en fer-la. **Més opcions d'idioma** mostra la resta:
+
+- Una fitxa per a cadascuna de les sis llengües, amb el teu nivell. Toca'n una per triar-ne el nivell (**Natiu**, o d'A1 a C2) i desar-lo amb **Desar**, o per treure la llengua amb **Treu**.
+- **Fes servir les llengües que conec per explicar la que estic aprenent** activa les comparacions entre llengües: el requadre *En les teves llengües* a les notes gramaticals i les formes verbals, els equivalents en les sis llengües al lector i la [gramàtica de la lectura](grammar/grammar-of-reading.md) amb els seus subratllats de punts. Està desactivat fins que el marquis, i es desa en marcar-lo: la majoria aprèn una llengua a la vegada.
+
+La interfície fa servir la varietat europea de cada llengua; vegeu [Varietats de llengua](language-varieties.md).
 
 ## El menú del compte
 

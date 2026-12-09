@@ -10,7 +10,7 @@ lang: ca
 
 Una referència breu als punts on la llengua que aprens difereix de les que ja coneixes — i on no. És el Mètode Pont aplicat a la gramàtica: només els punts on un lector ensopega, cadascun enunciat de la mateixa manera en les sis llengües, amb les formes una al costat de l'altra.
 
-És per a qui coneix més d'una de les llengües d'Immersive, així que les comparacions estan desactivades fins que les actives: **Perfil → Compte → Idiomes → Fes servir les llengües que conec per explicar la que estic aprenent**. Si estan desactivades, les pàgines es poden obrir igualment, però res no es compara amb les teves llengües ni se subratlla a les teves lectures.
+És per a qui coneix més d'una de les llengües d'Immersive, així que les comparacions estan desactivades fins que les actives: a les teves [opcions d'idioma](../dashboard.md#les-teves-llengües), a **Més opcions d'idioma**, marca **Fes servir les llengües que conec per explicar la que estic aprenent**. Si estan desactivades, les pàgines es poden obrir igualment, però res no es compara amb les teves llengües ni se subratlla a les teves lectures.
 
 ---
 
@@ -26,7 +26,7 @@ A la pràctica es redueix a tres coses:
 
 ## Navegar per seccions
 
-Obre **Gramàtica** i tria la fila **Gramàtica de la lectura** al peu de la pàgina (o vés a `/grammar/reading`). La pàgina mostra les teves llengües al costat de la que aprens, amb **Edita al perfil** per canviar-les. Les 26 seccions apareixen per temes sota set encapçalaments: lèxic, so i grafia, sintaxi, sistema verbal, determinants, mots funcionals i morfologia. Cada secció mostra quantes comparacions té i, un cop has registrat les llengües que coneixes, quantes **difereixen de les teves** i quantes funcionen **com les teves**.
+Obre **Gramàtica** i tria la fila **Gramàtica de la lectura** al peu de la pàgina (o vés a `/grammar/reading`). La pàgina mostra les teves llengües al costat de la que aprens, amb **Edita els idiomes**, que obre les teves opcions d'idioma, per canviar-les. Les 26 seccions apareixen per temes sota set encapçalaments: lèxic, so i grafia, sintaxi, sistema verbal, determinants, mots funcionals i morfologia. Cada secció mostra quantes comparacions té i, un cop has registrat les llengües que coneixes, quantes **difereixen de les teves** i quantes funcionen **com les teves**.
 
 Obre una secció per veure'n les comparacions. Cada fila anomena les llengües que difereixen, i diu **Difereix de les teves** o **Igual que en** la teva llengua que funciona igual. Les files marcades **Taula de formes** són taules de conjugació: s'obren a la secció de Verbs.
 
@@ -46,7 +46,7 @@ A sota, **Vegeu també** llista les comparacions relacionades, i **Aprendre-ho a
 
 Quan una frase d'un document conté una d'aquestes construccions, el lector li posa un **subratllat de punts**. Toca-la: el requadre mostra la traducció, després el resum de la comparació en la teva llengua de lectura, quina de les teves llengües funciona igual si n'hi ha alguna, l'exemple en les teves llengües i **Obre la comparació**. La pàgina de la comparació et torna a la mateixa frase. **Més** obre la comparació sencera sense sortir de la pàgina. En una pàgina de comparació, cada frase d'exemple es pot tocar en la seva pròpia llengua, amb el seu propi àudio.
 
-Totes les comparacions publicades se subratllen, també aquelles en què una llengua que coneixes ja funciona com la que aprens: el requadre llavors ho diu (*Igual que en castellà*), i això és la tranquil·litat, no un buit. Els subratllats només apareixen amb les comparacions entre llengües activades al teu perfil.
+Totes les comparacions publicades se subratllen, també aquelles en què una llengua que coneixes ja funciona com la que aprens: el requadre llavors ho diu (*Igual que en castellà*), i això és la tranquil·litat, no un buit. Els subratllats només apareixen amb les comparacions entre llengües activades a les teves opcions d'idioma.
 
 ---
 

@@ -33,7 +33,7 @@ The note's settings also hold **Text size**: the small A and the large A make th
 
 ### Across your languages
 
-With comparisons turned on (**Profile → Account → Languages**), a note shows an **Across your languages** box when the same point has a note in a language you know: "The same point, in a language you already know", one tap away. When the note belongs to a comparison in the [grammar of reading](grammar-of-reading.md), the box ends with a row that opens it.
+With comparisons turned on (in your [language settings](../dashboard.md#your-languages)), a note shows an **Across your languages** box when the same point has a note in a language you know: "The same point, in a language you already know", one tap away. When the note belongs to a comparison in the [grammar of reading](grammar-of-reading.md), the box ends with a row that opens it.
 
 ## Exercises
 

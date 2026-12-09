@@ -24,9 +24,19 @@ On a computer, the tabs run along the top of the page; on a phone or a tablet, t
 
 The tab for the section you are in is highlighted.
 
-## The language pair
+## Your languages
 
-The **fr | en** button in the navigation bar shows the language you are learning and the one the app speaks to you in. Tap it to change either: **I'm learning** switches between the languages you marked as learning, **I speak** sets your display language. Each choice saves as you make it. The same two settings are on **Profile → Account → Languages**, where you can also hide the button.
+The navigation bar shows the language you are learning and your level, for example **Français B1**. In the iOS and Android apps they are at the top of **Home** instead, and **Languages** in Home's **…** menu opens the same settings. Tap them to open **Choose languages**:
+
+- **Learning language** switches to another of your languages, or adds one. A language you add starts at A1.
+- **Display language** is the language Immersive speaks to you in.
+
+Each choice saves as you make it. **More language settings** shows the rest:
+
+- A tile for each of the six languages, with your level. Tap one to set its level (**Native**, or A1 to C2) and **Save**, or to **Remove** the language.
+- **Use the languages I know to explain the one I'm learning** turns on the cross-language comparisons: the *Across your languages* box on grammar notes and verb forms, the six-language equivalents in the reader, and the [grammar of reading](grammar/grammar-of-reading.md) with its dotted underlines. It is off until you tick it, and saves as you do: most people learn one language at a time.
+
+The interface uses the European variety of each language; see [Language varieties](language-varieties.md).
 
 ## The account menu
 

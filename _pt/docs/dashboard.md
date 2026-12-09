@@ -25,9 +25,19 @@ Num computador, os separadores correm ao longo do topo da página; num telemóve
 
 O separador da secção em que está fica realçado.
 
-## O par de línguas
+## As suas línguas
 
-O botão **fr | en** na barra de navegação mostra a língua que está a aprender e aquela em que a aplicação lhe fala. Toque-lhe para mudar qualquer uma delas: **Aprendo** alterna entre as línguas que marcou como a aprender, **Falo** define o seu idioma da interface. Cada escolha fica guardada ao fazê-la. As mesmas duas definições estão em **Perfil → Conta → Idiomas**, onde também pode esconder o botão.
+A barra de navegação mostra a língua que está a aprender e o seu nível, por exemplo **Français B1**. Nas aplicações para iOS e Android ficam no topo do **Início**, e **Idiomas**, no menu **…** do Início, abre as mesmas definições. Toque-lhes para abrir **Escolher línguas**:
+
+- **Idioma de aprendizagem** muda para outra das suas línguas, ou adiciona uma. Qualquer língua que adicione começa no nível A1.
+- **Idioma de exibição** é a língua em que o Immersive lhe fala.
+
+Cada escolha fica guardada ao fazê-la. **Mais definições de idioma** mostra o resto:
+
+- Um bloco para cada uma das seis línguas, com o seu nível. Toque num para escolher o nível (**Nativo**, ou de A1 a C2) e **Guardar**, ou para **Remover** a língua.
+- **Usar as línguas que conheço para explicar a que estou a aprender** ativa as comparações entre línguas: a caixa *Nas suas línguas* das notas de gramática e das formas verbais, os equivalentes nas seis línguas do leitor e a [gramática da leitura](grammar/grammar-of-reading.md) com os seus sublinhados tracejados. Está desativado até o marcar, e fica guardado ao marcá-lo: a maioria das pessoas aprende uma língua de cada vez.
+
+A interface usa a variedade europeia de cada língua; ver [Variedades de língua](language-varieties.md).
 
 ## O menu da conta
 

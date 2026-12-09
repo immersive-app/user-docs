@@ -49,7 +49,7 @@ Chaque forme du tableau est un lien. Ouvrez-en une pour accéder à sa propre pa
 
 ## À travers vos langues
 
-Avec les comparaisons activées (**Profil → Compte → Langues**), la page d'une forme montre **À travers vos langues** : le même temps et la même personne alignés dans la langue que vous apprenez et les autres langues que vous connaissez, ordonnés pour que les colonnes voisines soient les plus proches. Voir *falo – hablo – parlo – parle* sur une même ligne suffit souvent pour qu'une forme reste en mémoire. La comparaison apparaît quand au moins une de vos langues enregistrées (votre langue d'affichage compte) a la forme correspondante.
+Avec les comparaisons activées (dans vos [réglages de langue](../dashboard.md#vos-langues)), la page d'une forme montre **À travers vos langues** : le même temps et la même personne alignés dans la langue que vous apprenez et les autres langues que vous connaissez, ordonnés pour que les colonnes voisines soient les plus proches. Voir *falo – hablo – parlo – parle* sur une même ligne suffit souvent pour qu'une forme reste en mémoire. La comparaison apparaît quand au moins une de vos langues enregistrées (votre langue d'affichage compte) a la forme correspondante.
 
 Les phrases d'exemple fonctionnent comme dans le lecteur : touchez un mot pour sa traduction et son audio.
 

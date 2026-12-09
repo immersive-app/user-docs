@@ -60,7 +60,7 @@ Encontra-o em toda a aplicação:
 - A [gramática da leitura](docs/grammar/grammar-of-reading.md) trata apenas dos pontos em que a língua que está a aprender difere da sua.
 - O seu Perfil acompanha a compreensão e a produção em separado, porque a compreensão vai à frente. **Onde está**, no Início, di-lo claramente: essa diferença é o método a funcionar.
 
-As comparações entre línguas estão desativadas até as ativar (ver [Perfil → Conta](docs/profile.md#conta)); a maioria das pessoas aprende uma língua de cada vez.
+As comparações entre línguas estão desativadas até as ativar (ver [As suas línguas](docs/dashboard.md#as-suas-línguas)); a maioria das pessoas aprende uma língua de cada vez.
 
 ## Sem conta
 
@@ -97,7 +97,7 @@ No **Início**, o quadro **Primeiros passos** pergunta o seu nível na língua q
 
 Um amigo que já usa o Immersive também o pode convidar por e-mail; ver [A sua conta](docs/account.md#convites).
 
-As suas escolhas de línguas contam: o Immersive usa as línguas que conhece para comparações e dicas em toda a aplicação. Pode alterá-las a qualquer momento em [Perfil → Conta](docs/profile.md#conta).
+As suas escolhas de línguas contam: o Immersive usa as línguas que conhece para comparações e dicas em toda a aplicação. O registo guarda duas, a que aprende e aquela em que o Immersive a explica. Adicione as outras que conhece, e altere-as a qualquer momento, nas suas [definições de idioma](docs/dashboard.md#as-suas-línguas).
 
 ## Uma primeira sessão
 

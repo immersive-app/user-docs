@@ -32,7 +32,7 @@ The variety is about how Immersive talks to you, not about the language you are 
 
 ## Changing the interface language
 
-Open **Profile → Account → Languages** and choose your **Display language**. See [Profile & Progress](profile.md#account).
+Open your language settings (the language and level in the navigation bar, or **Languages** in Home's **…** menu in the apps) and choose your **Display language**. See [Navigation](dashboard.md#your-languages).
 
 ## A word looks wrong
 

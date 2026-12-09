@@ -61,7 +61,7 @@ Sur une phrase, dont les aides s'affichent sous **La phrase** dans la carte de c
 
 **Aides**, dans les réglages de lecture, bascule entre **Complète** et **Légère** ; Légère ne garde que les aides les plus utiles. Les aides s'estompent à mesure que votre niveau monte (les débutants en voient beaucoup, les lecteurs avancés peu), et une langue que vous avez marquée comme maternelle n'en a aucune. Les aides sont préparées en arrière-plan, alors un document que vous venez d'ajouter peut les afficher un peu plus tard.
 
-Les équivalents dans les six langues et les soulignements pointillés font partie des comparaisons entre langues, désactivées tant que vous ne les activez pas dans **Profil → Compte → Langues**.
+Les équivalents dans les six langues et les soulignements pointillés font partie des comparaisons entre langues, désactivées tant que vous ne les activez pas dans vos [réglages de langue](../dashboard.md#vos-langues).
 
 Quand vous révélez un mot devinable, Immersive crée une carte de révision à partir de ce moment (la phrase avec le mot masqué) dans un paquet **De la lecture** propre à la langue, pour que vos découvertes de lecture reviennent en révision.
 

@@ -9,7 +9,7 @@ nav_order: 3
 
 A short reference to where the language you are learning differs from the languages you already know — and where it does not. It is the Bridge Method applied to grammar: only the points that trip a reader, each one stated the same way in all six languages, with the forms side by side.
 
-It is for learners who know more than one of Immersive's languages, so the comparisons are off until you turn them on: **Profile → Account → Languages → Use the languages I know to explain the one I'm learning**. With them off, the pages can still be opened, but nothing is measured against your languages or underlined in your reading.
+It is for learners who know more than one of Immersive's languages, so the comparisons are off until you turn them on: in your [language settings](../dashboard.md#your-languages), under **More language settings**, tick **Use the languages I know to explain the one I'm learning**. With them off, the pages can still be opened, but nothing is measured against your languages or underlined in your reading.
 
 ---
 
@@ -25,7 +25,7 @@ In practice it comes down to three things:
 
 ## Browsing by section
 
-Open **Grammar** and choose the **Grammar of reading** row at the foot of the page (or go to `/grammar/reading`). The page shows your languages beside the one you are learning, with **Edit in Profile** to change them. The 26 sections are listed by topic under seven headings: Lexicon, Sound and spelling, Syntax, Verb system, Determiners, Function words, and Morphology. Each section shows how many comparisons it has and, once you have recorded languages you know, how many **differ from yours** and how many work **like yours**.
+Open **Grammar** and choose the **Grammar of reading** row at the foot of the page (or go to `/grammar/reading`). The page shows your languages beside the one you are learning, with **Edit languages**, which opens your language settings, to change them. The 26 sections are listed by topic under seven headings: Lexicon, Sound and spelling, Syntax, Verb system, Determiners, Function words, and Morphology. Each section shows how many comparisons it has and, once you have recorded languages you know, how many **differ from yours** and how many work **like yours**.
 
 Open a section to see its comparisons. Each row names the languages that differ, and says either **Differs from yours** or **Same as** the language of yours that works the same way. Rows marked **Forms table** are conjugation tables: they open the Verbs section instead.
 
@@ -45,7 +45,7 @@ Below, **See also** lists the related comparisons, and **Learn this properly** l
 
 When a sentence in a document contains one of these constructions, the reader gives it a **dotted underline**. Tap it: the popover shows the translation, then the comparison's summary in your reading language, which of your languages works the same way if one does, the example in your languages, and **Open the comparison**. The comparison page brings you back to the same sentence. **More** opens the comparison in full without leaving the page. On a comparison page, every example sentence is tappable in its own language, with its own audio.
 
-Every published comparison is underlined, including the ones where a language you know already works like the one you are learning: the popover then says so (*Same as Spanish*), which is the reassurance, not a gap. The underlines appear only with the cross-language comparisons turned on in your profile.
+Every published comparison is underlined, including the ones where a language you know already works like the one you are learning: the popover then says so (*Same as Spanish*), which is the reassurance, not a gap. The underlines appear only with the cross-language comparisons turned on in your language settings.
 
 ---
 

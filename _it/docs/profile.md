@@ -15,7 +15,7 @@ La Home è il punto di partenza: il tuo piano di studio, con l'unica cosa da far
 
 La Home è il tuo piano di studio, con l'unica cosa da fare adesso.
 
-- **In alto**, la lingua che stai imparando e il tuo livello (**Scegli il livello** finché non ne hai uno): toccalo per cambiare livello. Accanto, quante carte sono da ripassare nei tuoi mazzi.
+- **In alto**, quante carte sono da ripassare nei tuoi mazzi. Nelle app per iOS e Android vengono prima la lingua che stai imparando e il tuo livello, che aprono le tue [impostazioni della lingua](dashboard.md#le-tue-lingue); in un browser sono nella barra di navigazione.
 - **Un pulsante principale.** Con carte da ripassare nei tuoi mazzi, **Ripassa 3 carte** apre il mazzo che ne ha di più. Se non c'è niente da ripassare, **Continua** apre la nota di grammatica da cui riprendere (**Inizia** finché sei agli inizi). Gli esercizi di grammatica da ripassare non sono contati qui: **Continua** porta alla nota in cui si trovano. Un test di livello non finito prende il posto del pulsante, con **Riprendi il test**.
 - **Continua a leggere**, solo mentre leggi un libro o un testo: una riga che lo apre dove eri rimasto.
 - **Primi passi**, nei tuoi primi giorni, sopra il piano.
@@ -37,7 +37,7 @@ Il test di livello trova il tuo livello nella lingua che stai imparando, così n
 
 Il risultato, **Il tuo livello**, mostra il livello in cui vieni collocato: l'ultimo livello superato salendo da A1, oppure A1 se non ne hai superato nessuno. Viene salvato subito come tuo livello in quella lingua, da cui partono la Home e la pagina Grammatica. **Per livello** elenca ogni livello affrontato, con quante risposte giuste e quante date, **Superato** o **Non ancora**. Ogni domanda a cui hai risposto ora è una carta nei tuoi mazzi e torna da ripassare come le altre.
 
-Una volta impostato il livello, la lingua e il livello in cima alla Home aprono una finestra per cambiarlo a mano.
+Per cambiare il livello a mano, apri le tue [impostazioni della lingua](dashboard.md#le-tue-lingue), poi **Altre impostazioni della lingua**, e tocca il riquadro della lingua.
 
 ## Progressi
 
@@ -80,7 +80,6 @@ Qui vive tutto ciò che è amministrativo:
 - **Account** — nome, cognome e **Come rivolgerci a te**. Qui è mostrato il tuo indirizzo email.
   Come rivolgerci a te è facoltativo: **Non indicato** (l'impostazione predefinita), **Femminile** o **Maschile**. Alcune lingue cambiano le parole in base alla persona di cui parlano, come il francese *prêt* e *prête*; questa scelta stabilisce la forma usata per te.
 - **Profilo** — località e immagine del profilo.
-- **Lingue** — un riquadro per ognuna delle sei lingue con il tuo livello; toccane uno per dire se la parli o la stai imparando, e a che livello. Sotto la griglia, **Lingua di apprendimento** e **Lingua di visualizzazione** sono la coppia mostrata dalla barra di navigazione, e un interruttore nasconde quel pulsante se preferisci. **Usa le lingue che conosco per spiegare quella che sto imparando** attiva i confronti tra lingue: il riquadro *Nelle tue lingue* nelle note grammaticali e nelle forme verbali, gli equivalenti nelle sei lingue nel lettore e la [grammatica della lettura](grammar/grammar-of-reading.md) con le sue sottolineature punteggiate. È disattivato per impostazione predefinita — la maggior parte impara una lingua alla volta. Quale varietà di ogni lingua usa l'interfaccia è spiegato in [Varietà linguistiche](language-varieties.md).
 - **Voci**, solo con un account premium — **Voci premium** fa sentire le voci ElevenLabs su frasi, parole e forme verbali al posto di quelle abituali. La clip viene creata la prima volta che la riproduci; fino ad allora senti la voce abituale. Attivandola, una voce premium diventa la **Voce di lettura** del lettore in ogni lingua che ne ha una, e lì puoi comunque sceglierne un'altra; disattivandola tornano le voci abituali.
 - **Email** — due email, ciascuna con la sua casella e **Salva**:
   - **Email quotidiana di ripasso**, attiva finché non la disattivi: cosa c'è da ripassare nei tuoi mazzi, ogni mattina. Vedi [Navigazione](dashboard.md#lemail-quotidiana-di-ripasso).

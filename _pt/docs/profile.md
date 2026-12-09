@@ -15,7 +15,7 @@ O Início é onde começa: o seu plano de estudo, com a única coisa a fazer ago
 
 O Início é o seu plano de estudo, com a única coisa a fazer agora.
 
-- **No topo**, a língua que está a aprender e o seu nível (**Escolher nível** enquanto não tiver um): toque-lhe para mudar de nível. Ao lado, quantos cartões estão para rever nos seus baralhos.
+- **No topo**, quantos cartões estão para rever nos seus baralhos. Nas aplicações para iOS e Android aparecem primeiro a língua que está a aprender e o seu nível, que abrem as suas [definições de idioma](dashboard.md#as-suas-línguas); num navegador, estão na barra de navegação.
 - **Um botão principal.** Com cartões para rever nos seus baralhos, **Rever 3 cartões pendentes** abre o baralho que tem mais. Sem nada para rever, **Continuar** abre a nota de gramática onde ficou (**Começar** enquanto é novo). Os exercícios de gramática para rever não são contados aqui: **Continuar** leva à nota onde estão. Um teste de nível por terminar ocupa o lugar do botão, com **Retomar o teste**.
 - **Continuar a ler**, só enquanto lê um livro ou um texto: uma linha que o abre onde ficou.
 - **Primeiros passos**, nos seus primeiros dias, acima do plano.
@@ -37,7 +37,7 @@ O teste de nível descobre o seu nível na língua que está a aprender, para qu
 
 O resultado, **O seu nível**, mostra o nível em que fica: o último nível aprovado a contar do A1, ou o A1 se não foi aprovado em nenhum. Fica logo guardado como o seu nível nessa língua, de onde partem o Início e a página Gramática. **Por nível** lista cada nível perguntado, com quantas acertou e a quantas respondeu, **Aprovado** ou **Ainda não**. Cada pergunta a que respondeu é agora um cartão nos seus baralhos e volta para revisão como os outros.
 
-Depois de indicado o seu nível, a língua e o nível no topo do Início abrem uma janela para o mudar à mão.
+Para mudar o nível à mão, abra as suas [definições de idioma](dashboard.md#as-suas-línguas), depois **Mais definições de idioma**, e toque no bloco da língua.
 
 ## Progresso
 
@@ -80,7 +80,6 @@ Tudo o que é administrativo vive aqui:
 - **Conta** — nome próprio, apelido e **Forma de tratamento**. O seu endereço de e-mail aparece aqui.
   Esta opção é facultativa: **Não indicado** (a predefinida), **Feminino** ou **Masculino**. Algumas línguas mudam as palavras conforme a pessoa de quem falam, como o francês *prêt* e *prête*; esta opção define a forma usada para si.
 - **Perfil** — localização e foto de perfil.
-- **Idiomas** — um bloco para cada uma das seis línguas, com o seu nível; toque num para dizer se a fala ou a está a aprender, e a que nível. Por baixo da grelha, **Idioma de aprendizagem** e **Idioma de exibição** são o par que a barra de navegação mostra, e um interruptor esconde esse botão se preferir. **Usar as línguas que conheço para explicar a que estou a aprender** ativa as comparações entre línguas: a caixa *Nas suas línguas* das notas de gramática e das formas verbais, os equivalentes nas seis línguas do leitor e a [gramática da leitura](grammar/grammar-of-reading.md) com os seus sublinhados tracejados. Está desativado por defeito: a maioria aprende uma língua de cada vez. A variedade de cada língua que a interface usa está em [Variedades de língua](language-varieties.md).
 - **Vozes**, só numa conta premium — **Vozes premium** põe as vozes ElevenLabs nas frases, palavras e formas verbais em vez das habituais. O clipe é criado da primeira vez que o reproduz; até lá, ouve a voz habitual. Ao ativá-las, uma voz premium passa a ser a **Voz de leitura** do leitor em cada língua que tenha uma, e pode continuar a escolher outra aí; ao desativá-las, voltam as vozes habituais.
 - **E-mails** — dois e-mails, cada um com a sua caixa e **Guardar**:
   - **E-mail diário de revisão**, ativo enquanto não o desativar: o que tem para rever nos seus baralhos, todas as manhãs. Ver [Navegação](dashboard.md#o-e-mail-diário-de-revisão).

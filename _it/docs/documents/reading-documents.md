@@ -61,7 +61,7 @@ Su una frase, i cui aiuti compaiono sotto **La frase** nella scheda di una quals
 
 **Aiuti** nelle impostazioni di lettura passa tra **Completa** e **Leggera**; Leggera tiene solo gli aiuti più importanti. Gli aiuti sfumano man mano che il tuo livello sale (i principianti ne vedono molti, i lettori avanzati pochi), e una lingua che hai indicato come nativa non ne ha. Gli aiuti vengono preparati in background, quindi un documento appena aggiunto può mostrarli un po' più tardi.
 
-Gli equivalenti nelle sei lingue e le sottolineature punteggiate fanno parte dei confronti tra lingue, disattivati finché non li attivi in **Profilo → Account → Lingue**.
+Gli equivalenti nelle sei lingue e le sottolineature punteggiate fanno parte dei confronti tra lingue, disattivati finché non li attivi nelle tue [impostazioni della lingua](../dashboard.md#le-tue-lingue).
 
 Quando riveli una parola intuibile, Immersive crea una carta di ripasso da quel momento (la frase con la parola lasciata in bianco) in un mazzo **Dalla lettura** per la lingua, così le tue scoperte di lettura tornano come ripassi.
 

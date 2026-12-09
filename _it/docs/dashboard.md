@@ -25,9 +25,19 @@ Su un computer le schede corrono lungo la parte alta della pagina; su un telefon
 
 La scheda della sezione in cui ti trovi è evidenziata.
 
-## La coppia di lingue
+## Le tue lingue
 
-Il pulsante **fr | en** nella barra di navigazione mostra la lingua che stai imparando e quella in cui l'app ti parla. Toccalo per cambiare l'una o l'altra: **Imparo** passa tra le lingue che hai segnato come in apprendimento, **Parlo** imposta la tua lingua dell'interfaccia. Ogni scelta si salva subito. Le stesse due impostazioni sono in **Profilo → Account → Lingue**, dove puoi anche nascondere il pulsante.
+La barra di navigazione mostra la lingua che stai imparando e il tuo livello, per esempio **Español B1**. Nelle app per iOS e Android si trovano in cima alla **Home**, e **Lingue**, nel menu **…** della Home, apre le stesse impostazioni. Toccali per aprire **Scegli le lingue**:
+
+- **Lingua di apprendimento** passa a un'altra delle tue lingue, o ne aggiunge una. Ogni lingua che aggiungi parte dal livello A1.
+- **Lingua di visualizzazione** è la lingua in cui Immersive ti parla.
+
+Ogni scelta si salva subito. **Altre impostazioni della lingua** mostra il resto:
+
+- Un riquadro per ognuna delle sei lingue, con il tuo livello. Toccane uno per sceglierne il livello (**Nativo**, o da A1 a C2) e **Salva**, oppure per togliere la lingua con **Rimuovi**.
+- **Usa le lingue che conosco per spiegare quella che sto imparando** attiva i confronti tra lingue: il riquadro *Nelle tue lingue* nelle note grammaticali e nelle forme verbali, gli equivalenti nelle sei lingue nel lettore e la [grammatica della lettura](grammar/grammar-of-reading.md) con le sue sottolineature punteggiate. È disattivata finché non la spunti, e si salva appena la spunti: la maggior parte delle persone impara una lingua alla volta.
+
+L'interfaccia usa la varietà europea di ogni lingua; vedi [Varietà linguistiche](language-varieties.md).
 
 ## Il menu dell'account
 

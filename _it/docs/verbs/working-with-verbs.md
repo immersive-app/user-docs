@@ -49,7 +49,7 @@ Ogni forma nella tabella è un link. Aprine una per avere la sua pagina:
 
 ## Attraverso le tue lingue
 
-Con i confronti attivati (**Profilo → Account → Lingue**), la pagina di una forma mostra **Attraverso le tue lingue**: lo stesso tempo e la stessa persona allineati nella lingua che stai imparando e nelle altre lingue che conosci, ordinati in modo che le colonne vicine siano le più simili. Vedere *falo – hablo – parlo – parle* in un'unica riga spesso è tutto ciò che serve perché una forma resti impressa. Compare quando almeno una delle lingue che hai indicato (conta anche la tua lingua dell'interfaccia) ha la forma corrispondente.
+Con i confronti attivati (nelle tue [impostazioni della lingua](../dashboard.md#le-tue-lingue)), la pagina di una forma mostra **Attraverso le tue lingue**: lo stesso tempo e la stessa persona allineati nella lingua che stai imparando e nelle altre lingue che conosci, ordinati in modo che le colonne vicine siano le più simili. Vedere *falo – hablo – parlo – parle* in un'unica riga spesso è tutto ciò che serve perché una forma resti impressa. Compare quando almeno una delle lingue che hai indicato (conta anche la tua lingua dell'interfaccia) ha la forma corrispondente.
 
 Le frasi di esempio funzionano come nel lettore: tocca una parola per la traduzione e l'audio.
 

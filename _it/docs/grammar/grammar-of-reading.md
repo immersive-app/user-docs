@@ -10,7 +10,7 @@ lang: it
 
 Un breve riferimento ai punti in cui la lingua che stai imparando differisce da quelle che già conosci — e a quelli in cui non differisce. È il Metodo Ponte applicato alla grammatica: solo i punti in cui un lettore inciampa, ciascuno enunciato allo stesso modo nelle sei lingue, con le forme fianco a fianco.
 
-È per chi conosce più di una delle lingue di Immersive, quindi i confronti sono disattivati finché non li attivi: **Profilo → Account → Lingue → Usa le lingue che conosco per spiegare quella che sto imparando**. Con i confronti disattivati le pagine si possono comunque aprire, ma niente viene misurato sulle tue lingue né sottolineato nelle tue letture.
+È per chi conosce più di una delle lingue di Immersive, quindi i confronti sono disattivati finché non li attivi: nelle tue [impostazioni della lingua](../dashboard.md#le-tue-lingue), sotto **Altre impostazioni della lingua**, spunta **Usa le lingue che conosco per spiegare quella che sto imparando**. Con i confronti disattivati le pagine si possono comunque aprire, ma niente viene misurato sulle tue lingue né sottolineato nelle tue letture.
 
 ---
 
@@ -26,7 +26,7 @@ In pratica si riduce a tre cose:
 
 ## Sfogliare per sezione
 
-Apri **Grammatica** e scegli la riga **Grammatica della lettura** in fondo alla pagina (o vai a `/grammar/reading`). La pagina mostra le tue lingue accanto a quella che stai imparando, con **Modifica nel profilo** per cambiarle. Le 26 sezioni sono elencate per argomento sotto sette voci: Lessico, Suono e grafia, Sintassi, Sistema verbale, Determinanti, Parole funzionali e Morfologia. Ogni sezione mostra quanti confronti contiene e, una volta indicate le lingue che conosci, quanti **differiscono dalle tue** e quanti funzionano **come le tue**.
+Apri **Grammatica** e scegli la riga **Grammatica della lettura** in fondo alla pagina (o vai a `/grammar/reading`). La pagina mostra le tue lingue accanto a quella che stai imparando, con **Modifica le lingue**, che apre le tue impostazioni della lingua, per cambiarle. Le 26 sezioni sono elencate per argomento sotto sette voci: Lessico, Suono e grafia, Sintassi, Sistema verbale, Determinanti, Parole funzionali e Morfologia. Ogni sezione mostra quanti confronti contiene e, una volta indicate le lingue che conosci, quanti **differiscono dalle tue** e quanti funzionano **come le tue**.
 
 Apri una sezione per vedere i suoi confronti. Ogni riga nomina le lingue che differiscono e dice **Differisce dalle tue** oppure **Come in** seguito dalla tua lingua che funziona allo stesso modo. Le righe marcate **Tabella di forme** sono tabelle di coniugazione: aprono invece la sezione Verbi.
 
@@ -46,7 +46,7 @@ Sotto, **Vedi anche** elenca i confronti collegati, e **Approfondire** rimanda a
 
 Quando una frase di un documento contiene una di queste costruzioni, il lettore le dà una **sottolineatura punteggiata**. Toccala: il riquadro mostra la traduzione, poi il riassunto del confronto nella tua lingua di lettura, quale delle tue lingue funziona allo stesso modo se ce n'è una, l'esempio nelle tue lingue e **Apri il confronto**. La pagina del confronto ti riporta alla stessa frase. **Altro** apre il confronto completo senza lasciare la pagina. In una pagina di confronto, ogni frase di esempio si può toccare nella sua lingua, con il suo audio.
 
-Tutti i confronti pubblicati sono sottolineati, compresi quelli in cui una lingua che conosci funziona già come quella che stai imparando: il riquadro allora lo dice (*Come in spagnolo*), ed è la rassicurazione, non una lacuna. Le sottolineature compaiono solo con i confronti tra lingue attivati nel tuo profilo.
+Tutti i confronti pubblicati sono sottolineati, compresi quelli in cui una lingua che conosci funziona già come quella che stai imparando: il riquadro allora lo dice (*Come in spagnolo*), ed è la rassicurazione, non una lacuna. Le sottolineature compaiono solo con i confronti tra lingue attivati nelle tue impostazioni della lingua.
 
 ---
 

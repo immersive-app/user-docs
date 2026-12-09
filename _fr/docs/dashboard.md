@@ -25,9 +25,19 @@ Sur un ordinateur, les onglets s'alignent en haut de la page ; sur un téléph
 
 L'onglet de la section où vous vous trouvez est mis en évidence.
 
-## La paire de langues
+## Vos langues
 
-Le bouton **en | fr** de la barre de navigation montre la langue que vous apprenez et celle dans laquelle l'application vous parle. Touchez-le pour changer l'une ou l'autre : **J'apprends** bascule entre les langues que vous apprenez, **Je parle** définit votre langue d'affichage. Chaque choix est enregistré aussitôt. Les deux mêmes réglages se trouvent dans **Profil → Compte → Langues**, où vous pouvez aussi masquer le bouton.
+La barre de navigation montre la langue que vous apprenez et votre niveau, par exemple **English B1**. Dans les applications iOS et Android, ils sont en haut de l'**Accueil**, et **Langues**, dans le menu **…** de l'Accueil, ouvre les mêmes réglages. Touchez-les pour ouvrir **Choisir les langues** :
+
+- **Langue d'apprentissage** passe à une autre de vos langues, ou en ajoute une. Chaque langue que vous ajoutez est au niveau A1 au départ.
+- **Langue d'affichage** est la langue dans laquelle Immersive vous parle.
+
+Chaque choix est enregistré aussitôt. **Plus de réglages de langue** affiche le reste :
+
+- Une tuile pour chacune des six langues, avec votre niveau. Touchez-en une pour choisir son niveau (**Natif**, ou de A1 à C2) et **Sauvegarder**, ou pour **Retirer** la langue.
+- **Utiliser les langues que je connais pour expliquer celle que j'apprends** active les comparaisons entre langues : l'encadré *Dans vos langues* des fiches de grammaire et des formes verbales, les équivalents dans les six langues du lecteur, et la [grammaire de la lecture](grammar/grammar-of-reading.md) avec ses soulignements pointillés. L'option est désactivée tant que vous ne la cochez pas, et enregistrée dès que vous la cochez : la plupart des gens apprennent une langue à la fois.
+
+L'interface utilise la variété européenne de chaque langue ; voir [Variétés de langue](language-varieties.md).
 
 ## Le menu du compte
 
