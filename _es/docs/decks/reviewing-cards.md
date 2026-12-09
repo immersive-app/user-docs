@@ -94,10 +94,6 @@ Cada mazo introduce 20 tarjetas nuevas al día. **Ajustes**, bajo **Empezar repa
 
 En la página de Mazos, el reloj abre tu **Historial de repasos**: cada sesión, de la más reciente a la más antigua y agrupada por día, con el mazo, el modo, el número de tarjetas, cuántas recordaste y cuánto tardaste. Cuando una sesión tuvo tarjetas calificadas con Otra vez o Difícil, **por repasar** empieza una sesión corta solo con esas tarjetas, en el mismo modo. Las revisitas son repasos de verdad: actualizan el calendario como cualquier otro.
 
-## El correo diario de repaso
-
-Cuando hay tarjetas esperando, Immersive puede enviarte un correo cada mañana. Ver [Navegación](../dashboard.md#el-correo-diario-de-repaso).
-
 ## Más lectura
 
 - [Crear mazos](creating-decks.md)

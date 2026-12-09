@@ -53,4 +53,4 @@ With the round button at the bottom right you ask the coach about what you are l
 ## Emails
 
 - **The welcome email** comes a few minutes after your address is confirmed: when you sign up with Apple or Google, or when you follow the link in the confirmation email. It sets out your first steps and links to this guide in your display language.
-- **The daily review email** comes on mornings when cards are due in your decks. To stop receiving it, choose **Stop receiving this daily email** at the bottom of any of them, or untick **Daily review email** in **Account**. See [The daily review email](dashboard.md#the-daily-review-email).
+- **Learning emails** come once a week at most, at 8:00 in your time zone, and only when there is something useful to say: your recent practice, a milestone, a next step or a feature to try. Choose **Weekly**, **Every two weeks**, **Monthly** or **Off** under **Learning emails** in **Account**, or follow **Change how often you get these emails** or **Unsubscribe** at the bottom of any of them. See [Learning emails](account.md#learning-emails).

@@ -94,10 +94,6 @@ Cada baralho introduz 20 cartões novos por dia. **Definições**, sob **Começa
 
 Na página Baralhos, o relógio abre o seu **Histórico de revisões**: todas as sessões, das mais recentes para as mais antigas e agrupadas por dia, com o baralho, o modo, o número de cartões, quantos lembrou e quanto tempo demorou. Quando uma sessão teve cartões avaliados com De novo ou Difícil, **a rever** começa uma sessão curta só com esses cartões, no mesmo modo. As repetições são revisões reais: atualizam o calendário como qualquer outra.
 
-## O e-mail diário de revisão
-
-Quando há cartões à espera, o Immersive pode enviar-lhe um e-mail todas as manhãs. Ver [Navegação](../dashboard.md#o-e-mail-diário-de-revisão).
-
 ## Para saber mais
 
 - [Criar baralhos](creating-decks.md)

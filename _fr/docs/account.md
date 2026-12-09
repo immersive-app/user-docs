@@ -36,10 +36,24 @@ Une fois connecté, **Inviter un ami**, dans le pied de page des pages publiques
 ## E-mails d'Immersive
 
 - **Les e-mails du compte** : confirmer votre adresse, réinitialiser votre mot de passe, débloquer votre compte.
-- **L'e-mail quotidien de révision**, quand vos paquets ont des cartes en attente ; désactivez-le ou réactivez-le dans **Profil → Compte → E-mails**. Voir [Navigation](dashboard.md#le-mail-quotidien-de-révision).
+- **Les e-mails d'apprentissage** : des rappels pour vous entraîner, vos progrès et vos réussites, et des fonctionnalités à découvrir. Voir [E-mails d'apprentissage](#e-mails-dapprentissage) plus bas.
 - **Les exports Anki** que vous demandez, avec le fichier du paquet en pièce jointe. Voir [Gérer les paquets](decks/managing-decks.md#exporter-vers-anki).
 - **Les liens de connexion** que vous demandez sur la page Anki, pour télécharger un paquet ou lire la fiche de grammaire d'une de ses cartes.
 - **Vos données personnelles**, quand vous les demandez (plus bas).
+
+## E-mails d'apprentissage
+
+Les e-mails d'apprentissage vous rappellent de vous entraîner, font le point sur vos progrès et vos réussites et, de temps en temps, vous présentent une fonctionnalité d'Immersive à essayer. Ils sont rédigés dans votre langue d'affichage et portent sur la langue que vous apprenez.
+
+Pour choisir leur fréquence, ouvrez **Profil → Compte → E-mails** et, sous **E-mails d'apprentissage**, choisissez **Chaque semaine**, **Toutes les deux semaines**, **Chaque mois** ou **Désactivés**, puis **Sauvegarder**. Ils arrivent chaque semaine tant que vous n'avez rien choisi ; si vous aviez arrêté l'e-mail quotidien de révision, ils sont d'abord **Désactivés**.
+
+Ils arrivent à 8 h 00 dans votre fuseau horaire : le lundi pour un envoi chaque semaine, un lundi sur deux pour un envoi toutes les deux semaines, et à la même date chaque mois pour un envoi mensuel. Après votre choix, le premier arrive le lundi suivant. Immersive n'en envoie un que s'il a quelque chose d'utile à vous dire : une semaine peut donc passer sans e-mail.
+
+Quand plusieurs e-mails d'affilée passent sans que vous suiviez aucun de leurs liens, ils s'espacent : chaque semaine devient toutes les deux semaines, puis chaque mois, puis ils sont mis en pause. Une ligne sous **E-mails d'apprentissage** vous l'indique. Pour les recevoir à nouveau, ou changer de rythme, choisissez une fréquence, puis **Sauvegarder**. Cochez **Garder cette fréquence** pour qu'ils gardent le rythme que vous avez choisi.
+
+Chaque e-mail a un seul objet : une étape franchie, vos activités récentes, une invitation à reprendre après une pause, ou un premier pas si vous n'avez pas encore commencé. Quand vous avez pratiqué, il indique combien de jours, sur une période comme « Vos sept derniers jours » ou « Depuis notre dernier e-mail », avec les textes que vous avez ouverts et envoyés en correction. Il propose au plus une chose à faire : votre prochaine révision de grammaire, le texte que vous lisiez ou une fonctionnalité à essayer, par exemple. Il ne compte jamais les cartes à réviser.
+
+En bas de l'e-mail, une ligne rappelle sa fréquence. **Modifier la fréquence** ouvre ce réglage dans votre compte, et **Se désabonner** désactive les e-mails d'apprentissage après confirmation. Les liens de désabonnement des anciens e-mails quotidiens de révision et hebdomadaires d'entraînement les désactivent aussi. Pour les recevoir à nouveau, choisissez une fréquence dans votre compte.
 
 ## Vos données
 

@@ -1,6 +1,6 @@
 ---
 title: Navigation
-description: Les cinq onglets, le menu du compte, le bouton du coach, la lecture et la révision en plein écran, et l'e-mail quotidien de révision.
+description: Les cinq onglets, le menu du compte, le bouton du coach, ainsi que la lecture et la révision en plein écran.
 nav_order: 2
 lang: fr
 ---
@@ -43,12 +43,6 @@ Deux endroits masquent la navigation pour que vous puissiez vous concentrer :
 
 - **Le lecteur.** Ouvrir un document n'affiche que le texte et ses commandes. Le bouton de fermeture (X) vous ramène à vos documents.
 - **Les sessions de révision.** La carte occupe tout l'écran. Le X en haut de la carte vous ramène au paquet ; chaque note que vous donnez est enregistrée au fur et à mesure.
-
-## L'e-mail quotidien de révision
-
-Quand vos paquets ont des cartes en attente, Immersive envoie un e-mail par jour vers 7 h 00 dans votre fuseau horaire. L'objet dit ce qui attend (« 3 cartes à revoir aujourd'hui » ou « 5 nouvelles cartes à apprendre aujourd'hui »). L'e-mail liste chaque paquet avec ses compteurs et deux exemples de questions, et chaque paquet a son propre lien **Commencer la révision** qui ouvre la session de révision de ce paquet.
-
-L'e-mail est activé tant que vous ne l'arrêtez pas. **Ne plus recevoir cet e-mail quotidien**, en bas de chaque e-mail, le désactive en un clic, et **Profil → Compte → E-mails** a le même interrupteur, pour le réactiver. Arrêter l'e-mail n'arrête jamais vos révisions.
 
 ## Pour aller plus loin
 

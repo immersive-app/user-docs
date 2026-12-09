@@ -36,10 +36,24 @@ Dopo aver effettuato l'accesso, **Invita un amico** nel piè di pagina delle pag
 ## Email da Immersive
 
 - **Email dell'account**: conferma dell'indirizzo, reimpostazione della password, sblocco dell'account.
-- **L'email quotidiana di ripasso**, quando i tuoi mazzi hanno carte in attesa; disattivala o riattivala in **Profilo → Account → Email**. Vedi [Navigazione](dashboard.md#lemail-quotidiana-di-ripasso).
+- **Le email di apprendimento**: promemoria per esercitarti, i tuoi progressi e traguardi, e cose da provare. Vedi [Email di apprendimento](#email-di-apprendimento) più sotto.
 - **Le esportazioni Anki** che richiedi, con il file del mazzo allegato. Vedi [Gestire i mazzi](decks/managing-decks.md#esportare-in-anki).
 - **I link di accesso** che richiedi nella pagina Anki, per scaricare un mazzo o leggere la nota di grammatica di una delle sue carte.
 - **I tuoi dati personali**, quando li richiedi (vedi sotto).
+
+## Email di apprendimento
+
+Le email di apprendimento ti ricordano di esercitarti, ti aggiornano sui tuoi progressi e traguardi e, ogni tanto, ti suggeriscono qualcosa da provare su Immersive. Sono scritte nella lingua in cui usi l'app e parlano della lingua che stai imparando.
+
+Per scegliere ogni quanto arrivano, apri **Profilo → Account → Email** e, sotto **Email di apprendimento**, scegli **Ogni settimana**, **Ogni due settimane**, **Ogni mese** o **Disattivate**, poi **Salva**. Arrivano ogni settimana finché non scegli altro; se avevi interrotto l'email quotidiana di ripasso, partono da **Disattivate**.
+
+Arrivano alle 8:00 nel tuo fuso orario: il lunedì se sono settimanali, un lunedì sì e uno no se arrivano ogni due settimane, lo stesso giorno di ogni mese se sono mensili. Dopo la tua scelta, la prima arriva il lunedì successivo. Immersive invia un'email solo quando ha qualcosa di utile da dirti, quindi può passare una settimana senza.
+
+Quando più email di fila passano senza che tu segua nessuno dei loro link, arrivano meno spesso: da ogni settimana a ogni due settimane, poi a ogni mese, e infine gli invii vengono sospesi. Una riga sotto **Email di apprendimento** te lo segnala. Per riceverle di nuovo, o cambiare ritmo, scegli una frequenza e poi **Salva**. Spunta **Mantieni questa frequenza** perché mantengano il ritmo che hai scelto.
+
+Ogni email ha un solo scopo: un traguardo raggiunto, la tua pratica recente, un invito a tornare dopo una pausa, o un primo passo se non hai ancora cominciato. Se nel periodo hai studiato, dice in quanti giorni, per un periodo come «I tuoi ultimi sette giorni» o «Dalla nostra ultima email», con i testi che hai aperto e inviato per la correzione. Propone al massimo una cosa da fare: la tua prossima esercitazione di grammatica, il testo che stavi leggendo o qualcosa da provare, per esempio. Non conta mai le carte da ripassare.
+
+In fondo, una riga dice ogni quanto ricevi l'email. **Cambia la frequenza** apre questa impostazione nel tuo account, e **Annulla l'iscrizione** disattiva le email di apprendimento dopo la tua conferma. Anche i link di annullamento delle vecchie email quotidiane di ripasso e settimanali di allenamento le disattivano. Per riceverle di nuovo, scegli una frequenza nel tuo account.
 
 ## I tuoi dati
 

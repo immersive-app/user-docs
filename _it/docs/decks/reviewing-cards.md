@@ -94,10 +94,6 @@ Ogni mazzo introduce 20 carte nuove al giorno. **Impostazioni**, sotto **Inizia 
 
 Nella pagina Mazzi, l'orologio apre la tua **Cronologia dei ripassi**: ogni sessione, dalla più recente e raggruppata per giorno, con il mazzo, la modalità, il numero di carte, quante ne hai ricordate e quanto tempo ci è voluto. Quando una sessione ha avuto carte valutate Ancora o Difficile, **da rivedere** avvia una breve sessione con solo quelle carte, nella stessa modalità. Le riprese sono ripassi veri: aggiornano la pianificazione come qualsiasi altro.
 
-## L'email quotidiana di ripasso
-
-Quando ci sono carte in attesa, Immersive può inviarti un'email ogni mattina. Vedi [Navigazione](../dashboard.md#lemail-quotidiana-di-ripasso).
-
 ## Per approfondire
 
 - [Creare mazzi](creating-decks.md)

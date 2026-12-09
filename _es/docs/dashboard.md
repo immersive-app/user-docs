@@ -1,6 +1,6 @@
 ---
 title: Navegación
-description: Las cinco pestañas, el menú de la cuenta, el botón del coach, la lectura y el repaso a pantalla completa, y el correo diario de repaso.
+description: Las cinco pestañas, el menú de la cuenta, el botón del coach, y la lectura y el repaso a pantalla completa.
 nav_order: 2
 lang: es
 ---
@@ -43,12 +43,6 @@ Dos lugares ocultan la navegación para que puedas concentrarte:
 
 - **El lector.** Al abrir un documento solo se muestran el texto y sus controles. El botón de cierre (X) te devuelve a tus documentos.
 - **Las sesiones de repaso.** La tarjeta ocupa toda la pantalla. La X en la parte superior de la tarjeta te devuelve al mazo; cada calificación que das se guarda sobre la marcha.
-
-## El correo diario de repaso
-
-Cuando tus mazos tienen tarjetas esperando, Immersive envía un correo al día hacia las 7:00 en tu zona horaria. El asunto dice qué te espera («3 tarjetas pendientes hoy» o «5 tarjetas nuevas listas para aprender hoy»). El correo lista cada mazo con sus recuentos y dos enunciados de muestra, y cada mazo tiene su propio enlace **Empezar a repasar** que abre la sesión de repaso de ese mazo.
-
-El correo está activado a menos que lo detengas. **Dejar de recibir este correo diario**, al pie de cada envío, lo desactiva con un clic, y **Perfil → Cuenta → Correos** tiene el mismo interruptor, así que puedes volver a activarlo. Detener el correo nunca detiene tus repasos.
 
 ## Más lectura
 

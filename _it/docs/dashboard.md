@@ -1,6 +1,6 @@
 ---
 title: Navigazione
-description: Le cinque schede, il menu dell'account, il pulsante del coach, lettura e ripasso a schermo intero, e l'email quotidiana di ripasso.
+description: Le cinque schede, il menu dell'account, il pulsante del coach, e lettura e ripasso a schermo intero.
 nav_order: 2
 lang: it
 ---
@@ -43,12 +43,6 @@ Due luoghi nascondono la navigazione perché tu possa concentrarti:
 
 - **Il lettore.** Aprendo un documento vedi solo il testo e i suoi comandi. Il pulsante di chiusura (X) ti riporta ai tuoi documenti.
 - **Le sessioni di ripasso.** La carta occupa tutto lo schermo. La X in cima alla carta ti riporta al mazzo; ogni valutazione che dai viene salvata man mano.
-
-## L'email quotidiana di ripasso
-
-Quando i tuoi mazzi hanno carte in attesa, Immersive invia un'email al giorno verso le 7:00 nel tuo fuso orario. L'oggetto dice cosa ti aspetta («3 carte da ripassare oggi» oppure «5 nuove carte da imparare oggi»). L'email elenca ogni mazzo con i suoi conteggi e due richieste di esempio, e ogni mazzo ha il suo link **Inizia il ripasso** che apre la sessione di ripasso di quel mazzo.
-
-L'email è attiva finché non la fermi. **Smetti di ricevere questa email quotidiana**, in fondo a ogni copia, la disattiva con un clic, e **Profilo → Account → Email** ha lo stesso interruttore, così puoi riattivarla. Fermare l'email non ferma mai i tuoi ripassi.
 
 ## Per approfondire
 

@@ -1,6 +1,6 @@
 ---
 title: Navigation
-description: The five tabs, the account menu, the coach button, full-screen reading and review, and the daily review email.
+description: The five tabs, the account menu, the coach button, and full-screen reading and review.
 nav_order: 2
 ---
 
@@ -42,12 +42,6 @@ Two places hide the navigation so you can concentrate:
 
 - **The reader.** Opening a document shows only the text and its controls. The close button (X) takes you back to your documents.
 - **Review sessions.** The card takes over the screen. The X at the top of the card takes you back to the deck; every grade you give is saved as you go.
-
-## The daily review email
-
-When your decks have cards waiting, Immersive sends one email a day at about 7:00 in your time zone. The subject says what is waiting ("3 cards are due today", or "5 new cards ready to learn today"). The email lists each deck with its counts and two sample prompts, and each deck has its own **Start reviewing** link that opens that deck's review session.
-
-The email is on unless you stop it. **Stop receiving this daily email**, at the bottom of every copy, turns it off in one click, and **Profile → Account → Emails** has the same switch, so you can turn it back on. Stopping the email never stops your reviews.
 
 ## Further reading
 
