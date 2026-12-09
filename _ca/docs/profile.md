@@ -96,6 +96,8 @@ Tot l'administratiu viu aquí:
 
 A l'app d'iOS, al peu de la pestanya també hi ha **Política de privacitat**, **Condicions del servei**, **Contacte** i **Tancar sessió**.
 
+A l'app d'iOS, Compte també té **Baixades**, que obre la llista del que hi ha baixat en aquest mòbil, i al peu **Dades sense connexió**, amb **Restableix les dades sense connexió**. Vegeu [Sense connexió](offline.md).
+
 ---
 
 ## Per llegir més

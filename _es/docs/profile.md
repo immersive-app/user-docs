@@ -96,6 +96,8 @@ Todo lo administrativo vive aquí:
 
 En la app de iOS, al pie de la pestaña están además **Política de Privacidad**, **Condiciones de Servicio**, **Contactar** y **Cerrar sesión**.
 
+En la app de iOS, Cuenta tiene también **Descargas**, que abre la lista de lo descargado en este teléfono, y al pie **Datos sin conexión**, con **Restablecer los datos sin conexión**. Ver [Sin conexión](offline.md).
+
 ---
 
 ## Más lectura

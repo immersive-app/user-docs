@@ -96,6 +96,8 @@ Tout l'administratif se trouve ici :
 
 Dans l'app iOS, le bas de l'onglet propose aussi **Politique de confidentialité**, **Conditions d'utilisation**, **Contact** et **Se déconnecter**.
 
+Dans l'app iOS, Compte a aussi **Téléchargements**, qui ouvre la liste de ce qui est téléchargé sur ce téléphone, et en bas **Données hors ligne**, avec **Réinitialiser les données hors ligne**. Voir [Hors ligne](offline.md).
+
 ---
 
 ## Pour aller plus loin

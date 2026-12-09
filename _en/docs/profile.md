@@ -94,6 +94,8 @@ Everything administrative lives here:
 
 In the iOS app, the foot of the tab also has **Privacy policy**, **Terms of Service**, **Contact**, and **Log out**.
 
+In the iOS app, Account also has **Downloads**, which opens the list of what is downloaded to this phone, and at its foot **Offline data**, with **Reset offline data**. See [Offline](offline.md).
+
 ---
 
 ## Further reading
