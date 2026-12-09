@@ -50,6 +50,12 @@ Cinc pestanyes, en aquest ordre. En un ordinador són a dalt; en un mòbil o una
 
 El botó rodó de baix a la dreta et permet fer preguntes al coach sobre el que tens a la pantalla. Vegeu [Coach](coach.md).
 
+## Les aplicacions
+
+Immersive funciona al teu navegador, en qualsevol dispositiu. En un mòbil, afegeix-lo a la pantalla d'inici i s'obrirà a pantalla completa, com una aplicació. Les insígnies d'App Store i Google Play, al peu de les pàgines públiques d'Immersive, obren una pàgina amb els passos, a Safari per a iPhone o a Chrome per a Android; quan el navegador ho ofereix, **Instal·la Immersive** ho fa amb un toc.
+
+Les aplicacions per a iPhone i Android són en beta. **Participa en la beta**, a la mateixa pàgina, demana una invitació: primer inicies la sessió o crees un compte, i després la pàgina indica que ja l'has demanada. Les invitacions arriben per correu. L'aplicació per a iPhone s'instal·la amb TestFlight, l'aplicació d'Apple per provar versions beta, i la d'Android des de Google Play.
+
 ## Correus
 
 - **El correu de benvinguda** arriba uns minuts després que es confirmi la teva adreça: quan et registres amb Apple o Google, o quan segueixes l'enllaç del correu de confirmació. Indica els teus primers passos i conté un enllaç a aquesta guia en l'idioma de la interfície.

@@ -50,6 +50,12 @@ Five tabs, in this order. On a computer they run along the top; on a phone or a 
 
 With the round button at the bottom right you ask the coach about what you are looking at. See [Coach](coach.md).
 
+## The apps
+
+Immersive works in your browser on any device. On a phone, add it to your home screen and it opens full screen, like an app. The App Store and Google Play badges at the foot of Immersive's public pages open a page with the steps, in Safari on an iPhone or in Chrome on Android; where the browser offers it, **Install Immersive** does it in one tap.
+
+The iPhone and Android apps are in beta. **Join the beta**, on the same page, asks for an invitation: you sign in or create an account first, and the page then says you have asked. Invitations come by email. You install the iPhone app through TestFlight, Apple's app for testing beta versions, and the Android app from Google Play.
+
 ## Emails
 
 - **The welcome email** comes a few minutes after your address is confirmed: when you sign up with Apple or Google, or when you follow the link in the confirmation email. It sets out your first steps and links to this guide in your display language.

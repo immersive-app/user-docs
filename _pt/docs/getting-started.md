@@ -50,6 +50,12 @@ Cinco separadores, por esta ordem. Num computador ficam em cima; num telemóvel 
 
 Use o botão redondo no canto inferior direito para fazer perguntas ao coach sobre o que está a ver. Ver [Coach](coach.md).
 
+## As aplicações
+
+O Immersive funciona no seu navegador, em qualquer dispositivo. Num telemóvel, adicione-o ao ecrã principal e passa a abrir em ecrã inteiro, como uma aplicação. Os emblemas da App Store e do Google Play, no fundo das páginas públicas do Immersive, abrem uma página com os passos, no Safari para iPhone ou no Chrome para Android; quando o navegador o oferece, **Instalar o Immersive** fá-lo com um toque.
+
+As aplicações para iPhone e Android estão em beta. **Participar na beta**, na mesma página, pede um convite: primeiro inicia sessão ou cria uma conta, e depois a página indica que já o pediu. Os convites chegam por e-mail. A aplicação para iPhone instala-se com o TestFlight, a aplicação da Apple para testar versões beta, e a de Android a partir do Google Play.
+
 ## E-mails
 
 - **O e-mail de boas-vindas** chega alguns minutos depois de o seu endereço ser confirmado: ao registar-se com a Apple ou a Google, ou ao seguir a ligação do e-mail de confirmação. Indica os seus primeiros passos e inclui uma ligação para este guia no idioma em que usa a aplicação.
