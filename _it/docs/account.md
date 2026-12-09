@@ -51,9 +51,9 @@ Arrivano alle 8:00 nel tuo fuso orario: il lunedì se sono settimanali, un luned
 
 Quando più email di fila passano senza che tu segua nessuno dei loro link, arrivano meno spesso: da ogni settimana a ogni due settimane, poi a ogni mese, e infine gli invii vengono sospesi. Una riga sotto **Email di apprendimento** te lo segnala. Per riceverle di nuovo, o cambiare ritmo, scegli una frequenza e poi **Salva**. Spunta **Mantieni questa frequenza** perché mantengano il ritmo che hai scelto.
 
-Ogni email ha un solo scopo: un traguardo raggiunto, la tua pratica recente, un invito a tornare dopo una pausa, o un primo passo se non hai ancora cominciato. Se nel periodo hai studiato, dice in quanti giorni, per un periodo come «I tuoi ultimi sette giorni» o «Dalla nostra ultima email», con i testi che hai aperto e inviato per la correzione. Propone al massimo una cosa da fare: la tua prossima esercitazione di grammatica, il testo che stavi leggendo o qualcosa da provare, per esempio. Non conta mai le carte da ripassare.
+Ogni email ha un solo scopo: un traguardo raggiunto, la tua pratica recente, un invito a tornare dopo una pausa, o un primo passo se non hai ancora cominciato. Se hai fatto pratica, indica in quanti giorni, in un periodo come «I tuoi ultimi sette giorni» o «Dalla nostra ultima email», con i testi che hai aperto o inviato per la correzione. Propone al massimo una cosa da fare: la tua prossima esercitazione di grammatica, il testo che stavi leggendo o qualcosa da provare, per esempio. Non conta mai le carte da ripassare.
 
-In fondo, una riga dice ogni quanto ricevi l'email. **Cambia la frequenza** apre questa impostazione nel tuo account, e **Annulla l'iscrizione** disattiva le email di apprendimento dopo la tua conferma. Anche i link di annullamento delle vecchie email quotidiane di ripasso e settimanali di allenamento le disattivano. Per riceverle di nuovo, scegli una frequenza nel tuo account.
+In fondo, una riga dice ogni quanto ricevi l'email. **Cambia la frequenza** apre questa impostazione nel tuo account, e **Annulla l'iscrizione** disattiva le email di apprendimento dopo la tua conferma. I link di annullamento delle vecchie email quotidiane di ripasso e settimanali di allenamento disattivano anche le email di apprendimento. Per riceverle di nuovo, scegli una frequenza nel tuo account.
 
 ## I tuoi dati
 
