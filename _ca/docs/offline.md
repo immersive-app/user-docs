@@ -9,6 +9,8 @@ lang: ca
 
 A l'app d'Immersive per a iPhone pots baixar el que vols estudiar i fer-ho servir sense connexió: en un avió, al metro, allà on es perdi la cobertura. Baixar forma part de Premium. En un navegador no es baixa res: els controls d'aquí sota només surten a l'app.
 
+Les baixades arriben amb una actualització de l'app. Si la teva app encara no mostra cap control per baixar, l'actualització encara no t'ha arribat.
+
 ## Baixar
 
 **Baixa per fer-ho servir sense connexió** és:

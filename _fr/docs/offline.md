@@ -9,6 +9,8 @@ lang: fr
 
 Dans l'app Immersive pour iPhone, vous pouvez télécharger ce que vous voulez étudier et vous en servir sans connexion : en avion, dans le métro, partout où le réseau disparaît. Le téléchargement fait partie de Premium. Dans un navigateur, rien ne se télécharge : les commandes ci-dessous n'apparaissent que dans l'app.
 
+Le téléchargement arrive avec une mise à jour de l'app. Si votre app n'affiche pas encore de commande de téléchargement, la mise à jour ne vous est pas encore parvenue.
+
 ## Télécharger
 
 **Télécharger pour une utilisation hors ligne** se trouve :

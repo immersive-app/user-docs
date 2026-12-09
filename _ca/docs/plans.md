@@ -9,6 +9,8 @@ lang: ca
 
 Immersive té dos plans. **Gratuït** no costa res, no demana cap targeta i no té data de final. **Premium** és de pagament i s'afegeix a Gratuït.
 
+**Premium es posa a la venda el 15 de desembre de 2026.** Abans d'aquesta data no es pot comprar res i no es cobra res.
+
 - **Gratuït:** baralles, targetes i repassos, sense límit; llegir i importar els teus propis textos; 5 notes de gramàtica noves cada mes natural; i una assignació setmanal d'IA per a l'ús de cada dia.
 - **Premium:** tot el que inclou Gratuït, totes les notes de gramàtica publicades en totes les llengües, una assignació d'IA unes 12 vegades més gran, models d'IA més potents i veus premium.
 
@@ -41,8 +43,6 @@ Una subscripció manté el seu preu mentre es renovi sense interrupció.
 ## Comprar Premium
 
 Al web, **Passa a Premium**, a la pàgina del teu pla, obre la pàgina de pagament segura de Stripe; Stripe envia el rebut. A les aplicacions per a iOS i Android, compres Premium a l'App Store o a Google Play, al preu de la botiga i amb les condicions d'Apple o de Google.
-
-> **Per completar abans de fusionar:** si Premium es pot comprar a l'aplicació d'iOS i a la d'Android el dia que s'obrin les compres. L'aplicació ho llegeix d'una opció que no és als seus fitxers de configuració.
 
 Un compte té una sola subscripció Premium alhora, sigui on sigui que s'hagi comprat, i Premium funciona allà on iniciïs la sessió. Premium es renova cada mes fins que el cancel·lis.
 

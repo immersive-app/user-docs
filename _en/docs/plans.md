@@ -8,6 +8,8 @@ nav_order: 10
 
 Immersive has two plans. **Free** costs nothing, needs no card and has no end date. **Premium** is paid for and adds to Free.
 
+**Premium goes on sale on 15 December 2026.** Before that day nothing can be bought and nothing is charged.
+
 - **Free:** decks, cards and review, with no limit; reading, and importing your own texts; 5 new grammar notes each calendar month; and a weekly AI allowance for everyday use.
 - **Premium:** everything in Free, every published grammar note in every language, an AI allowance about 12 times as large, stronger AI models, and premium voices.
 
@@ -40,8 +42,6 @@ A subscription keeps its price for as long as it renews without a break.
 ## Buying Premium
 
 On the web, **Get Premium** on your plan page opens Stripe's secure payment page; Stripe sends the receipt. In the iOS and Android apps, you buy Premium from the App Store or Google Play, at the store's price, under Apple's or Google's terms.
-
-> **Gap, to fill before merging:** whether Premium can be bought in the iOS app and in the Android app on the day purchases switch on. The app reads this from a setting that is not in its configuration files.
 
 An account has one Premium subscription at a time, wherever it was bought, and Premium works wherever you sign in. Premium renews every month until you cancel.
 

@@ -9,6 +9,8 @@ lang: pt
 
 O Immersive tem dois planos. O **Gratuito** não custa nada, não pede cartão e não tem data de fim. O **Premium** é pago e acrescenta ao Gratuito.
 
+**O Premium fica à venda a 15 de dezembro de 2026.** Antes dessa data não é possível comprar nada e nada é cobrado.
+
 - **Gratuito:** baralhos, cartões e revisões, sem limite; leitura e importação dos seus próprios textos; 5 notas de gramática novas por mês civil; e uma quota semanal de IA para o uso diário.
 - **Premium:** tudo o que o Gratuito inclui, todas as notas de gramática publicadas em todas as línguas, uma quota de IA cerca de 12 vezes maior, modelos de IA mais potentes e vozes premium.
 
@@ -41,8 +43,6 @@ Uma subscrição mantém o seu preço enquanto se renovar sem interrupção.
 ## Comprar o Premium
 
 Na web, **Aderir ao Premium**, na página do seu plano, abre a página de pagamento segura da Stripe; a Stripe envia o recibo. Nas aplicações para iOS e Android, compra o Premium na App Store ou no Google Play, ao preço da loja e nos termos da Apple ou da Google.
-
-> **A preencher antes do merge:** se o Premium pode ser comprado na aplicação iOS e na aplicação Android no dia em que as compras abrirem. A aplicação lê isto de uma definição que não está nos seus ficheiros de configuração.
 
 Uma conta tem uma só subscrição Premium de cada vez, onde quer que tenha sido comprada, e o Premium funciona onde quer que inicie sessão. O Premium renova-se todos os meses até o cancelar.
 

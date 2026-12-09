@@ -9,6 +9,8 @@ lang: pt
 
 Na app Immersive para iPhone, pode descarregar o que quer estudar e usá-lo sem ligação à internet: num avião, no metro, onde quer que o sinal falhe. Descarregar faz parte do Premium. Num navegador nada se descarrega: os controlos abaixo só aparecem na app.
 
+Os descarregamentos chegam com uma atualização da app. Se a sua app ainda não mostra nenhum controlo para descarregar, a atualização ainda não lhe chegou.
+
 ## Descarregar
 
 **Descarregar para usar offline** está:

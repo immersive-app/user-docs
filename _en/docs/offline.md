@@ -8,6 +8,8 @@ nav_order: 10.5
 
 In the Immersive app for iPhone, you can download what you want to study and use it with no connection: on a plane, on the underground, anywhere the signal drops. Downloading is part of Premium. In a browser nothing downloads: the controls below show only in the app.
 
+Downloading arrives with an update to the app. If your app shows no download control yet, the update has not reached you.
+
 ## Downloading
 
 **Download for offline use** is on:
