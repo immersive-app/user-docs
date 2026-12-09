@@ -60,7 +60,7 @@ Vegeu [Llegir notes gramaticals](grammar/review-grammar.md).
 
 Si ja coneixes una o més de les sis llengües d'Immersive, Gramàtica també et pot mostrar on la llengua que aprens **difereix de les que coneixes**: els punts on un lector ensopega, i res més. És la *gramàtica de la lectura*: el [Mètode Pont](grammar/grammar-of-reading.md#el-mètode-pont) aplicat a la gramàtica, una referència breu organitzada per temes i no per nivell.
 
-Està desactivada fins que l'actives. A **Perfil → Compte**, sota **Idiomes**, marca **Fes servir les llengües que conec per explicar la que estic aprenent** i tria **Desa els idiomes**. A partir de llavors:
+Està desactivada fins que l'actives. Obre les teves [opcions d'idioma](dashboard.md#les-teves-llengües), tria **Més opcions d'idioma** i marca **Fes servir les llengües que conec per explicar la que estic aprenent**: es desa en marcar-la. A partir de llavors:
 
 - apareix una fila **Gramàtica de la lectura** («Què canvia quan llegeixes francès») al peu de la pàgina de Gramàtica, amb quantes comparacions mostren diferències respecte de les teves llengües i quantes funcionen com elles;
 - les notes gramaticals que pertanyen a una comparació hi mostren una entrada sota **En les teves llengües**;

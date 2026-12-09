@@ -42,13 +42,19 @@ El quadre desapareix quan has fet els tres passos, o al cap de dues setmanes. **
 
 Cinc pestanyes, en aquest ordre. En un ordinador són a dalt; en un mòbil o una tauleta, en una barra a baix.
 
-- **Inici**: què pots fer a continuació, el quadre Primers passos durant els primers dies, el teu pla i les notes de gramàtica per nivell. Des del seu menú pots anar a Progrés, Vocabulari, Activitat, Avaluar i Compte. Vegeu [Perfil i progrés](profile.md).
 - **Gramàtica**: les notes per nivell, amb els seus exercicis i la pràctica. Vegeu [Gramàtica](grammar.md).
 - **Baralles**: les teves baralles, la Biblioteca de baralles i l'historial dels teus repassos. Vegeu [Baralles i repassos](decks.md).
+- **Inici**: què pots fer a continuació, el quadre Primers passos durant els primers dies, el teu pla i la teva gramàtica per nivell. Des del seu menú pots anar a Progrés, Vocabulari, Activitat, Avaluar i Compte. Vegeu [Perfil i progrés](profile.md).
 - **Lectura**: els teus llibres i documents, i la Biblioteca de textos. Vegeu [Documents](documents.md).
 - **Verbs**: taules de conjugació amb àudio i frases d'exemple. Vegeu [Verbs](verbs.md).
 
 El botó rodó de baix a la dreta et permet fer preguntes al coach sobre el que tens a la pantalla. Vegeu [Coach](coach.md).
+
+## Les aplicacions
+
+Immersive funciona al teu navegador, en qualsevol dispositiu. En un mòbil, afegeix-lo a la pantalla d'inici i s'obrirà a pantalla completa, com una aplicació. Les insígnies d'App Store i Google Play, al peu de les pàgines públiques d'Immersive, obren una pàgina amb els passos, a Safari per a iPhone o a Chrome per a Android; quan el navegador ho ofereix, **Instal·la Immersive** ho fa amb un toc.
+
+Les aplicacions per a iPhone i Android són en beta. **Participa en la beta**, a la mateixa pàgina, demana una invitació: primer inicies la sessió o crees un compte, i després la pàgina indica que ja l'has demanada. Les invitacions arriben per correu. L'aplicació per a iPhone s'instal·la amb TestFlight, l'aplicació d'Apple per provar versions beta, i la d'Android des de Google Play.
 
 ## Correus
 

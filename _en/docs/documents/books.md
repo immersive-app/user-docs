@@ -9,11 +9,11 @@ nav_order: 3
 
 A book is a longer text in chapters: a novel, a collection of stories, a textbook. You read it one chapter at a time, in the same reader as any document, with the same tap-to-translate, aids, and **Read to me**. Immersive keeps your place, so you open the book where you left it.
 
-Books are listed first on the **Documents** page, above your documents and the **Library**. A book's chapters are not listed among your documents: you reach them through the book. A book is private: only you see it.
+Books are listed first on the **Reading** page, above your documents and the **Library**. A book's chapters are not listed among your documents: you reach them through the book. A book is private: only you see it.
 
 ## Adding a book
 
-1. On **Documents**, choose **Add a book** in the **Books** section. The **…** menu at the top of the page offers it too.
+1. On **Reading**, choose **Add a book** in the **Books** section. The **…** menu at the top of the page offers it too.
 2. **Upload a file** (**Choose a file**, or on a computer drop one on the box: EPUB, text, Markdown, or PDF, up to 25 MB), or **Paste a Project Gutenberg link**. Use one or the other, not both.
 3. **Title** and **Author** are optional. Left blank, they come from the file.
 4. **Add book**. The book's page opens.
@@ -32,13 +32,13 @@ You can add one book from a link at a time, and up to ten in 24 hours. If the fe
 
 ## Importing
 
-The book's page shows the import as it goes: first it reads the file, then it prepares the chapters ("Preparing chapter 4 of 24"). You can start reading the chapters that are ready; the others say **Waiting**. On the **Documents** page the book shows **Importing…** until it is done.
+The book's page shows the import as it goes: first it reads the file, then it prepares the chapters ("Preparing chapter 4 of 24"). You can start reading the chapters that are ready; the others say **Waiting**. On the **Reading** page the book shows **Importing…** until it is done.
 
 If the import fails, the page says why. **Try again** imports the same file from the start.
 
 ## Reading
 
-On the **Documents** page, a book's row shows how far you are, with **Start** for a new book and **Continue** for one you are reading. Tap the row for the book's page: the cover, the contents, and the way in, **Read chapter 1** or **Continue**. A book reads **Continue** from the first chapter you open. **Documents**, above the title, goes back to the Documents page with the book highlighted.
+On the **Reading** page, a book's row shows how far you are, with **Start** for a new book and **Continue** for one you are reading. Tap the row for the book's page: the cover, the contents, and the way in, **Read chapter 1** or **Continue**. A book reads **Continue** from the first chapter you open. **Reading**, above the title, goes back to the Reading page with the book highlighted.
 
 A chapter opens in the reader:
 

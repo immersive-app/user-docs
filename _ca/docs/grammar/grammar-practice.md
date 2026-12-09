@@ -44,7 +44,7 @@ Sense targetes de gramàtica encara, la pàgina de repàs diu **Encara no hi ha 
 
 ## Posa't a prova
 
-Un test repassa d'una vegada tot un nivell o tota una àrea. **Posa't a prova** és a la pàgina d'un nivell i a la d'una àrea, sota el seu botó principal, quan hi ha alguna cosa per preguntar-te. On la gramàtica es mostra per nivells (**Per nivell i àrea** a la pàgina de Gramàtica, en una pantalla més ampla; **Gramàtica per nivell** a [Perfil → Inici](../profile.md#inici)), cada nivell també té el seu **Posa't a prova al B1**: el botó amb una marca de verificació al costat del domini del nivell o, en un mòbil, l'enllaç al costat d'**Obre B1** quan desplegues el nivell.
+Un test repassa d'una vegada tot un nivell o tota una àrea. **Posa't a prova** és a la pàgina d'un nivell i a la d'una àrea, sota el seu botó principal, quan hi ha alguna cosa per preguntar-te. En un ordinador amb ratolí, **Per nivell i àrea**, a la pàgina de Gramàtica, també té un **Posa't a prova al B1** per a cada nivell: el botó amb una marca de verificació al costat del domini del nivell.
 
 Un test té fins a deu preguntes, totes en una pàgina. Són les teves pròpies targetes de gramàtica de les notes del nivell o de l'àrea: una nota per pregunta mentre hi hagi prou notes, amb tipus d'exercici variats. Si d'una nota encara no tens targetes, el test primer les crea a **Pràctica de gramàtica**, com fa **Practica**. Les preguntes d'opcions es responen triant-ne una; les altres, escrivint la resposta. Durant el test no hi ha pistes ni coach.
 
@@ -58,7 +58,7 @@ Cada resposta compta com un repàs de la seva targeta, qualificat com en un rep�
 
 ## On ets
 
-Cada repàs actualitza el teu domini de la nota, de la seva àrea i del seu nivell, que es mostra a la pàgina de Gramàtica i a cada nota. A [Perfil → Inici](../profile.md#inici), **Gramàtica per nivell** mostra el teu domini de cada nivell i quantes de les seves targetes de gramàtica són pendents.
+Cada repàs actualitza el teu domini de la nota, de la seva àrea i del seu nivell, que es mostra a la pàgina de Gramàtica i a cada nota. A [Perfil → Inici](../profile.md#inici), **Gramàtica per nivell** mostra el teu domini de cada nivell i obre la pàgina de Gramàtica.
 
 ## Per llegir més
 

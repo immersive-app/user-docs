@@ -1,6 +1,6 @@
 ---
 title: Ler documentos
-description: Trazer um texto, tocar em palavras e frases, o painel Mais, as ajudas de leitura, as definições de leitura e Ler em voz alta.
+description: Trazer um texto, digitalizar uma página, tocar em palavras e frases, o cartão Palavra e Frase, as ajudas de leitura, as definições de leitura e Ler em voz alta.
 parent: Documentos
 nav_order: 1
 lang: pt
@@ -12,7 +12,7 @@ O leitor assenta num princípio: tem êxito quando compreende o texto, não quan
 
 ## Trazer um texto
 
-1. Abra **Documentos** e escolha **+** (**Criar um novo documento**). Sem documentos ainda, a página oferece **Carregar um documento** e **Ou comece de uma página em branco**; os dois abrem o mesmo editor.
+1. Abra **Leitura** e escolha **+** (**Criar um novo documento**). Sem documentos ainda, a página oferece **Carregar um documento** e **Ou comece de uma página em branco**; os dois abrem o mesmo editor.
 2. Adicione o texto: escreva-o ou cole-o, ou use **Importar de um ficheiro**. São aceites texto, Markdown, PDF e fotos de uma página (JPEG, PNG, WebP), até 10 MB. Se escolher um ficheiro quando já há texto, o Immersive pergunta qual manter. O título é opcional: se o deixar em branco, vem do nome do ficheiro ou da primeira linha do texto.
 3. **Guardar**. O Immersive transforma o texto em palavras e frases em que pode tocar, o que demora alguns segundos: o leitor diz «A preparar o seu texto» e mostra o texto sozinho quando está pronto, sem recarregar. Um ficheiro importado é lido primeiro. Os PDF digitalizados e as fotos são lidos por IA, e o leitor indica-o por cima do texto: compare-o com a página.
 
@@ -20,27 +20,41 @@ Não tem nenhum texto seu à mão? Abra a **Biblioteca** para textos com nível 
 
 Para um livro inteiro, lido por capítulos, use antes **Adicionar um livro**: ver [Livros](books.md).
 
+## Digitalizar uma página
+
+Para ler uma página impressa, tire-lhe uma fotografia. **Digitalizar uma página**, por baixo de **Importar de um ficheiro** quando cria um documento, abre o ecrã **Digitalizar uma página**; na app iOS, **Digitalizar**, no topo do Início, também o abre.
+
+- Na app iOS, o digitalizador de páginas abre logo: a câmara encontra a página, recorta-a e endireita-a. Onde o digitalizador não está disponível, num navegador ou numa versão anterior da app, aparece **Tirar uma fotografia** no seu lugar.
+- **Escolher uma fotografia ou um PDF** escolhe uma das suas fotografias ou ficheiros, até 10 MB.
+
+A imagem é enviada logo: não há título a preencher nem **Guardar**. «A enviar a sua página…» mostra o progresso, com **Tentar de novo** se não for possível enviá-la. O novo documento chama-se «Fotografia,» seguido da data e da hora, e abre no leitor, que mostra «A ler a sua página…» enquanto a IA lê o texto. Confira o texto com a página.
+
 ## Ler
 
 Abra um documento para o ler. Por baixo do título vê a tradução na sua língua.
 
-- **Toque** numa palavra: abre-se um cartão no fundo do ecrã com a tradução, um botão de **altifalante** e **Mais**. Se for preciso, o texto sobe para que a palavra continue à vista por cima do cartão.
-- **A frase**, no fundo do cartão, mostra a tradução da frase onde está a palavra, com o seu próprio altifalante e **Mais**.
-- **Toque de novo** para ouvir a palavra em voz alta. Tocar noutro sítio fecha o cartão.
-- Quando o seu toque faz da palavra um cartão, o cartão diz **Adicionado**, com **Anular** para o retirar. Quando a palavra tem uma palavra parecida numa língua que conhece, o cartão também a mostra.
+- **Toque** numa palavra: abre-se um cartão no fundo do ecrã. Se for preciso, o texto sobe para que a palavra continue à vista por cima do cartão.
+- **Palavra** e **Frase**, no topo do cartão, mudam o que ele mostra: a tradução da palavra, ou a da frase onde ela está, cada uma com um botão de **altifalante**. O cartão mantém o lado escolhido, para a palavra seguinte e nos seus outros textos.
+- **Toque na tradução** para abrir o respetivo detalhe (ver abaixo).
+- **Toque de novo** para ouvir o que o cartão mostra: a palavra, ou a sua frase. Tocar noutro sítio fecha o cartão.
+- Quando o seu toque faz da palavra um cartão, o cartão diz **Adicionado**, com **Anular** para o retirar, nos dois lados. Quando a palavra tem uma palavra parecida numa língua que conhece, o cartão também a mostra.
 - Todas as palavras e frases que consulta ficam registadas no seu [Vocabulário](../vocabulary.md), e uma palavra em que toca passa a ser um cartão do seu baralho **O meu vocabulário**, com a sua frase.
 
-## O painel Mais
+## O detalhe de uma palavra ou frase
 
-**Mais** abre todo o detalhe de uma palavra ou frase:
+Toque na tradução no cartão para abrir todo o detalhe da palavra ou da frase:
 
-- **Tradução**, com **Ouvir**. Para uma palavra, **Ouvir em contexto** reproduz a sua frase, mostrada com a palavra realçada.
+- **Tradução**, com **Ouvir**.
 - **Ajuda à leitura**, quando a palavra ou frase tem uma.
 - **Gramática da leitura**, quando a frase contém uma construção que ela abrange, com uma ligação à comparação.
 - **Nas seis línguas**: os equivalentes da palavra nas seis línguas, as suas línguas a tinta cheia.
 - **Guardar no vocabulário** marca-a como guardada no seu Vocabulário e transforma-a num cartão de **O meu vocabulário**. Numa palavra que o seu toque acabou de transformar em cartão, diz **Adicionado**, com **Anular** para retirar o cartão.
 - **Adicionar a um baralho** lista os seus baralhos nesta língua; escolha um baralho de vocabulário para abrir o seu espaço de trabalho com a palavra ou a frase na caixa, ou comece um **Novo baralho**.
 - **Perguntar sobre isto** abre o [Coach](../coach.md) com a palavra ou frase à vista.
+
+Nos cartões de revisão, nas notas e em **O meu vocabulário**, o cartão de uma palavra mantém uma linha **Mais** que abre o mesmo detalhe. Aí, o detalhe de uma palavra mostra também a sua frase, com **Ouvir em contexto**.
+
+Num telemóvel, **Guardar no vocabulário** e **Adicionar a um baralho** passam a **Guardar** e **A um baralho**.
 
 ## Ajudas de leitura
 
@@ -54,14 +68,14 @@ Numa palavra:
 - **Visto antes**: liga uma palavra ao sítio onde apareceu pela primeira vez no texto.
 - **Pode saltar**: o sentido geral mantém-se sem ela.
 
-Numa frase, cujas ajudas aparecem em **A frase** no cartão de qualquer uma das suas palavras:
+Numa frase, cujas ajudas aparecem no lado **Frase** do cartão de qualquer uma das suas palavras:
 
 - **Pode saltar** numa frase inteira.
-- Um **sublinhado tracejado** marca uma frase com uma construção que a [gramática da leitura](../grammar/grammar-of-reading.md) abrange. Toque numa das suas palavras e depois em **A frase** para ver a comparação: se a língua que está a aprender difere aqui das suas ou funciona da mesma forma, com uma ligação à comparação completa. Essa página devolve-o à mesma frase.
+- Um **sublinhado tracejado** marca uma frase com uma construção que a [gramática da leitura](../grammar/grammar-of-reading.md) abrange. Toque numa das suas palavras e mude para **Frase** para ver a comparação: se a língua que está a aprender difere aqui das suas ou funciona da mesma forma, com uma ligação à comparação completa. Essa página devolve-o à mesma frase.
 
 **Ajudas**, nas definições de leitura, alterna entre **Completa** e **Leve**; Leve mantém apenas as ajudas mais importantes. As ajudas rareiam à medida que o seu nível sobe (os iniciantes veem muitas, os leitores avançados poucas), e uma língua que marcou como nativa não tem nenhuma. As ajudas são preparadas em segundo plano, por isso um documento que acabou de adicionar pode mostrá-las um pouco mais tarde.
 
-Os equivalentes nas seis línguas e os sublinhados tracejados fazem parte das comparações entre línguas, que estão desativadas até as ativar em **Perfil → Conta → Idiomas**.
+Os equivalentes nas seis línguas e os sublinhados tracejados fazem parte das comparações entre línguas, que estão desativadas até as ativar nas suas [definições de idioma](../dashboard.md#as-suas-línguas).
 
 Quando revela uma palavra dedutível, o Immersive cria um cartão de revisão a partir desse momento (a frase com a palavra em branco) num baralho **Da leitura** da língua, para que as suas descobertas de leitura voltem como revisões.
 
@@ -88,7 +102,7 @@ O Immersive lembra-se do tamanho do texto, da entrelinha, do recuo, da densidade
 
 ## Marcadores
 
-O ícone do marcador no topo do leitor (na app, na barra no topo do ecrã) marca o documento; **Apenas com marcador**, no menu **…** no topo da página Documentos, passa então a listar apenas os documentos que marcou.
+O ícone do marcador no topo do leitor (na app, na barra no topo do ecrã) marca o documento; **Apenas com marcador**, no menu **…** no topo da página Leitura, passa então a listar apenas os documentos que marcou.
 
 ## Perguntas
 

@@ -15,20 +15,20 @@ L'Inici és on comences: el teu pla d'estudi, amb l'única cosa que cal fer ara.
 
 L'Inici és el teu pla d'estudi, amb l'única cosa que cal fer ara.
 
-- **A dalt**, la llengua que aprens i el teu nivell (**Tria el nivell** mentre no en tinguis): toca'l per canviar de nivell. Al costat, quantes targetes tens pendents a les teves baralles.
+- **A dalt**, quantes targetes tens pendents a les teves baralles. A les aplicacions per a iOS i Android, primer hi ha la llengua que aprens i el teu nivell, que obren les teves [opcions d'idioma](dashboard.md#les-teves-llengües); en un navegador, són a la barra de navegació.
 - **Un botó principal.** Amb targetes pendents a les teves baralles, **Repassa 3 targetes** obre la baralla que en té més. Sense res pendent, **Continua** obre la nota de gramàtica per on vas (**Comença** mentre ets nou). Els exercicis de gramàtica pendents no es compten aquí: **Continua** porta a la nota on són. Una prova de nivell sense acabar ocupa el lloc del botó, amb **Reprendre la prova**.
 - **Continua llegint**, només mentre llegeixes un llibre o un text: una fila que l'obre on ho vas deixar.
 - **Primers passos**, els primers dies, damunt del pla.
 - **El teu pla**: les deu notes de gramàtica que més val la pena estudiar ara, amb **Practica amb el teu pla**. Vegeu [El teu pla](grammar.md#el-teu-pla).
-- **Gramàtica per nivell**: una línia de l'A1 al C1, cada nivell amb un cercle que s'omple a mesura que creix el teu domini. Obre el mapa de gramàtica a la pàgina Gramàtica.
+- **Gramàtica per nivell**: una línia de l'A1 al C1, cada nivell amb un cercle que s'omple a mesura que creix el teu domini. Obre la pàgina de Gramàtica.
 
 A l'ordinador, l'Inici té dues columnes: el pla a l'esquerra; el botó principal, Continua llegint i Gramàtica per nivell a la dreta.
 
-A l'app d'iOS, **Escaneja**, a dalt de l'Inici, obre les accions de la càmera: **Escaneja una pàgina** (en un text nou), **Escaneja el codi d'un company de classe** i **Mostrar el meu codi** (vegeu [Avaluar](#avaluar)).
+A l'app d'iOS, **Escaneja**, a dalt de l'Inici, obre les accions de la càmera: **Escaneja una pàgina** (vegeu [Escanejar una pàgina](documents/reading-documents.md#escanejar-una-pàgina)), **Escaneja el codi d'un company de classe** i **Mostrar el meu codi** (vegeu [Avaluar](#avaluar)).
 
 ### Prova de nivell
 
-La prova de nivell troba el teu nivell en la llengua que aprens, perquè no l'hagis d'endevinar. S'ofereix quan les notes gramaticals d'aquesta llengua tenen prou exercicis: a **Primers passos**, a l'Inici, mentre no tinguis nivell, i a la graella d'idiomes del teu primer inici de sessió (**No saps el teu nivell? Fes la prova de nivell**).
+La prova de nivell troba el teu nivell en la llengua que aprens, perquè no l'hagis d'endevinar. S'ofereix quan les notes gramaticals d'aquesta llengua tenen prou exercicis: a **Primers passos**, a l'Inici, mentre no tinguis nivell.
 
 - Comença a l'A1 i fa fins a cinc preguntes per nivell, una cada vegada, tretes de les notes gramaticals d'aquell nivell. Són les teves pròpies targetes de gramàtica, creades a **Pràctica de gramàtica** com ho fa un test (vegeu [Posa't a prova](grammar/grammar-practice.md#posat-a-prova)): tria una opció o escriu la resposta i prem **Comprovar**. **Saltar** se salta una pregunta que no sàpigues.
 - Un nivell queda superat quan respons almenys a tres de les seves preguntes i almenys tres de cada cinc respostes són correctes. Aleshores comença el nivell següent, fins a C1, de manera que les preguntes es fan més difícils mentre segueixis el ritme; un nivell no superat acaba la prova. Com a molt són 25 preguntes.
@@ -37,7 +37,7 @@ La prova de nivell troba el teu nivell en la llengua que aprens, perquè no l'ha
 
 El resultat, **El teu nivell**, mostra el nivell on quedes: l'últim nivell superat comptant des de l'A1, o l'A1 si no n'has superat cap. Es desa de seguida com el teu nivell en aquella llengua, del qual parteixen l'Inici i la pàgina de Gramàtica. **Per nivell** llista cada nivell preguntat, amb quantes n'has encertat i quantes n'has respost, **Superat** o **Encara no**. Cada pregunta que has respost ara és una targeta a les teves baralles i torna per repassar com qualsevol altra.
 
-Un cop indicat el teu nivell, la llengua i el nivell de dalt de l'Inici obren un quadre per canviar-lo a mà.
+Per canviar el nivell a mà, obre les teves [opcions d'idioma](dashboard.md#les-teves-llengües), després **Més opcions d'idioma**, i toca la fitxa de la llengua.
 
 ## Progrés
 
@@ -80,7 +80,6 @@ Tot l'administratiu viu aquí:
 - **Compte** — nom, cognom i **Com adreçar-nos a tu**. Aquí es mostra la teva adreça de correu electrònic.
   Com adreçar-nos a tu és opcional: **No indicat** (l'opció per defecte), **Femení** o **Masculí**. Algunes llengües canvien les paraules segons la persona de qui parlen, com el francès *prêt* i *prête*; aquesta opció fixa la forma que es fa servir per a tu.
 - **Perfil** — ubicació i foto de perfil.
-- **Idiomes** — una fitxa per a cadascuna de les sis llengües amb el teu nivell; toca'n una per dir si la parles o l'estàs aprenent, i a quin nivell. Sota la graella, **Llengua d'aprenentatge** i **Llengua de visualització** són el parell que mostra la barra de navegació, i un interruptor amaga aquell botó si ho prefereixes. **Fes servir les llengües que conec per explicar la que estic aprenent** activa les comparacions entre llengües: el requadre *En les teves llengües* a les notes gramaticals i les formes verbals, els equivalents en les sis llengües al lector i la [gramàtica de la lectura](grammar/grammar-of-reading.md) amb els seus subratllats de punts. Està desactivat per defecte — la majoria aprèn una llengua a la vegada. Quina varietat de cada llengua fa servir la interfície és a [Varietats de llengua](language-varieties.md).
 - **Veus**, només en un compte premium — **Veus premium** posa les veus d'ElevenLabs a frases, paraules i formes verbals en lloc de les habituals. El clip es crea la primera vegada que el reprodueixes; fins llavors sents la veu habitual. En activar-ho, una veu premium passa a ser la **Veu de lectura** del lector en cada llengua que en tingui, i allà en pots continuar triant una altra; en desactivar-ho, tornen les veus habituals.
 - **Correus** — a **Correus d'aprenentatge**, cada quan reps recordatoris, el teu progrés i els teus èxits: **Cada setmana** (per defecte), **Cada dues setmanes**, **Cada mes** o **Desactivats**, amb **Mantén aquesta freqüència** i **Desar**. Aquí hi apareix una línia quan els correus s'han espaiat o aturat perquè diversos no han tingut resposta; triar una freqüència els torna a activar. Vegeu [El teu compte](account.md#correus-daprenentatge).
 - **Tema** — l'estil d'Immersive: **Clàssic**, **Paper**, **Tranquil** o **Solarized**, cadascun amb una **Aparença** **Clar**, **Fosc** o **Sistema** (la del teu dispositiu). Es desa en triar-lo. Els controls de lectura ofereixen la mateixa opció.

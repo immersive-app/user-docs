@@ -10,11 +10,11 @@ lang: ca
 
 Un llibre és un text llarg en capítols: una novel·la, un recull de contes, un llibre de text. El llegeixes capítol a capítol, al mateix lector que qualsevol document, amb el mateix toca per traduir, les ajudes i **Llegeix en veu alta**. Immersive conserva la teva posició, així que obres el llibre on l'havies deixat.
 
-Els llibres apareixen primer a la pàgina de **Documents**, sobre els teus documents i la **Biblioteca**. Els capítols d'un llibre no surten entre els teus documents: hi arribes a través del llibre. Un llibre és privat: només el veus tu.
+Els llibres apareixen primer a la pàgina **Lectura**, sobre els teus documents i la **Biblioteca**. Els capítols d'un llibre no surten entre els teus documents: hi arribes a través del llibre. Un llibre és privat: només el veus tu.
 
 ## Afegir un llibre
 
-1. A **Documents**, tria **Afegeix un llibre** a la secció **Llibres**. El menú **…** de dalt de la pàgina també ho ofereix.
+1. A **Lectura**, tria **Afegeix un llibre** a la secció **Llibres**. El menú **…** de dalt de la pàgina també ho ofereix.
 2. **Puja un fitxer** (**Tria un fitxer**, o en un ordinador deixa'n anar un al quadre: EPUB, text, Markdown o PDF, fins a 25 MB), o **Enganxa un enllaç de Project Gutenberg**. Fes servir l'un o l'altre, no tots dos.
 3. **Títol** i **Autor** són opcionals. Si els deixes en blanc, surten del fitxer.
 4. **Afegeix el llibre**. S'obre la pàgina del llibre.
@@ -33,13 +33,13 @@ Pots afegir un llibre des d'un enllaç cada vegada, i fins a deu en 24 hores. Si
 
 ## Importació
 
-La pàgina del llibre mostra la importació a mesura que avança: primer llegeix el fitxer, després prepara els capítols («S'està preparant el capítol 4 de 24»). Pots començar a llegir els capítols que estan a punt; els altres diuen **En espera**. A la pàgina de **Documents** el llibre mostra **S'està important…** fins que acaba.
+La pàgina del llibre mostra la importació a mesura que avança: primer llegeix el fitxer, després prepara els capítols («S'està preparant el capítol 4 de 24»). Pots començar a llegir els capítols que estan a punt; els altres diuen **En espera**. A la pàgina **Lectura** el llibre mostra **S'està important…** fins que acaba.
 
 Si la importació falla, la pàgina en diu el motiu. **Torna-ho a provar** importa el mateix fitxer des del principi.
 
 ## Lectura
 
-A la pàgina de **Documents**, la fila d'un llibre mostra fins on has arribat, amb **Comença** per a un llibre nou i **Continua** per a un que estàs llegint. Toca la fila per anar a la pàgina del llibre: la coberta, l'índex i l'entrada, **Llegeix el capítol 1** o **Continua**. Un llibre mostra **Continua** des del primer capítol que obres. **Documents**, damunt del títol, torna a la pàgina de Documents amb el llibre ressaltat.
+A la pàgina **Lectura**, la fila d'un llibre mostra fins on has arribat, amb **Comença** per a un llibre nou i **Continua** per a un que estàs llegint. Toca la fila per anar a la pàgina del llibre: la coberta, l'índex i l'entrada, **Llegeix el capítol 1** o **Continua**. Un llibre mostra **Continua** des del primer capítol que obres. **Lectura**, damunt del títol, torna a la pàgina Lectura amb el llibre ressaltat.
 
 Un capítol s'obre al lector:
 

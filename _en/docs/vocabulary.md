@@ -12,7 +12,7 @@ Your Vocabulary is the list of words and sentences you have looked up while stud
 
 - **Tapping a word.** Tapping a word in the language you are learning to see its translation (in the reader, a grammar note, a verb page's example sentences, a comparison) records it and makes it a card in your My vocabulary deck at once, with the sentence you tapped it in. Taps on a review card or in an exercise are part of answering, and add nothing.
 - **Tapping a sentence** records it, without making a card.
-- **Saving it.** **Save to vocabulary** in a word's or a sentence's **More** panel records it and marks it as saved, which makes it a card too.
+- **Saving it.** **Save to vocabulary** in a word's or a sentence's details (in the reader, tap the translation on its card) records it and marks it as saved, which makes it a card too.
 - **Reviewing it.** A word or sentence card reviewed in a deck counts too: **Again** or **Hard** as a miss, **Good** or **Easy** as a review.
 
 Each entry remembers how often you have seen, missed, and reviewed it, so the list doubles as a record of what you keep looking up.
@@ -21,7 +21,7 @@ Each entry remembers how often you have seen, missed, and reviewed it, so the li
 
 My vocabulary is a vocabulary deck like any other, one for each language you learn, listed in My Decks. A word becomes a word card with its sentence as the example; a saved sentence becomes a sentence card. A word that is already a card is not added twice.
 
-When a tap has just made a word a card, its **More** panel says **Added**, with **Undo** to take it back out. A word you take out, dismiss, or delete is not added again by a tap; only **Save** brings it back.
+When a tap has just made a word a card, its card and its details say **Added**, with **Undo** to take it back out. A word you take out, dismiss, or delete is not added again by a tap; only **Save** brings it back.
 
 ## Browsing your list
 

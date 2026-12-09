@@ -10,11 +10,11 @@ lang: pt
 
 Um livro é um texto mais longo em capítulos: um romance, uma coletânea de contos, um manual. Lê-o um capítulo de cada vez, no mesmo leitor de qualquer documento, com a mesma tradução ao toque, as mesmas ajudas e **Ler em voz alta**. O Immersive guarda o seu lugar, por isso abre o livro onde o deixou.
 
-Os livros aparecem primeiro na página **Documentos**, acima dos seus documentos e da **Biblioteca**. Os capítulos de um livro não constam entre os seus documentos: chega a eles pelo livro. Um livro é privado: só você o vê.
+Os livros aparecem primeiro na página **Leitura**, acima dos seus documentos e da **Biblioteca**. Os capítulos de um livro não constam entre os seus documentos: chega a eles pelo livro. Um livro é privado: só você o vê.
 
 ## Adicionar um livro
 
-1. Em **Documentos**, escolha **Adicionar um livro** na secção **Livros**. O menu **…** no topo da página também o oferece.
+1. Em **Leitura**, escolha **Adicionar um livro** na secção **Livros**. O menu **…** no topo da página também o oferece.
 2. **Carregar um ficheiro** (**Escolha um ficheiro**, ou num computador largue um na caixa: EPUB, texto, Markdown ou PDF, até 25 MB), ou **Colar uma ligação do Project Gutenberg**. Use um ou outro, não os dois.
 3. **Título** e **Autor** são opcionais. Em branco, vêm do ficheiro.
 4. **Adicionar livro**. A página do livro abre-se.
@@ -33,13 +33,13 @@ Pode adicionar um livro a partir de uma ligação de cada vez, e até dez em 24 
 
 ## Importação
 
-A página do livro mostra a importação à medida que avança: primeiro lê o ficheiro, depois prepara os capítulos («A preparar o capítulo 4 de 24»). Pode começar a ler os capítulos que estão prontos; os outros dizem **Em espera**. Na página **Documentos**, o livro mostra **A importar…** até terminar.
+A página do livro mostra a importação à medida que avança: primeiro lê o ficheiro, depois prepara os capítulos («A preparar o capítulo 4 de 24»). Pode começar a ler os capítulos que estão prontos; os outros dizem **Em espera**. Na página **Leitura**, o livro mostra **A importar…** até terminar.
 
 Se a importação falhar, a página diz porquê. **Tentar outra vez** importa o mesmo ficheiro desde o início.
 
 ## Ler
 
-Na página **Documentos**, a linha de um livro mostra onde vai, com **Começar** para um livro novo e **Continuar** para um que está a ler. Toque na linha para a página do livro: a capa, o índice e a entrada, **Ler o capítulo 1** ou **Continuar**. Um livro mostra **Continuar** a partir do primeiro capítulo que abre. **Documentos**, por cima do título, volta à página Documentos com o livro destacado.
+Na página **Leitura**, a linha de um livro mostra onde vai, com **Começar** para um livro novo e **Continuar** para um que está a ler. Toque na linha para a página do livro: a capa, o índice e a entrada, **Ler o capítulo 1** ou **Continuar**. Um livro mostra **Continuar** a partir do primeiro capítulo que abre. **Leitura**, por cima do título, volta à página Leitura com o livro destacado.
 
 Um capítulo abre-se no leitor:
 

@@ -13,7 +13,7 @@ O seu Vocabulário é a lista das palavras e frases que consultou enquanto estud
 
 - **Tocar numa palavra.** Tocar numa palavra da língua que está a aprender para ver a tradução (no leitor, numa nota de gramática, nas frases de exemplo da página de um verbo, numa comparação) regista-a e transforma-a logo num cartão do seu baralho O meu vocabulário, com a frase em que tocou nela. Os toques num cartão de revisão ou num exercício fazem parte da resposta e não acrescentam nada.
 - **Tocar numa frase** regista-a, sem a transformar em cartão.
-- **Guardá-la.** **Guardar no vocabulário**, no painel **Mais** de uma palavra ou de uma frase, regista-a e marca-a como guardada, o que também a transforma em cartão.
+- **Guardá-la.** **Guardar no vocabulário**, no detalhe de uma palavra ou de uma frase (no leitor, toque na tradução no seu cartão), regista-a e marca-a como guardada, o que também a transforma em cartão.
 - **Revê-la.** Um cartão de palavra ou de frase revisto num baralho também conta: **De novo** ou **Difícil** como erro, **Bem** ou **Fácil** como revisão.
 
 Cada entrada lembra quantas vezes a viu, errou e reviu, pelo que a lista serve também de registo daquilo que continua a consultar.
@@ -22,7 +22,7 @@ Cada entrada lembra quantas vezes a viu, errou e reviu, pelo que a lista serve t
 
 O meu vocabulário é um baralho de vocabulário como os outros, um para cada língua que aprende, listado em Os meus baralhos. Uma palavra passa a ser um cartão de palavra com a sua frase como exemplo; uma frase guardada passa a ser um cartão de frase. Uma palavra que já é cartão não é adicionada duas vezes.
 
-Quando um toque acabou de transformar uma palavra em cartão, o seu painel **Mais** diz **Adicionado**, com **Anular** para a retirar. Uma palavra que retira, descarta ou elimina deixa de ser adicionada por um toque; só **Guardar** a traz de volta.
+Quando um toque acabou de transformar uma palavra em cartão, o seu cartão e o seu detalhe dizem **Adicionado**, com **Anular** para a retirar. Uma palavra que retira, descarta ou elimina deixa de ser adicionada por um toque; só **Guardar** a traz de volta.
 
 ## Percorrer a sua lista
 

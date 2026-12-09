@@ -15,20 +15,20 @@ La Home è il punto di partenza: il tuo piano di studio, con l'unica cosa da far
 
 La Home è il tuo piano di studio, con l'unica cosa da fare adesso.
 
-- **In alto**, la lingua che stai imparando e il tuo livello (**Scegli il livello** finché non ne hai uno): toccalo per cambiare livello. Accanto, quante carte sono da ripassare nei tuoi mazzi.
+- **In alto**, quante carte sono da ripassare nei tuoi mazzi. Nelle app per iOS e Android vengono prima la lingua che stai imparando e il tuo livello, che aprono le tue [impostazioni della lingua](dashboard.md#le-tue-lingue); in un browser sono nella barra di navigazione.
 - **Un pulsante principale.** Con carte da ripassare nei tuoi mazzi, **Ripassa 3 carte** apre il mazzo che ne ha di più. Se non c'è niente da ripassare, **Continua** apre la nota di grammatica da cui riprendere (**Inizia** finché sei agli inizi). Gli esercizi di grammatica da ripassare non sono contati qui: **Continua** porta alla nota in cui si trovano. Un test di livello non finito prende il posto del pulsante, con **Riprendi il test**.
 - **Continua a leggere**, solo mentre leggi un libro o un testo: una riga che lo apre dove eri rimasto.
 - **Primi passi**, nei tuoi primi giorni, sopra il piano.
 - **Il tuo piano**: le dieci note di grammatica che più conviene studiare adesso, con **Esercitati con il tuo piano**. Vedi [Il tuo piano](grammar.md#il-tuo-piano).
-- **Grammatica per livello**: una riga da A1 a C1, ogni livello con un cerchio che si riempie man mano che cresce la tua padronanza. Apre la mappa della grammatica nella pagina Grammatica.
+- **Grammatica per livello**: una riga da A1 a C1, ogni livello con un cerchio che si riempie man mano che cresce la tua padronanza. Apre la pagina Grammatica.
 
 Sul computer la Home ha due colonne: il piano a sinistra; il pulsante principale, Continua a leggere e Grammatica per livello a destra.
 
-Nell'app iOS, **Scansiona**, in cima alla Home, apre le azioni della fotocamera: **Scansiona una pagina** (in un nuovo testo), **Scansiona il codice di un compagno** e **Mostra il mio codice** (vedi [Valutare](#valutare)).
+Nell'app iOS, **Scansiona**, in cima alla Home, apre le azioni della fotocamera: **Scansiona una pagina** (vedi [Scansionare una pagina](documents/reading-documents.md#scansionare-una-pagina)), **Scansiona il codice di un compagno** e **Mostra il mio codice** (vedi [Valutare](#valutare)).
 
 ### Test di livello
 
-Il test di livello trova il tuo livello nella lingua che stai imparando, così non devi indovinarlo. È proposto quando le note di grammatica di quella lingua hanno abbastanza esercizi: in **Primi passi**, nella Home, finché non hai un livello, e nella griglia delle lingue del tuo primo accesso (**Non sai il tuo livello? Fai il test di livello**).
+Il test di livello trova il tuo livello nella lingua che stai imparando, così non devi indovinarlo. È proposto quando le note di grammatica di quella lingua hanno abbastanza esercizi: in **Primi passi**, nella Home, finché non hai un livello.
 
 - Parte da A1 e fa fino a cinque domande per livello, una alla volta, tratte dalle note di grammatica di quel livello. Sono le tue carte di grammatica, create in **Pratica di grammatica** come fa un test (vedi [Mettiti alla prova](grammar/grammar-practice.md#mettiti-alla-prova)): scegli un'opzione o scrivi la risposta, poi **Verifica**. **Salta** passa oltre una domanda che non sai.
 - Un livello è superato quando rispondi ad almeno tre delle sue domande e almeno tre risposte su cinque sono giuste. Allora comincia il livello successivo, fino a C1, quindi le domande diventano più difficili finché tieni il passo; un livello non superato chiude il test. Al massimo sono 25 domande.
@@ -37,7 +37,7 @@ Il test di livello trova il tuo livello nella lingua che stai imparando, così n
 
 Il risultato, **Il tuo livello**, mostra il livello in cui vieni collocato: l'ultimo livello superato salendo da A1, oppure A1 se non ne hai superato nessuno. Viene salvato subito come tuo livello in quella lingua, da cui partono la Home e la pagina Grammatica. **Per livello** elenca ogni livello affrontato, con quante risposte giuste e quante date, **Superato** o **Non ancora**. Ogni domanda a cui hai risposto ora è una carta nei tuoi mazzi e torna da ripassare come le altre.
 
-Una volta impostato il livello, la lingua e il livello in cima alla Home aprono una finestra per cambiarlo a mano.
+Per cambiare il livello a mano, apri le tue [impostazioni della lingua](dashboard.md#le-tue-lingue), poi **Altre impostazioni della lingua**, e tocca il riquadro della lingua.
 
 ## Progressi
 
@@ -80,7 +80,6 @@ Qui vive tutto ciò che è amministrativo:
 - **Account** — nome, cognome e **Come rivolgerci a te**. Qui è mostrato il tuo indirizzo email.
   Come rivolgerci a te è facoltativo: **Non indicato** (l'impostazione predefinita), **Femminile** o **Maschile**. Alcune lingue cambiano le parole in base alla persona di cui parlano, come il francese *prêt* e *prête*; questa scelta stabilisce la forma usata per te.
 - **Profilo** — località e immagine del profilo.
-- **Lingue** — un riquadro per ognuna delle sei lingue con il tuo livello; toccane uno per dire se la parli o la stai imparando, e a che livello. Sotto la griglia, **Lingua di apprendimento** e **Lingua di visualizzazione** sono la coppia mostrata dalla barra di navigazione, e un interruttore nasconde quel pulsante se preferisci. **Usa le lingue che conosco per spiegare quella che sto imparando** attiva i confronti tra lingue: il riquadro *Nelle tue lingue* nelle note grammaticali e nelle forme verbali, gli equivalenti nelle sei lingue nel lettore e la [grammatica della lettura](grammar/grammar-of-reading.md) con le sue sottolineature punteggiate. È disattivato per impostazione predefinita — la maggior parte impara una lingua alla volta. Quale varietà di ogni lingua usa l'interfaccia è spiegato in [Varietà linguistiche](language-varieties.md).
 - **Voci**, solo con un account premium — **Voci premium** fa sentire le voci ElevenLabs su frasi, parole e forme verbali al posto di quelle abituali. La clip viene creata la prima volta che la riproduci; fino ad allora senti la voce abituale. Attivandola, una voce premium diventa la **Voce di lettura** del lettore in ogni lingua che ne ha una, e lì puoi comunque sceglierne un'altra; disattivandola tornano le voci abituali.
 - **Email** — sotto **Email di apprendimento**, ogni quanto ricevi promemoria, progressi e traguardi: **Ogni settimana** (l'impostazione predefinita), **Ogni due settimane**, **Ogni mese** o **Disattivate**, con **Mantieni questa frequenza** e **Salva**. Qui compare una riga quando le email sono state diradate o sospese perché diverse sono rimaste senza risposta; scegliere una frequenza le fa ripartire. Vedi [Il tuo account](account.md#email-di-apprendimento).
 - **Tema** — lo stile di Immersive: **Classico**, **Carta**, **Tranquillo** o **Solarized**, ciascuno con un **Aspetto** **Chiaro**, **Scuro** o **Sistema** (quello del tuo dispositivo). Si salva appena scegli. Le impostazioni di lettura offrono la stessa scelta.

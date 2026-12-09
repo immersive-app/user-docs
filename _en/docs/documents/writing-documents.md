@@ -11,7 +11,7 @@ Writing is where a language becomes yours. The editor gives you a clean page in 
 
 ## The editor
 
-1. Open **Documents** and choose **+** (**Create a new document**), or open a document and switch to **Write** at the top of the reader.
+1. Open **Reading** and choose **+** (**Create a new document**), or open a document and switch to **Write** at the top of the reader.
 2. Write. The text comes right under the title. On a new document the toolbar above it offers bold, italic, headings, lists, and quotes, plus paragraph indent, line spacing, and print, and shows a running word count; once the document is saved, these tools are at the top of the writing assistant.
 3. **Save** whenever you like. A saved document can be read like any other, with translations, audio, and reading aids.
 
@@ -51,7 +51,7 @@ The sliders button opens the **Assistant**: a panel beside the editor on a compu
 - **Rewrite** takes the sentence your cursor is in, or a passage you select (up to 4,000 characters): choose **Suggest rewrite**. Immersive rewrites it one level above your writing level, with the same meaning. The suggestion appears under the paragraph; **Replace** takes it, **Dismiss** leaves your text alone. On a phone, while the assistant is open, a tap in your text places the cursor without bringing up the keyboard, and the assistant steps aside to show the suggestion.
 - **Tone** rewrites your whole draft for a situation you describe in your own words in **Rewrite this as…** ("a formal email to my landlord about the broken heater"), then **Rewrite**. The rewrite stays close to your level: your voice, adjusted. **Apply to document** puts it in the editor, and **Export .docx** downloads it as a Word file (in the app, your phone's share sheet opens with it over the editor).
 
-Your writing level comes from your latest correction's CEFR estimate; before your first correction, it is the level you set for the language in your profile.
+Your writing level comes from your latest correction's CEFR estimate; before your first correction, it is the level you set for the language in your language settings.
 
 ## Level up
 

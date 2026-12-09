@@ -12,7 +12,7 @@ Escrever é onde uma língua se torna sua. O editor dá-lhe uma página limpa na
 
 ## O editor
 
-1. Abra **Documentos** e escolha **+** (**Criar um novo documento**), ou abra um documento e mude para **Escrever** no topo do leitor.
+1. Abra **Leitura** e escolha **+** (**Criar um novo documento**), ou abra um documento e mude para **Escrever** no topo do leitor.
 2. Escreva. O texto vem logo por baixo do título. Num documento novo, a barra de ferramentas por cima oferece negrito, itálico, títulos, listas e citações, além de recuo de parágrafo, entrelinha e impressão, e mostra uma contagem de palavras em curso; depois de guardar o documento, estas ferramentas estão no topo do assistente de escrita.
 3. **Guardar** quando quiser. Um documento guardado pode ser lido como qualquer outro, com traduções, áudio e ajudas de leitura.
 
@@ -52,7 +52,7 @@ O botão dos controlos deslizantes abre o **Assistente**: um painel ao lado do e
 - **Reescrever** pega na frase onde está o cursor, ou numa passagem que selecionar (até 4.000 caracteres): escolha **Sugerir reescrita**. O Immersive reescreve-a um nível acima do seu nível de escrita, com o mesmo significado. A sugestão aparece por baixo do parágrafo; **Substituir** aceita-a, **Dispensar** deixa o seu texto em paz. Num telemóvel, enquanto o assistente está aberto, tocar no texto coloca o cursor sem fazer subir o teclado, e o assistente afasta-se para mostrar a sugestão.
 - **Tom** reescreve o rascunho inteiro para uma situação que descreve com as suas próprias palavras em **Reescrever isto como…** («um e-mail formal ao meu senhorio sobre o aquecimento avariado»), e depois **Reescrever**. A reescrita mantém-se perto do seu nível: é a sua voz, ajustada. **Aplicar ao documento** põe-na no editor, e **Exportar .docx** descarrega-a como ficheiro Word (na aplicação, abre-se a folha de partilha do telemóvel por cima do editor).
 
-O seu nível de escrita vem da estimativa QECR da sua correção mais recente; antes da primeira correção, é o nível que definiu para a língua no seu perfil.
+O seu nível de escrita vem da estimativa QECR da sua correção mais recente; antes da primeira correção, é o nível que definiu para a língua nas suas definições de idioma.
 
 ## Suba de nível
 

@@ -60,7 +60,7 @@ El trobes arreu de l'aplicació:
 - La [gramàtica de la lectura](docs/grammar/grammar-of-reading.md) només tracta els punts on la llengua que aprens difereix de la teva.
 - El teu Perfil segueix la comprensió i la producció per separat, perquè entendre va per davant. **On ets**, a l'Inici, ho diu clarament: aquesta diferència és el mètode funcionant.
 
-Les comparacions entre llengües estan desactivades fins que les actives (vegeu [Perfil → Compte](docs/profile.md#compte)); la majoria aprèn una llengua a la vegada.
+Les comparacions entre llengües estan desactivades fins que les actives (vegeu [Les teves llengües](docs/dashboard.md#les-teves-llengües)); la majoria aprèn una llengua a la vegada.
 
 ## Sense compte
 
@@ -86,16 +86,18 @@ Tot és gratuït durant la beta.
 
 ## Crear un compte
 
-1. Tria **Registrar-se**. La primera pantalla és la teva **graella d'idiomes**: per a cadascuna de les sis llengües, marca **El parlo** o **L'estic aprenent** i tria el teu nivell, des d'A1 («Conec algunes paraules i frases.») fins a C2 o **Natiu**. Si n'aprens més d'una, fes servir **Estableix com a idioma d'aprenentatge** en la que vols estudiar ara. Tria un **Idioma de la interfície** i prem **Continuar**.
-2. Omple el formulari del compte (nom, cognom, correu electrònic i una contrasenya d'almenys 6 caràcters) i tria **Crea un compte**.
-3. Obre el correu de confirmació i segueix-ne l'enllaç. No pots iniciar sessió fins que l'adreça estigui confirmada.
-4. El primer cop que inicies sessió, Immersive torna a mostrar la graella d'idiomes, ja omplerta, perquè la comprovis. Prem **Confirma** i arribes a l'**Inici**, que et proposa la primera cosa a fer. Si no tens clar el teu nivell, tria en canvi **No saps el teu nivell? Fes la prova de nivell**: la graella es desa igual, i la [prova de nivell](docs/profile.md#prova-de-nivell) fixa el nivell per tu. S'ofereix quan la llengua que aprens en té.
+1. Tria **Registrar-se**. La pantalla pregunta **Quina llengua vols aprendre?**: toca la llengua. Sota el títol, una línia indica en quina llengua te l'explica Immersive, la del teu dispositiu («Explicat en català.»); **Canvia** en tria una altra.
+2. Tria **Continuar amb Apple**, **Continuar amb Google** o **Fes servir el teu correu** i escriu la teva adreça. El compte es crea de seguida i ja tens la sessió iniciada.
+3. Amb el correu, la pantalla següent demana **El teu nom** i, si vols, una contrasenya (**Contrasenya (opcional)**). Sense contrasenya, mantens la sessió iniciada en aquell dispositiu, i **Has oblidat la contrasenya?**, a la pàgina d'inici de sessió, et permet definir-ne una més endavant. Tria **Continuar** i arribes a l'**Inici**.
+4. Amb el correu, un bàner a la part superior de l'aplicació et demana que confirmis l'adreça: segueix l'enllaç del correu que t'ha enviat Immersive. **Torna a enviar-lo** te'l torna a enviar. Mentrestant, pots fer servir Immersive.
 
-O tria **Continuar amb Apple** o **Continuar amb Google** a la pàgina de registre: el teu ID d'Apple o el teu compte de Google crea el compte, ja confirmat, i vas directament a la graella d'idiomes. Vegeu [El teu compte](docs/account.md#iniciar-sessió).
+Amb Apple o Google, el compte ja queda confirmat i vas directament a l'**Inici**. Vegeu [El teu compte](docs/account.md#iniciar-sessió). A les aplicacions per a iOS i Android, la pantalla ofereix **Continuar amb Apple o Google**, que et porta a la pantalla d'inici de sessió de l'aplicació.
+
+A l'**Inici**, el quadre **Primers passos** et pregunta el teu nivell en la llengua que aprens, o et proposa la [prova de nivell](docs/profile.md#prova-de-nivell) per trobar-lo. Vegeu [Com començar](docs/getting-started.md#la-teva-primera-sessió).
 
 Un amic que ja fa servir Immersive també et pot convidar per correu; vegeu [El teu compte](docs/account.md#invitacions).
 
-Les teves tries d'idioma importen: Immersive fa servir les llengües que coneixes per a comparacions i pistes a tota l'aplicació. Pots canviar-les en qualsevol moment a [Perfil → Compte](docs/profile.md#compte).
+Les teves tries d'idioma importen: Immersive fa servir les llengües que coneixes per a comparacions i pistes a tota l'aplicació. El registre en desa dues, la que aprens i la llengua en què Immersive te l'explica. Afegeix les altres que coneixes, i canvia-les quan vulguis, a les teves [opcions d'idioma](docs/dashboard.md#les-teves-llengües).
 
 ## Una primera sessió
 

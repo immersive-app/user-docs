@@ -11,23 +11,33 @@ Una vez que has iniciado sesión, todo en Immersive está a uno o dos toques. Es
 
 ## Dónde llegas
 
-La primera vez que inicias sesión pasas por la comprobación de idiomas. Después, **Confirmar** te lleva a **Inicio** o, si elegiste **¿No sabes tu nivel? Haz la prueba de nivel**, primero a la [prueba de nivel](profile.md#prueba-de-nivel) (ver [Primeros pasos](../index.md#crear-una-cuenta)). A partir de entonces, iniciar sesión también te lleva a **Inicio**, o a la página que ibas a abrir cuando Immersive te pidió que iniciaras sesión. El logotipo de Immersive lleva a la **biblioteca de verbos**.
+Al registrarte llegas a **Inicio**, donde el recuadro **Primeros pasos** te pregunta tu nivel (ver [Crear una cuenta](../index.md#crear-una-cuenta)). A partir de entonces, iniciar sesión también te lleva a **Inicio**, o a la página que ibas a abrir cuando Immersive te pidió que iniciaras sesión. El logotipo de Immersive lleva a la **biblioteca de verbos**.
 
 ## Las pestañas
 
 En un ordenador, las pestañas van en la parte superior de la página; en un teléfono o una tableta, están en una barra de pestañas en la parte inferior, al alcance del pulgar. En la app, en un iPad en horizontal o en un iPad grande, van en la parte superior:
 
-- **Mazos**: tus mazos, la Biblioteca de mazos y tu historial de repasos. Ver [Mazos y repasos](decks.md).
-- **Documentos**: los textos que estás leyendo o escribiendo, más la Biblioteca de documentos. Ver [Documentos](documents.md).
 - **Gramática**: notas por nivel MCER, práctica y la gramática de la lectura. Ver [Gramática](grammar.md).
-- **Verbos**: tablas de conjugación, audio y frases de ejemplo. Ver [Verbos](verbs.md).
+- **Mazos**: tus mazos, la Biblioteca de mazos y tu historial de repasos. Ver [Mazos y repasos](decks.md).
 - **Inicio**: tu plan de estudio, con lo siguiente que hacer; **Progreso**, **Vocabulario**, **Actividad**, **Evaluar** y **Cuenta** están detrás de su menú. Ver [Perfil y progreso](profile.md).
+- **Lectura**: tus libros, los textos que estás leyendo o escribiendo, y la Biblioteca de textos. Ver [Documentos](documents.md).
+- **Verbos**: tablas de conjugación, audio y frases de ejemplo. Ver [Verbos](verbs.md).
 
 La pestaña de la sección en la que estás aparece resaltada.
 
-## El par de idiomas
+## Tus idiomas
 
-El botón **fr | en** de la barra de navegación muestra el idioma que aprendes y el idioma en que te habla la aplicación. Tócalo para cambiar cualquiera de los dos: **Aprendo** alterna entre los idiomas que marcaste como en aprendizaje, **Hablo** fija tu idioma de la interfaz. Cada elección se guarda al hacerla. Los mismos dos ajustes están en **Perfil → Cuenta → Idiomas**, donde también puedes ocultar el botón.
+La barra de navegación muestra el idioma que aprendes y tu nivel, por ejemplo **Italiano B1**. En las aplicaciones de iOS y Android están arriba en **Inicio**, e **Idiomas**, en el menú **…** de Inicio, abre los mismos ajustes. Tócalos para abrir **Elegir idiomas**:
+
+- **Idioma de aprendizaje** cambia a otro de tus idiomas, o añade uno. Los idiomas que añadas empiezan en el nivel A1.
+- **Idioma de visualización** es el idioma en que te habla Immersive.
+
+Cada elección se guarda al hacerla. **Más ajustes de idioma** muestra el resto:
+
+- Una ficha por cada uno de los seis idiomas, con tu nivel. Toca una para elegir su nivel (**Nativo**, o de A1 a C2) y **Guardar**, o para **Quitar** el idioma.
+- **Usar las lenguas que conozco para explicar la que estoy aprendiendo** activa las comparaciones entre lenguas: el cuadro *En tus idiomas* de las notas de gramática y de las formas verbales, los equivalentes en seis idiomas del lector y la [gramática de la lectura](grammar/grammar-of-reading.md) con sus subrayados de puntos. Está desactivado hasta que lo marques, y se guarda al marcarlo: la mayoría de la gente aprende un idioma a la vez.
+
+La interfaz usa la variedad europea de cada idioma; ver [Variedades de idioma](language-varieties.md).
 
 ## El menú de la cuenta
 

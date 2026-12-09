@@ -13,7 +13,7 @@ El teu Vocabulari és la llista de paraules i frases que has consultat mentre es
 
 - **Tocar una paraula.** Tocar una paraula de la llengua que aprens per veure'n la traducció (al lector, en una nota gramatical, a les frases d'exemple de la pàgina d'un verb, en una comparació) la registra i la converteix de seguida en una targeta de la teva baralla El meu vocabulari, amb la frase on l'has tocada. Els tocs en una targeta de repàs o en un exercici formen part de la resposta i no hi afegeixen res.
 - **Tocar una frase** la registra, sense convertir-la en targeta.
-- **Desar-la.** **Desa al vocabulari**, al plafó **Més** d'una paraula o d'una frase, la registra i la marca com a desada, cosa que també la converteix en targeta.
+- **Desar-la.** **Desa al vocabulari**, al detall d'una paraula o d'una frase (al lector, toca la traducció a la seva targeta), la registra i la marca com a desada, cosa que també la converteix en targeta.
 - **Repassar-la.** Una targeta de paraula o de frase repassada en una baralla també compta: **Una altra vegada** o **Difícil** com a error, **Bé** o **Fàcil** com a repàs.
 
 Cada entrada recorda quantes vegades l'has vista, fallada i repassada, de manera que la llista serveix alhora de registre del que no pares de consultar.
@@ -22,7 +22,7 @@ Cada entrada recorda quantes vegades l'has vista, fallada i repassada, de manera
 
 El meu vocabulari és una baralla de vocabulari com qualsevol altra, una per cada llengua que aprens, a Les meves baralles. Una paraula esdevé una targeta de paraula amb la seva frase com a exemple; una frase desada, una targeta de frase. Una paraula que ja és una targeta no s'afegeix dues vegades.
 
-Quan un toc acaba de convertir una paraula en targeta, el seu plafó **Més** diu **Afegit**, amb **Desfés** per treure-la. Una paraula que treus, descartes o elimines ja no s'afegeix amb un toc; només **Desa** la recupera.
+Quan un toc acaba de convertir una paraula en targeta, la seva targeta i el seu detall diuen **Afegit**, amb **Desfés** per treure-la. Una paraula que treus, descartes o elimines ja no s'afegeix amb un toc; només **Desa** la recupera.
 
 ## Explorar la teva llista
 

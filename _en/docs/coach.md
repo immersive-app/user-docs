@@ -18,7 +18,7 @@ A round coach button floats at the bottom right of the screen, in a browser and 
 - **Ask about this verb**: on a verb page or a form page.
 - **Ask about this comparison**: on a grammar-of-reading comparison.
 - **Ask about this text**: the chat button at the bottom right of the reader and the editor, and on a correction page.
-- **Ask about this**: in a word's or sentence's **More** panel in the reader.
+- **Ask about this**: in a word's or sentence's details in the reader.
 - **Ask about this correction**: on each correction of your writing.
 
 Type your question and press Enter (Shift+Enter starts a new line). The answer appears as it is written. On a computer, an empty chat offers a few **Suggested** questions, such as "Break this sentence down" in the reader or "Compare with a language I know" on a grammar note; **Expand** and **Shrink** change the panel's size.

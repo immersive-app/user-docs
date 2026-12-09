@@ -32,7 +32,7 @@ La variété concerne la façon dont Immersive vous parle, pas la langue que vou
 
 ## Changer la langue de l'interface
 
-Ouvrez **Profil → Compte → Langues** et choisissez votre **Langue d'affichage**. Voir [Profil et progression](profile.md#compte).
+Ouvrez vos réglages de langue (la langue et le niveau dans la barre de navigation, ou **Langues** dans le menu **…** de l'Accueil dans les applications) et choisissez votre **Langue d'affichage**. Voir [Navigation](dashboard.md#vos-langues).
 
 ## Un mot semble faux
 

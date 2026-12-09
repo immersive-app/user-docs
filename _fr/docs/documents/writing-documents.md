@@ -12,7 +12,7 @@ lang: fr
 
 ## L'éditeur
 
-1. Ouvrez **Documents** et choisissez **+** (**Créer un nouveau document**), ou ouvrez un document et passez à **Écrire** en haut du lecteur.
+1. Ouvrez **Lecture** et choisissez **+** (**Créer un nouveau document**), ou ouvrez un document et passez à **Écrire** en haut du lecteur.
 2. Écrivez. Le texte vient juste sous le titre. Sur un nouveau document, la barre d'outils au-dessus propose le gras, l'italique, les titres, les listes et les citations, plus l'alinéa, l'interligne et l'impression, et affiche un compteur de mots en continu ; une fois le document enregistré, ces outils sont en haut de l'assistant d'écriture.
 3. **Enregistrer** quand vous voulez. Un document enregistré se lit comme n'importe quel autre, avec traductions, audio et aides à la lecture.
 
@@ -52,7 +52,7 @@ Le bouton à curseurs ouvre l'**Assistant** : un panneau à côté de l'éditeu
 - **Réécrire** prend la phrase où se trouve votre curseur, ou un passage que vous sélectionnez (jusqu'à 4 000 caractères) : choisissez **Proposer une réécriture**. Immersive le réécrit un niveau au-dessus de votre niveau d'écriture, avec le même sens. La proposition apparaît sous le paragraphe ; **Remplacer** l'adopte, **Ignorer** laisse votre texte tel quel. Sur un téléphone, tant que l'assistant est ouvert, toucher votre texte place le curseur sans faire monter le clavier, et l'assistant s'efface pour montrer la proposition.
 - **Ton** réécrit tout votre brouillon pour une situation que vous décrivez avec vos mots dans **Réécrire ceci comme…** (« un e-mail formel à mon propriétaire au sujet du chauffage en panne »), puis **Réécrire**. La réécriture reste proche de votre niveau : c'est votre voix, ajustée. **Appliquer au document** la place dans l'éditeur, et **Exporter en .docx** la télécharge comme fichier Word (dans l'application, la feuille de partage du téléphone s'ouvre avec le fichier par-dessus l'éditeur).
 
-Votre niveau d'écriture vient de l'estimation CECR de votre dernière correction ; avant votre première correction, c'est le niveau indiqué pour la langue dans votre profil.
+Votre niveau d'écriture vient de l'estimation CECR de votre dernière correction ; avant votre première correction, c'est le niveau indiqué pour la langue dans vos réglages de langue.
 
 ## Niveau supérieur
 

@@ -89,7 +89,7 @@ Le carte di un mazzo di verbi arrivano con le loro frasi di esempio.
 Non sempre parti da un mazzo vuoto:
 
 - **Copia** un mazzo della Biblioteca o un mazzo pubblico in I miei mazzi e diventa tuo da studiare. Vedi [Gestire i mazzi](managing-decks.md).
-- **Aggiungi a un mazzo** nel lettore (dal pannello **Altro** di una parola) apre lo spazio di lavoro di un mazzo di vocabolario con la parola o la frase nella casella.
+- **Aggiungi a un mazzo** nel lettore (dai dettagli di una parola o frase) apre lo spazio di lavoro di un mazzo di vocabolario con la parola o la frase nella casella.
 - **Aggiungi a un mazzo** nella pagina di un verbo o di una forma apre uno dei tuoi mazzi di verbi con il verbo come nuova riga oppure, se non hai ancora un mazzo di verbi in quella lingua, **Nuovo mazzo di verbi** con il verbo spuntato. Vedi [Lavorare con i verbi](../verbs/working-with-verbs.md#aggiungere-un-verbo-a-un-mazzo).
 - Immersive riempie i mazzi **Il mio vocabolario**, **Dalla lettura** e **Pratica di grammatica** mentre studi. Vedi [Mazzi e ripassi](../decks.md#due-tipi-di-mazzo).
 

@@ -10,7 +10,7 @@ lang: fr
 
 Une courte référence aux endroits où la langue que vous apprenez diffère de celles que vous connaissez déjà — et où elle n'en diffère pas. C'est la Méthode des Ponts appliquée à la grammaire : seulement les points où un lecteur trébuche, chacun énoncé de la même façon dans les six langues, les formes côte à côte.
 
-Elle s'adresse à ceux qui connaissent plus d'une langue d'Immersive ; les comparaisons sont donc désactivées tant que vous ne les activez pas : **Profil → Compte → Langues → Utiliser les langues que je connais pour expliquer celle que j'apprends**. Désactivées, les pages s'ouvrent quand même, mais rien n'est mesuré par rapport à vos langues ni souligné dans vos lectures.
+Elle s'adresse à ceux qui connaissent plus d'une langue d'Immersive ; les comparaisons sont donc désactivées tant que vous ne les activez pas : dans vos [réglages de langue](../dashboard.md#vos-langues), sous **Plus de réglages de langue**, cochez **Utiliser les langues que je connais pour expliquer celle que j'apprends**. Désactivées, les pages s'ouvrent quand même, mais rien n'est mesuré par rapport à vos langues ni souligné dans vos lectures.
 
 ---
 
@@ -26,7 +26,7 @@ En pratique, cela tient en trois choses :
 
 ## Parcourir par section
 
-Ouvrez **Grammaire** et choisissez la ligne **Grammaire de la lecture** au pied de la page (ou allez sur `/grammar/reading`). La page montre vos langues à côté de celle que vous apprenez, avec **Modifier dans le profil** pour les changer. Les 26 sections sont listées par thème sous sept rubriques : Lexique, Sons et graphie, Syntaxe, Système verbal, Déterminants, Mots-outils et Morphologie. Chaque section indique combien de comparaisons elle contient et, une fois que vous avez indiqué les langues que vous connaissez, combien **diffèrent des vôtres** et combien fonctionnent **comme les vôtres**.
+Ouvrez **Grammaire** et choisissez la ligne **Grammaire de la lecture** au pied de la page (ou allez sur `/grammar/reading`). La page montre vos langues à côté de celle que vous apprenez, avec **Modifier les langues**, qui ouvre vos réglages de langue, pour les changer. Les 26 sections sont listées par thème sous sept rubriques : Lexique, Sons et graphie, Syntaxe, Système verbal, Déterminants, Mots-outils et Morphologie. Chaque section indique combien de comparaisons elle contient et, une fois que vous avez indiqué les langues que vous connaissez, combien **diffèrent des vôtres** et combien fonctionnent **comme les vôtres**.
 
 Ouvrez une section pour voir ses comparaisons. Chaque ligne nomme les langues qui diffèrent et indique **Diffère des vôtres** ou **Comme en** — la langue à vous qui fonctionne de la même façon. Les lignes marquées **Tableau de formes** sont des tableaux de conjugaison : ils ouvrent plutôt la section Verbes.
 
@@ -44,9 +44,9 @@ Plus bas, **Voir aussi** liste les comparaisons liées, et **Approfondir** renvo
 
 ## Dans vos lectures
 
-Quand une phrase d'un document contient l'une de ces constructions, le lecteur lui donne un **soulignement pointillé**. Touchez-la : la bulle montre la traduction, puis le résumé de la comparaison dans votre langue de lecture, celle de vos langues qui fonctionne de la même façon s'il y en a une, l'exemple dans vos langues, et **Ouvrir la comparaison**. La page de comparaison vous ramène à la même phrase. **Plus** ouvre la comparaison en entier sans quitter la page. Sur une page de comparaison, chaque phrase d'exemple peut être touchée dans sa propre langue, avec son propre audio.
+Quand une phrase d'un document contient l'une de ces constructions, le lecteur lui donne un **soulignement pointillé**. Touchez un de ses mots et passez la carte à **Phrase** : elle montre la traduction, puis le résumé de la comparaison dans votre langue de lecture, celle de vos langues qui fonctionne de la même façon s'il y en a une, l'exemple dans vos langues, et **Ouvrir la comparaison**. La page de comparaison vous ramène à la même phrase. Toucher la traduction ouvre la comparaison en entier sans quitter la page. Sur une page de comparaison, chaque phrase d'exemple peut être touchée dans sa propre langue, avec son propre audio.
 
-Toutes les comparaisons publiées sont soulignées, y compris celles où une langue que vous connaissez fonctionne déjà comme celle que vous apprenez : la bulle le dit alors (*Pareil qu'en espagnol*), et c'est là le réconfort, pas un manque. Les soulignements n'apparaissent qu'avec les comparaisons entre langues activées dans votre profil.
+Toutes les comparaisons publiées sont soulignées, y compris celles où une langue que vous connaissez fonctionne déjà comme celle que vous apprenez : la bulle le dit alors (*Pareil qu'en espagnol*), et c'est là le réconfort, pas un manque. Les soulignements n'apparaissent qu'avec les comparaisons entre langues activées dans vos réglages de langue.
 
 ---
 

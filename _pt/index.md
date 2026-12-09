@@ -60,7 +60,7 @@ Encontra-o em toda a aplicação:
 - A [gramática da leitura](docs/grammar/grammar-of-reading.md) trata apenas dos pontos em que a língua que está a aprender difere da sua.
 - O seu Perfil acompanha a compreensão e a produção em separado, porque a compreensão vai à frente. **Onde está**, no Início, di-lo claramente: essa diferença é o método a funcionar.
 
-As comparações entre línguas estão desativadas até as ativar (ver [Perfil → Conta](docs/profile.md#conta)); a maioria das pessoas aprende uma língua de cada vez.
+As comparações entre línguas estão desativadas até as ativar (ver [As suas línguas](docs/dashboard.md#as-suas-línguas)); a maioria das pessoas aprende uma língua de cada vez.
 
 ## Sem conta
 
@@ -86,16 +86,18 @@ Tudo é gratuito durante a beta.
 
 ## Criar uma conta
 
-1. Escolha **Registar-se**. O primeiro ecrã é a sua **grelha de idiomas**: para cada uma das seis línguas, marque **Eu falo** ou **Estou aprendendo** e escolha o seu nível, de A1 («Conheço algumas palavras e frases.») até C2 ou **Nativo**. Se estiver a aprender mais do que uma, use **Definir como idioma de aprendizagem** na que quer estudar agora. Escolha um **Idioma da interface** e prima **Continuar**.
-2. Preencha o formulário da conta (nome próprio, apelido, e-mail e uma palavra-passe com pelo menos 6 caracteres) e escolha **Criar conta**.
-3. Abra o e-mail de confirmação e siga a ligação. Não pode iniciar sessão enquanto o endereço não estiver confirmado.
-4. No primeiro início de sessão, o Immersive mostra de novo a grelha de idiomas, já preenchida, para que a possa verificar. Prima **Confirmar** e chega ao **Início**, que lhe propõe a primeira coisa a fazer. Se não tiver a certeza do seu nível, escolha antes **Não sabe o seu nível? Faça o teste de nível**: a grelha é guardada da mesma forma, e o [teste de nível](docs/profile.md#teste-de-nível) define o nível por si. É proposto quando a língua que está a aprender tem um.
+1. Escolha **Registar-se**. O ecrã pergunta **Que língua pretende aprender?**: toque na língua. Por baixo do título, uma linha indica em que língua o Immersive a explica, a do seu dispositivo («Explicado em português.»); **Alterar** escolhe outra.
+2. Escolha **Continuar com a Apple**, **Continuar com o Google** ou **Usar o meu e-mail** e introduza o seu endereço. A conta é criada de imediato e a sessão fica iniciada.
+3. Com o e-mail, o ecrã seguinte pede **O seu nome** e, se quiser, uma palavra-passe (**Palavra-passe (opcional)**). Sem palavra-passe, a sessão fica iniciada nesse dispositivo, e **Esqueceu-se da palavra-passe?**, na página de início de sessão, permite definir uma mais tarde. Escolha **Continuar** e chega ao **Início**.
+4. Com o e-mail, uma faixa no topo da aplicação pede-lhe que confirme o endereço: siga a ligação do e-mail que o Immersive lhe enviou. **Enviar de novo** volta a enviá-la. Entretanto, pode usar o Immersive.
 
-Ou escolha **Continuar com a Apple** ou **Continuar com o Google** na página de registo: o seu ID Apple ou a sua Conta Google cria a conta, já confirmada, e passa diretamente para a grelha de idiomas. Ver [A sua conta](docs/account.md#iniciar-sessão).
+Com a Apple ou o Google, a conta já fica confirmada e passa diretamente para o **Início**. Ver [A sua conta](docs/account.md#iniciar-sessão). Nas aplicações para iOS e Android, o ecrã oferece **Continuar com a Apple ou a Google**, que leva ao ecrã de início de sessão da aplicação.
+
+No **Início**, o quadro **Primeiros passos** pergunta o seu nível na língua que está a aprender, ou propõe o [teste de nível](docs/profile.md#teste-de-nível) para o descobrir. Ver [Começar](docs/getting-started.md#a-sua-primeira-sessão).
 
 Um amigo que já usa o Immersive também o pode convidar por e-mail; ver [A sua conta](docs/account.md#convites).
 
-As suas escolhas de línguas contam: o Immersive usa as línguas que conhece para comparações e dicas em toda a aplicação. Pode alterá-las a qualquer momento em [Perfil → Conta](docs/profile.md#conta).
+As suas escolhas de línguas contam: o Immersive usa as línguas que conhece para comparações e dicas em toda a aplicação. O registo guarda duas, a que aprende e aquela em que o Immersive a explica. Adicione as outras que conhece, e altere-as a qualquer momento, nas suas [definições de idioma](docs/dashboard.md#as-suas-línguas).
 
 ## Uma primeira sessão
 

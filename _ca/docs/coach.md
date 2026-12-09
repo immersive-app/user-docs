@@ -19,7 +19,7 @@ Un botó rodó del coach sura a baix a la dreta de la pantalla, tant al navegado
 - **Pregunta sobre aquest verb**: en una pàgina de verb o de forma.
 - **Pregunta sobre aquesta comparació**: en una comparació de la gramàtica de la lectura.
 - **Pregunta sobre aquest text**: el botó de xat a baix a la dreta del lector i de l'editor, i en una pàgina de correcció.
-- **Pregunta sobre això**: al plafó **Més** d'una paraula o frase al lector.
+- **Pregunta sobre això**: al detall d'una paraula o frase al lector.
 - **Pregunta sobre aquesta correcció**: a cada correcció de la teva escriptura.
 
 Escriu la pregunta i prem Retorn (Majúscules+Retorn comença una línia nova). La resposta apareix a mesura que s'escriu. En un ordinador, un xat buit ofereix algunes preguntes a **Suggeriments**, com ara «Desglossa aquesta frase» al lector o «Compara-ho amb una llengua que conec» en una nota gramatical; **Amplia** i **Redueix** canvien la mida del plafó.

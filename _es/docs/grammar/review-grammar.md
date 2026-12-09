@@ -34,7 +34,7 @@ Los ajustes de la nota también tienen el **Tamaño del texto**: la A pequeña y
 
 ### En tus idiomas
 
-Con las comparaciones activadas (**Perfil → Cuenta → Idiomas**), una nota muestra un cuadro **En tus idiomas** cuando el mismo punto tiene una nota en un idioma que conoces: «El mismo punto, en un idioma que ya conoces», a un toque. Cuando la nota pertenece a una comparación de la [gramática de la lectura](grammar-of-reading.md), el cuadro termina con una fila que la abre.
+Con las comparaciones activadas (en tus [ajustes de idioma](../dashboard.md#tus-idiomas)), una nota muestra un cuadro **En tus idiomas** cuando el mismo punto tiene una nota en un idioma que conoces: «El mismo punto, en un idioma que ya conoces», a un toque. Cuando la nota pertenece a una comparación de la [gramática de la lectura](grammar-of-reading.md), el cuadro termina con una fila que la abre.
 
 ## Ejercicios
 

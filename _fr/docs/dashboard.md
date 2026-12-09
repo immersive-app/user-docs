@@ -11,23 +11,33 @@ Une fois connecté, tout dans Immersive est à un ou deux gestes. Cette page fai
 
 ## Où vous arrivez
 
-Votre toute première connexion vous fait passer par la vérification des langues. **Confirmer** vous amène ensuite à l'**Accueil** ou, si vous avez choisi **Vous ne connaissez pas votre niveau ? Passez le test de niveau**, d'abord au [test de niveau](profile.md#test-de-niveau) (voir [Bien démarrer](../index.md#créer-un-compte)). Par la suite, la connexion vous amène aussi à l'**Accueil**, ou à la page que vous ouvriez quand Immersive vous a demandé de vous connecter. Le logo Immersive mène à la **bibliothèque de verbes**.
+Après l'inscription, vous arrivez sur l'**Accueil**, où l'encadré **Premiers pas** vous demande votre niveau (voir [Créer un compte](../index.md#créer-un-compte)). Par la suite, la connexion vous amène aussi à l'**Accueil**, ou à la page que vous ouvriez quand Immersive vous a demandé de vous connecter. Le logo Immersive mène à la **bibliothèque de verbes**.
 
 ## Les onglets
 
 Sur un ordinateur, les onglets s'alignent en haut de la page ; sur un téléphone ou une tablette, ils occupent une barre en bas de l'écran, à portée de pouce. Dans l'app, sur un iPad à l'horizontale ou sur un grand iPad, ils s'alignent en haut :
 
-- **Paquets** : vos paquets, la Bibliothèque de paquets et votre historique des révisions. Voir [Paquets et révisions](decks.md).
-- **Documents** : les textes que vous lisez ou écrivez, plus la Bibliothèque de documents. Voir [Documents](documents.md).
 - **Grammaire** : des fiches par niveau CECR, l'entraînement et la grammaire de la lecture. Voir [Grammaire](grammar.md).
-- **Verbes** : tableaux de conjugaison, audio et phrases d'exemple. Voir [Verbes](verbs.md).
+- **Paquets** : vos paquets, la Bibliothèque de paquets et votre historique des révisions. Voir [Paquets et révisions](decks.md).
 - **Accueil** : votre plan d'étude, avec ce qu'il y a à faire ; **Progression**, **Vocabulaire**, **Activité**, **Évaluer** et **Compte** sont derrière son menu. Voir [Profil et progression](profile.md).
+- **Lecture** : vos livres, les textes que vous lisez ou écrivez, et la Bibliothèque de textes. Voir [Documents](documents.md).
+- **Verbes** : tableaux de conjugaison, audio et phrases d'exemple. Voir [Verbes](verbs.md).
 
 L'onglet de la section où vous vous trouvez est mis en évidence.
 
-## La paire de langues
+## Vos langues
 
-Le bouton **en | fr** de la barre de navigation montre la langue que vous apprenez et celle dans laquelle l'application vous parle. Touchez-le pour changer l'une ou l'autre : **J'apprends** bascule entre les langues que vous apprenez, **Je parle** définit votre langue d'affichage. Chaque choix est enregistré aussitôt. Les deux mêmes réglages se trouvent dans **Profil → Compte → Langues**, où vous pouvez aussi masquer le bouton.
+La barre de navigation montre la langue que vous apprenez et votre niveau, par exemple **English B1**. Dans les applications iOS et Android, ils sont en haut de l'**Accueil**, et **Langues**, dans le menu **…** de l'Accueil, ouvre les mêmes réglages. Touchez-les pour ouvrir **Choisir les langues** :
+
+- **Langue d'apprentissage** passe à une autre de vos langues, ou en ajoute une. Chaque langue que vous ajoutez est au niveau A1 au départ.
+- **Langue d'affichage** est la langue dans laquelle Immersive vous parle.
+
+Chaque choix est enregistré aussitôt. **Plus de réglages de langue** affiche le reste :
+
+- Une tuile pour chacune des six langues, avec votre niveau. Touchez-en une pour choisir son niveau (**Natif**, ou de A1 à C2) et **Sauvegarder**, ou pour **Retirer** la langue.
+- **Utiliser les langues que je connais pour expliquer celle que j'apprends** active les comparaisons entre langues : l'encadré *Dans vos langues* des fiches de grammaire et des formes verbales, les équivalents dans les six langues du lecteur, et la [grammaire de la lecture](grammar/grammar-of-reading.md) avec ses soulignements pointillés. L'option est désactivée tant que vous ne la cochez pas, et enregistrée dès que vous la cochez : la plupart des gens apprennent une langue à la fois.
+
+L'interface utilise la variété européenne de chaque langue ; voir [Variétés de langue](language-varieties.md).
 
 ## Le menu du compte
 

@@ -15,20 +15,20 @@ Inicio es donde empiezas: tu plan de estudio, con lo único que hay que hacer ah
 
 Inicio es tu plan de estudio, con lo único que hay que hacer ahora.
 
-- **Arriba**, el idioma que aprendes y tu nivel (**Elige nivel** mientras no tengas uno): tócalo para cambiar de nivel. Al lado, cuántas tarjetas tienes pendientes en tus mazos.
+- **Arriba**, cuántas tarjetas tienes pendientes en tus mazos. En las aplicaciones de iOS y Android aparecen primero el idioma que aprendes y tu nivel, que abren tus [ajustes de idioma](dashboard.md#tus-idiomas); en un navegador, están en la barra de navegación.
 - **Un botón principal.** Con tarjetas pendientes en tus mazos, **Repasar 3 tarjetas** abre el mazo que más tiene. Sin nada pendiente, **Continuar** abre la nota de gramática por la que vas (**Empezar** mientras eres nuevo). Los ejercicios de gramática pendientes no se cuentan aquí: **Continuar** lleva a la nota en la que están. Una prueba de nivel sin terminar ocupa el lugar del botón, con **Seguir con la prueba**.
 - **Seguir leyendo**, solo mientras lees un libro o un texto: una fila que lo abre donde lo dejaste.
 - **Primeros pasos**, en tus primeros días, encima del plan.
 - **Tu plan**: las diez notas de gramática que más vale la pena estudiar ahora, con **Practicar con tu plan**. Ver [Tu plan](grammar.md#tu-plan).
-- **Gramática por nivel**: una línea de A1 a C1, cada nivel con un círculo que se llena a medida que crece tu dominio. Abre el mapa de gramática en la página de Gramática.
+- **Gramática por nivel**: una línea de A1 a C1, cada nivel con un círculo que se llena a medida que crece tu dominio. Abre la página de Gramática.
 
 En el ordenador, Inicio tiene dos columnas: el plan a la izquierda; el botón principal, Seguir leyendo y Gramática por nivel a la derecha.
 
-En la app de iOS, **Escanear**, arriba en Inicio, abre las acciones de la cámara: **Escanear una página** (en un texto nuevo), **Escanear el código de un compañero** y **Mostrar mi código** (ver [Evaluar](#evaluar)).
+En la app de iOS, **Escanear**, arriba en Inicio, abre las acciones de la cámara: **Escanear una página** (ver [Escanear una página](documents/reading-documents.md#escanear-una-página)), **Escanear el código de un compañero** y **Mostrar mi código** (ver [Evaluar](#evaluar)).
 
 ### Prueba de nivel
 
-La prueba de nivel averigua tu nivel en el idioma que aprendes, para que no tengas que adivinarlo. Se ofrece cuando las notas de gramática de ese idioma tienen ejercicios suficientes: en **Primeros pasos**, en Inicio, mientras no tengas nivel, y en la cuadrícula de idiomas de tu primer inicio de sesión (**¿No sabes tu nivel? Haz la prueba de nivel**).
+La prueba de nivel averigua tu nivel en el idioma que aprendes, para que no tengas que adivinarlo. Se ofrece cuando las notas de gramática de ese idioma tienen ejercicios suficientes: en **Primeros pasos**, en Inicio, mientras no tengas nivel.
 
 - Empieza en A1 y hace hasta cinco preguntas por nivel, una a una, sacadas de las notas de gramática de ese nivel. Son tus propias tarjetas de gramática, creadas en **Práctica de gramática** igual que lo hace un test (ver [Ponte a prueba](grammar/grammar-practice.md#ponte-a-prueba)): elige una opción o escribe la respuesta y pulsa **Comprobar**. **Saltar** se salta una pregunta que no sepas.
 - Un nivel queda superado cuando respondes al menos a tres de sus preguntas y al menos tres de cada cinco respuestas son correctas. Entonces empieza el siguiente nivel, hasta C1, así que las preguntas se vuelven más difíciles mientras sigas el ritmo; un nivel no superado termina la prueba. Como mucho son 25 preguntas.
@@ -37,7 +37,7 @@ La prueba de nivel averigua tu nivel en el idioma que aprendes, para que no teng
 
 El resultado, **Tu nivel**, muestra el nivel en el que quedas: el último nivel superado contando desde A1, o A1 si no superaste ninguno. Se guarda enseguida como tu nivel en ese idioma, del que parten Inicio y la página de Gramática. **Por nivel** lista cada nivel preguntado, con cuántas acertaste y cuántas respondiste, **Superado** o **Todavía no**. Cada pregunta que has respondido es ahora una tarjeta en tus mazos y vuelve para repasar como cualquier otra.
 
-Una vez indicado tu nivel, el idioma y el nivel de arriba en Inicio abren un cuadro para cambiarlo a mano.
+Para cambiar tu nivel a mano, abre tus [ajustes de idioma](dashboard.md#tus-idiomas), luego **Más ajustes de idioma**, y toca la ficha del idioma.
 
 ## Progreso
 
@@ -80,7 +80,6 @@ Todo lo administrativo vive aquí:
 - **Cuenta** — nombre, apellido y **Cómo dirigirnos a ti**. Aquí se muestra tu dirección de correo electrónico.
   Cómo dirigirnos a ti es opcional: **No indicado** (la opción por defecto), **Femenino** o **Masculino**. Algunos idiomas cambian las palabras según la persona de la que hablan, como el francés *prêt* y *prête*; esta opción fija la forma que se usa contigo.
 - **Perfil** — ubicación y foto de perfil.
-- **Idiomas** — una ficha por cada uno de los seis idiomas con tu nivel; toca una para indicar si lo hablas o lo estás aprendiendo, y a qué nivel. Bajo la cuadrícula, **Idioma de aprendizaje** e **Idioma de visualización** son el par que muestra la barra de navegación, y un interruptor oculta ese botón si lo prefieres. **Usar las lenguas que conozco para explicar la que estoy aprendiendo** activa las comparaciones entre lenguas: el cuadro *En tus idiomas* de las notas de gramática y de las formas verbales, los equivalentes en seis idiomas del lector y la [gramática de la lectura](grammar/grammar-of-reading.md) con sus subrayados de puntos. Está desactivado por defecto — la mayoría aprende una lengua a la vez. Qué variedad de cada idioma usa la interfaz está en [Variedades de idioma](language-varieties.md).
 - **Voces**, solo en una cuenta premium — **Voces premium** pone las voces de ElevenLabs en frases, palabras y formas verbales en lugar de las habituales. El clip se crea la primera vez que lo reproduces; hasta entonces oyes la voz habitual. Al activarlo, una voz premium pasa a ser la **Voz de lectura** del lector en cada idioma que la tenga, y allí puedes seguir eligiendo otra; al desactivarlo vuelven las voces habituales.
 - **Correos** — en **Correos de aprendizaje**, cada cuánto recibes recordatorios, tu progreso y tus logros: **Cada semana** (por defecto), **Cada dos semanas**, **Cada mes** o **Desactivados**, con **Mantener esta frecuencia** y **Guardar**. Aquí aparece una línea cuando los correos se han espaciado o detenido porque varios no han tenido respuesta; elegir una frecuencia los reanuda. Ver [Tu cuenta](account.md#correos-de-aprendizaje).
 - **Tema** — el estilo de Immersive: **Clásico**, **Papel**, **Tranquilo** o **Solarized**, cada uno con una **Apariencia** **Claro**, **Oscuro** o **Sistema** (la de tu dispositivo). Se guarda al elegir. Los controles de lectura ofrecen la misma opción.

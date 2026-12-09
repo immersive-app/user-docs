@@ -42,13 +42,19 @@ El recuadro desaparece cuando has hecho los tres pasos, o al cabo de dos semanas
 
 Cinco pestañas, en este orden. En un ordenador van arriba; en un móvil o una tableta, en una barra abajo.
 
-- **Inicio**: qué hacer a continuación, el recuadro Primeros pasos durante tus primeros días, tu plan y las notas de gramática por nivel. Su menú lleva a Progreso, Vocabulario, Actividad, Evaluar y Cuenta. Ver [Perfil y progreso](profile.md).
 - **Gramática**: las notas por nivel, con sus ejercicios y la práctica. Ver [Gramática](grammar.md).
 - **Mazos**: tus mazos, la Biblioteca de mazos y tu historial de repasos. Ver [Mazos y repasos](decks.md).
+- **Inicio**: qué hacer a continuación, el recuadro Primeros pasos durante tus primeros días, tu plan y tu gramática por nivel. Su menú lleva a Progreso, Vocabulario, Actividad, Evaluar y Cuenta. Ver [Perfil y progreso](profile.md).
 - **Lectura**: tus libros y documentos, y la Biblioteca de textos. Ver [Documentos](documents.md).
 - **Verbos**: tablas de conjugación con audio y frases de ejemplo. Ver [Verbos](verbs.md).
 
 Con el botón redondo de la esquina inferior derecha puedes preguntarle al coach sobre lo que estás viendo. Ver [Coach](coach.md).
+
+## Las aplicaciones
+
+Immersive funciona en tu navegador, en cualquier dispositivo. En un móvil, añádelo a tu pantalla de inicio y se abrirá a pantalla completa, como una aplicación. Los distintivos de App Store y Google Play, al pie de las páginas públicas de Immersive, abren una página con los pasos, en Safari para iPhone o en Chrome para Android; cuando el navegador lo ofrece, **Instalar Immersive** lo hace con un toque.
+
+Las aplicaciones para iPhone y Android están en beta. **Únete a la beta**, en la misma página, pide una invitación: primero inicias sesión o creas una cuenta, y después la página indica que ya la has pedido. Las invitaciones llegan por correo. La aplicación para iPhone se instala con TestFlight, la aplicación de Apple para probar versiones beta, y la de Android desde Google Play.
 
 ## Correos
 

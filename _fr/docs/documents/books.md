@@ -10,11 +10,11 @@ lang: fr
 
 Un livre est un texte long en chapitres : un roman, un recueil de nouvelles, un manuel. Vous le lisez un chapitre à la fois, dans le même lecteur que n'importe quel document, avec la même traduction au toucher, les mêmes aides et la **Lecture à voix haute**. Immersive garde votre place, et vous ouvrez le livre là où vous l'avez laissé.
 
-Les livres sont listés en premier sur la page **Documents**, au-dessus de vos documents et de la **Bibliothèque**. Les chapitres d'un livre ne figurent pas parmi vos documents : vous y accédez par le livre. Un livre est privé : vous seul le voyez.
+Les livres sont listés en premier sur la page **Lecture**, au-dessus de vos documents et de la **Bibliothèque**. Les chapitres d'un livre ne figurent pas parmi vos documents : vous y accédez par le livre. Un livre est privé : vous seul le voyez.
 
 ## Ajouter un livre
 
-1. Sur **Documents**, choisissez **Ajouter un livre** dans la section **Livres**. Le menu **…** en haut de la page le propose aussi.
+1. Sur **Lecture**, choisissez **Ajouter un livre** dans la section **Livres**. Le menu **…** en haut de la page le propose aussi.
 2. **Importer un fichier** (**Choisissez un fichier**, ou sur un ordinateur déposez-en un sur la zone : EPUB, texte, Markdown ou PDF, jusqu'à 25 Mo), ou **Coller un lien Project Gutenberg**. L'un ou l'autre, pas les deux.
 3. **Titre** et **Auteur** sont facultatifs. Laissés vides, ils viennent du fichier.
 4. **Ajouter le livre**. La page du livre s'ouvre.
@@ -33,13 +33,13 @@ Vous pouvez ajouter un livre par lien à la fois, et jusqu'à dix en 24 heures. 
 
 ## Importation
 
-La page du livre montre l'importation au fur et à mesure : elle lit d'abord le fichier, puis prépare les chapitres (« Préparation du chapitre 4 sur 24 »). Vous pouvez commencer à lire les chapitres prêts ; les autres indiquent **En attente**. Sur la page **Documents**, le livre affiche **Import en cours…** jusqu'à la fin.
+La page du livre montre l'importation au fur et à mesure : elle lit d'abord le fichier, puis prépare les chapitres (« Préparation du chapitre 4 sur 24 »). Vous pouvez commencer à lire les chapitres prêts ; les autres indiquent **En attente**. Sur la page **Lecture**, le livre affiche **Import en cours…** jusqu'à la fin.
 
 Si l'importation échoue, la page dit pourquoi. **Réessayer** importe le même fichier depuis le début.
 
 ## Lire
 
-Sur la page **Documents**, la ligne d'un livre montre où vous en êtes, avec **Commencer** pour un nouveau livre et **Continuer** pour un livre en cours. Touchez la ligne pour la page du livre : la couverture, la table des matières et l'entrée, **Lire le chapitre 1** ou **Continuer**. Un livre affiche **Continuer** dès le premier chapitre ouvert. **Documents**, au-dessus du titre, ramène à la page Documents avec le livre mis en évidence.
+Sur la page **Lecture**, la ligne d'un livre montre où vous en êtes, avec **Commencer** pour un nouveau livre et **Continuer** pour un livre en cours. Touchez la ligne pour la page du livre : la couverture, la table des matières et l'entrée, **Lire le chapitre 1** ou **Continuer**. Un livre affiche **Continuer** dès le premier chapitre ouvert. **Lecture**, au-dessus du titre, ramène à la page Lecture avec le livre mis en évidence.
 
 Un chapitre s'ouvre dans le lecteur :
 

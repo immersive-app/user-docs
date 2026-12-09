@@ -19,7 +19,7 @@ Un pulsante rotondo del coach galleggia in basso a destra dello schermo, nel bro
 - **Chiedi di questo verbo**: nella pagina di un verbo o di una forma.
 - **Chiedi di questo confronto**: in un confronto della grammatica della lettura.
 - **Chiedi di questo testo**: il pulsante della chat in basso a destra nel lettore e nell'editor, e nella pagina di una correzione.
-- **Chiedi di questo**: nel pannello **Altro** di una parola o di una frase, nel lettore.
+- **Chiedi di questo**: nei dettagli di una parola o di una frase, nel lettore.
 - **Chiedi di questa correzione**: su ogni correzione della tua scrittura.
 
 Scrivi la tua domanda e premi Invio (Maiusc+Invio va a capo). La risposta compare man mano che viene scritta. Su un computer, una chat vuota propone alcune domande tra i **Suggerimenti**, come «Scomponi questa frase» nel lettore o «Confrontalo con una lingua che conosco» in una nota di grammatica; **Espandi** e **Riduci** cambiano le dimensioni del pannello.

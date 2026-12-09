@@ -13,7 +13,7 @@ Il tuo Vocabolario è l'elenco delle parole e delle frasi che hai consultato men
 
 - **Toccando una parola.** Toccare una parola della lingua che stai imparando per vederne la traduzione (nel lettore, in una nota di grammatica, nelle frasi di esempio della pagina di un verbo, in un confronto) la registra e ne fa subito una carta del tuo mazzo Il mio vocabolario, con la frase in cui l'hai toccata. I tocchi su una carta di ripasso o in un esercizio fanno parte della risposta e non aggiungono nulla.
 - **Toccando una frase** la registri, senza farne una carta.
-- **Salvandola.** **Salva nel vocabolario**, nel pannello **Altro** di una parola o di una frase, la registra e la contrassegna come salvata, e così ne fa anche una carta.
+- **Salvandola.** **Salva nel vocabolario**, nei dettagli di una parola o di una frase (nel lettore, tocca la traduzione sulla sua scheda), la registra e la contrassegna come salvata, e così ne fa anche una carta.
 - **Ripassandola.** Conta anche una carta parola o frase ripassata in un mazzo: **Ancora** o **Difficile** come sbagliata, **Bene** o **Facile** come ripassata.
 
 Ogni voce ricorda quante volte l'hai vista, sbagliata e ripassata, così l'elenco funziona anche da registro di ciò che continui a consultare.
@@ -22,7 +22,7 @@ Ogni voce ricorda quante volte l'hai vista, sbagliata e ripassata, così l'elenc
 
 Il mio vocabolario è un mazzo di vocabolario come gli altri, uno per ogni lingua che impari, elencato in I miei mazzi. Una parola diventa una carta parola con la sua frase come esempio; una frase salvata diventa una carta frase. Una parola che è già una carta non viene aggiunta due volte.
 
-Quando un tocco ha appena fatto di una parola una carta, il suo pannello **Altro** dice **Aggiunto**, con **Annulla** per toglierla. Una parola che togli, scarti o elimini non viene più aggiunta da un tocco; solo **Salva** la riporta.
+Quando un tocco ha appena fatto di una parola una carta, la sua scheda e i suoi dettagli dicono **Aggiunto**, con **Annulla** per toglierla. Una parola che togli, scarti o elimini non viene più aggiunta da un tocco; solo **Salva** la riporta.
 
 ## Sfogliare il tuo elenco
 

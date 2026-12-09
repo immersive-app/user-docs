@@ -60,7 +60,7 @@ Vedi [Leggere le note grammaticali](grammar/review-grammar.md).
 
 Se conosci già una o più delle sei lingue di Immersive, Grammatica può mostrarti anche dove la lingua che stai imparando **differisce da quelle che conosci**: i punti in cui un lettore inciampa, e nient'altro. È la *grammatica della lettura*: il [Metodo Ponte](grammar/grammar-of-reading.md#il-metodo-ponte) applicato alla grammatica, un breve riferimento organizzato per argomenti e non per livello.
 
-È disattivata finché non la attivi. In **Profilo → Account**, sotto **Lingue**, spunta **Usa le lingue che conosco per spiegare quella che sto imparando** e scegli **Salva le lingue**. Da quel momento:
+È disattivata finché non la attivi. Apri le tue [impostazioni della lingua](dashboard.md#le-tue-lingue), scegli **Altre impostazioni della lingua** e spunta **Usa le lingue che conosco per spiegare quella che sto imparando**: si salva appena la spunti. Da quel momento:
 
 - una riga **Grammatica della lettura** («Cosa cambia quando leggi il francese») compare in fondo alla pagina Grammatica, con quanti confronti differiscono dalle tue lingue e quanti funzionano come loro;
 - le note di grammatica che appartengono a un confronto mostrano un accesso ad esso sotto **Nelle tue lingue**;

@@ -19,7 +19,7 @@ Um botão redondo do coach flutua no canto inferior direito do ecrã, tanto no b
 - **Perguntar sobre este verbo**: numa página de verbo ou de forma.
 - **Perguntar sobre esta comparação**: numa comparação da gramática da leitura.
 - **Perguntar sobre este texto**: o botão de conversa no canto inferior direito do leitor e do editor, e numa página de correção.
-- **Perguntar sobre isto**: no painel **Mais** de uma palavra ou frase, no leitor.
+- **Perguntar sobre isto**: no detalhe de uma palavra ou frase, no leitor.
 - **Perguntar sobre esta correção**: em cada correção da sua escrita.
 
 Escreva a sua pergunta e prima Enter (Shift+Enter começa uma linha nova). A resposta aparece à medida que é escrita. Num computador, uma conversa vazia oferece algumas perguntas em **Sugestões**, como «Decompõe esta frase» no leitor ou «Compara com uma língua que conheço» numa nota de gramática; **Ampliar** e **Reduzir** mudam o tamanho do painel.

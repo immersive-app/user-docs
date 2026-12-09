@@ -42,13 +42,19 @@ O quadro desaparece quando tiver feito os três passos, ou ao fim de duas semana
 
 Cinco separadores, por esta ordem. Num computador ficam em cima; num telemóvel ou num tablet, numa barra em baixo.
 
-- **Início**: o que fazer a seguir, o quadro Primeiros passos nos primeiros dias, o seu plano e as notas de gramática por nível. No menu do Início, pode aceder a Progresso, Vocabulário, Atividade, Avaliar e Conta. Ver [Perfil e Progresso](profile.md).
 - **Gramática**: as notas por nível, com os respetivos exercícios e a prática. Ver [Gramática](grammar.md).
 - **Baralhos**: os seus baralhos, a Biblioteca de baralhos e o histórico das suas revisões. Ver [Baralhos e Revisões](decks.md).
+- **Início**: o que fazer a seguir, o quadro Primeiros passos nos primeiros dias, o seu plano e a sua gramática por nível. No menu do Início, pode aceder a Progresso, Vocabulário, Atividade, Avaliar e Conta. Ver [Perfil e Progresso](profile.md).
 - **Leitura**: os seus livros e documentos, e a Biblioteca de textos. Ver [Documentos](documents.md).
 - **Verbos**: tabelas de conjugação com áudio e frases de exemplo. Ver [Verbos](verbs.md).
 
 Use o botão redondo no canto inferior direito para fazer perguntas ao coach sobre o que está a ver. Ver [Coach](coach.md).
+
+## As aplicações
+
+O Immersive funciona no seu navegador, em qualquer dispositivo. Num telemóvel, adicione-o ao ecrã principal e passa a abrir em ecrã inteiro, como uma aplicação. Os emblemas da App Store e do Google Play, no fundo das páginas públicas do Immersive, abrem uma página com os passos, no Safari para iPhone ou no Chrome para Android; quando o navegador o oferece, **Instalar o Immersive** fá-lo com um toque.
+
+As aplicações para iPhone e Android estão em beta. **Participar na beta**, na mesma página, pede um convite: primeiro inicia sessão ou cria uma conta, e depois a página indica que já o pediu. Os convites chegam por e-mail. A aplicação para iPhone instala-se com o TestFlight, a aplicação da Apple para testar versões beta, e a de Android a partir do Google Play.
 
 ## E-mails
 

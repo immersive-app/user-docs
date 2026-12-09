@@ -1,6 +1,6 @@
 ---
 title: Leggere documenti
-description: Portare dentro un testo, toccare parole e frasi, il pannello Altro, gli aiuti alla lettura, le impostazioni di lettura e Leggi ad alta voce.
+description: Portare dentro un testo, scansionare una pagina, toccare parole e frasi, la scheda Parola e Frase, gli aiuti alla lettura, le impostazioni di lettura e Leggi ad alta voce.
 parent: Documenti
 nav_order: 1
 lang: it
@@ -12,7 +12,7 @@ Il lettore è costruito su un principio: riesci quando capisci il testo, non qua
 
 ## Portare dentro un testo
 
-1. Apri **Documenti** e scegli **+** (**Crea un nuovo documento**). Se non hai ancora documenti, la pagina offre **Carica un documento** e **Oppure parti da una pagina bianca**; entrambi aprono lo stesso editor.
+1. Apri **Lettura** e scegli **+** (**Crea un nuovo documento**). Se non hai ancora documenti, la pagina offre **Carica un documento** e **Oppure parti da una pagina bianca**; entrambi aprono lo stesso editor.
 2. Aggiungi il testo: scrivilo o incollalo, oppure usa **Importa da un file**. Sono accettati testo, Markdown, PDF e foto di una pagina (JPEG, PNG, WebP), fino a 10 MB. Se scegli un file quando c'è già del testo, Immersive ti chiede quale tenere. Il titolo è facoltativo: se lo lasci vuoto, viene dal nome del file o dalla prima riga del testo.
 3. **Salva**. Immersive trasforma il testo in parole e frasi da toccare, e ci vogliono pochi secondi: il lettore dice «Preparazione del tuo testo» e mostra il testo da solo quando è pronto, senza ricaricare. Un file importato viene prima letto. I PDF scansionati e le foto vengono letti dall'IA, e il lettore lo dice sopra il testo: confrontalo con la pagina.
 
@@ -20,27 +20,41 @@ Non hai un testo tuo sottomano? Apri la **Biblioteca** per testi con livello e c
 
 Per un libro intero, letto a capitoli, usa invece **Aggiungi un libro**: vedi [Libri](books.md).
 
+## Scansionare una pagina
+
+Per leggere una pagina stampata, fotografala. **Scansiona una pagina**, sotto **Importa da un file** quando crei un documento, apre la schermata **Scansiona una pagina**; nell'app iOS la apre anche **Scansiona**, in cima alla Home.
+
+- Nell'app iOS, lo scanner di pagine si apre subito: la fotocamera trova la pagina, la ritaglia e la raddrizza. Dove lo scanner non è disponibile, in un browser o in una versione precedente dell'app, al suo posto c'è **Scatta una foto**.
+- **Scegli una foto o un PDF** ne prende una dalle tue foto o dai tuoi file, fino a 10 MB.
+
+L'immagine viene inviata subito: non c'è un titolo da compilare né **Salva**. «Invio della tua pagina…» ne mostra l'avanzamento, con **Riprova** se l'invio non è riuscito. Il nuovo documento si chiama «Foto,» seguito dalla data e dall'ora, e si apre nel lettore, che mostra «Lettura della tua pagina…» mentre l'IA legge il testo. Controlla il testo con la pagina.
+
 ## Leggere
 
 Apri un documento per leggerlo. Sotto il titolo vedi la sua traduzione nella tua lingua.
 
-- **Tocca** una parola: in fondo allo schermo si apre una scheda con la traduzione, un pulsante **altoparlante** e **Altro**. Se serve, il testo sale perché la parola resti in vista sopra la scheda.
-- **La frase**, in fondo alla scheda, mostra la traduzione della frase in cui si trova la parola, con il suo altoparlante e **Altro**.
-- **Tocca di nuovo** per sentire la parola letta ad alta voce. Toccando altrove la scheda si chiude.
-- Quando il tuo tocco fa della parola una scheda, la scheda dice **Aggiunto**, con **Annulla** per toglierla. Quando la parola ha un sosia in una lingua che conosci, la scheda lo mostra anche.
+- **Tocca** una parola: in fondo allo schermo si apre una scheda. Se serve, il testo sale perché la parola resti in vista sopra la scheda.
+- **Parola** e **Frase**, in cima alla scheda, cambiano ciò che mostra: la traduzione della parola, o quella della frase in cui si trova, ciascuna con un pulsante **altoparlante**. La scheda tiene il lato che hai scelto, per la parola successiva e negli altri tuoi testi.
+- **Tocca la traduzione** per aprirne i dettagli (vedi sotto).
+- **Tocca di nuovo** per sentire ciò che mostra la scheda: la parola, o la sua frase. Toccando altrove la scheda si chiude.
+- Quando il tuo tocco fa della parola una scheda, la scheda dice **Aggiunto**, con **Annulla** per toglierla, su entrambi i lati. Quando la parola ha un sosia in una lingua che conosci, la scheda lo mostra anche.
 - Ogni parola e frase che consulti viene registrata nel tuo [Vocabolario](../vocabulary.md), e una parola che tocchi diventa una carta del tuo mazzo **Il mio vocabolario**, con la sua frase.
 
-## Il pannello Altro
+## I dettagli di una parola o frase
 
-**Altro** apre tutti i dettagli di una parola o di una frase:
+Tocca la traduzione sulla scheda per aprire tutti i dettagli della parola o della frase:
 
-- **Traduzione**, con **Ascolta**. Per una parola, **Ascolta nel contesto** riproduce la sua frase, mostrata con la parola evidenziata.
+- **Traduzione**, con **Ascolta**.
 - **Aiuto alla lettura**, quando la parola o la frase ne ha uno.
 - **Grammatica della lettura**, quando la frase contiene una costruzione che tratta, con un link al confronto.
 - **Nelle sei lingue**: gli equivalenti della parola in tutte e sei le lingue, le tue in inchiostro pieno.
 - **Salva nel vocabolario** la contrassegna come salvata nel tuo Vocabolario e ne fa una carta di **Il mio vocabolario**. Per una parola che il tuo tocco ha appena reso una carta, dice **Aggiunto**, con **Annulla** per togliere la carta.
 - **Aggiungi a un mazzo** elenca i tuoi mazzi in questa lingua; scegli un mazzo di vocabolario per aprire il suo spazio di lavoro con la parola o la frase nella casella, oppure inizia un **Nuovo mazzo**.
 - **Chiedi di questo** apre il [Coach](../coach.md) con la parola o la frase sotto gli occhi.
+
+Sulle carte di ripasso, nelle note e in **Il mio vocabolario**, la scheda di una parola mantiene una riga **Altro** che apre gli stessi dettagli. Lì, i dettagli di una parola mostrano anche la sua frase, con **Ascolta nel contesto**.
+
+Su un telefono, **Salva nel vocabolario** e **Aggiungi a un mazzo** diventano **Salva** e **A un mazzo**.
 
 ## Aiuti alla lettura
 
@@ -54,14 +68,14 @@ Su una parola:
 - **Già visto**: collega una parola al punto in cui è comparsa per la prima volta nel testo.
 - **Si può saltare**: il senso generale resta anche senza.
 
-Su una frase, i cui aiuti compaiono sotto **La frase** nella scheda di una qualsiasi delle sue parole:
+Su una frase, i cui aiuti compaiono sul lato **Frase** della scheda di una qualsiasi delle sue parole:
 
 - **Si può saltare** su una frase intera.
-- Una **sottolineatura punteggiata** segna una frase con una costruzione trattata dalla [grammatica della lettura](../grammar/grammar-of-reading.md). Tocca una delle sue parole, poi **La frase**, per il confronto: se qui la lingua che stai imparando differisce dalle tue o funziona allo stesso modo, con un link al confronto completo. Quella pagina ti riporta alla stessa frase.
+- Una **sottolineatura punteggiata** segna una frase con una costruzione trattata dalla [grammatica della lettura](../grammar/grammar-of-reading.md). Tocca una delle sue parole e passa a **Frase** per il confronto: se qui la lingua che stai imparando differisce dalle tue o funziona allo stesso modo, con un link al confronto completo. Quella pagina ti riporta alla stessa frase.
 
 **Aiuti** nelle impostazioni di lettura passa tra **Completa** e **Leggera**; Leggera tiene solo gli aiuti più importanti. Gli aiuti sfumano man mano che il tuo livello sale (i principianti ne vedono molti, i lettori avanzati pochi), e una lingua che hai indicato come nativa non ne ha. Gli aiuti vengono preparati in background, quindi un documento appena aggiunto può mostrarli un po' più tardi.
 
-Gli equivalenti nelle sei lingue e le sottolineature punteggiate fanno parte dei confronti tra lingue, disattivati finché non li attivi in **Profilo → Account → Lingue**.
+Gli equivalenti nelle sei lingue e le sottolineature punteggiate fanno parte dei confronti tra lingue, disattivati finché non li attivi nelle tue [impostazioni della lingua](../dashboard.md#le-tue-lingue).
 
 Quando riveli una parola intuibile, Immersive crea una carta di ripasso da quel momento (la frase con la parola lasciata in bianco) in un mazzo **Dalla lettura** per la lingua, così le tue scoperte di lettura tornano come ripassi.
 
@@ -88,7 +102,7 @@ Immersive ricorda dimensione del testo, interlinea, rientro, densità degli aiut
 
 ## Segnalibri
 
-L'icona del segnalibro in cima al lettore (nell'app, nella barra in cima allo schermo) contrassegna il documento; **Solo con segnalibro**, nel menu **…** in cima alla pagina Documenti, elenca poi solo i documenti che hai salvato tra i segnalibri.
+L'icona del segnalibro in cima al lettore (nell'app, nella barra in cima allo schermo) contrassegna il documento; **Solo con segnalibro**, nel menu **…** in cima alla pagina Lettura, elenca poi solo i documenti che hai salvato tra i segnalibri.
 
 ## Domande
 

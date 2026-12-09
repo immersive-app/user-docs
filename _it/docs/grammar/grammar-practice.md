@@ -44,7 +44,7 @@ Se non hai ancora carte di grammatica, la pagina di ripasso dice **Ancora nessun
 
 ## Mettiti alla prova
 
-Un test verifica in una volta sola un intero livello o un'intera area. **Mettiti alla prova** si trova nella pagina di un livello e in quella di un'area, sotto il pulsante principale, quando c'è qualcosa da chiederti. Dove la grammatica è mostrata per livello (**Per livello e area** nella pagina Grammatica, su uno schermo più largo; **Grammatica per livello** in [Profilo → Home](../profile.md#home)), ogni livello ha anche il suo **Mettiti alla prova sul B1**: il pulsante con il segno di spunta accanto alla padronanza del livello oppure, su un telefono, il link accanto ad **Apri B1** quando apri il livello.
+Un test verifica in una volta sola un intero livello o un'intera area. **Mettiti alla prova** si trova nella pagina di un livello e in quella di un'area, sotto il pulsante principale, quando c'è qualcosa da chiederti. Su un computer con il mouse, **Per livello e area**, nella pagina Grammatica, ha anche un **Mettiti alla prova al livello B1** per ogni livello: il pulsante con il segno di spunta accanto alla padronanza del livello.
 
 Un test ha fino a dieci domande, tutte in una pagina. Sono le tue carte di grammatica per le note del livello o dell'area: una nota per domanda finché le note bastano, con tipi di esercizio diversi. Per una nota di cui non hai ancora carte, il test prima le crea in **Pratica di grammatica**, come fa **Pratica**. Alle domande a scelta rispondi scegliendo un'opzione, alle altre scrivendo la risposta. Durante il test non ci sono suggerimenti né coach.
 
@@ -58,7 +58,7 @@ Ogni risposta conta come un ripasso della sua carta, valutato come in un ripasso
 
 ## A che punto sei
 
-Ogni ripasso aggiorna la tua padronanza della nota, della sua area e del suo livello, mostrata nella pagina Grammatica e in ogni nota. In [Profilo → Home](../profile.md#home), **Grammatica per livello** mostra la tua padronanza di ogni livello e quante delle sue carte di grammatica sono da ripassare.
+Ogni ripasso aggiorna la tua padronanza della nota, della sua area e del suo livello, mostrata nella pagina Grammatica e in ogni nota. In [Profilo → Home](../profile.md#home), **Grammatica per livello** mostra la tua padronanza di ogni livello e apre la pagina Grammatica.
 
 ## Per approfondire
 

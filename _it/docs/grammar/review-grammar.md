@@ -34,7 +34,7 @@ Le impostazioni della nota contengono anche la **Dimensione del testo**: la A pi
 
 ### Nelle tue lingue
 
-Con i confronti attivati (**Profilo → Account → Lingue**), una nota mostra un riquadro **Nelle tue lingue** quando lo stesso punto ha una nota in una lingua che conosci: «Lo stesso punto, in una lingua che già conosci», a un tocco di distanza. Quando la nota appartiene a un confronto della [grammatica della lettura](grammar-of-reading.md), il riquadro termina con una riga che lo apre.
+Con i confronti attivati (nelle tue [impostazioni della lingua](../dashboard.md#le-tue-lingue)), una nota mostra un riquadro **Nelle tue lingue** quando lo stesso punto ha una nota in una lingua che conosci: «Lo stesso punto, in una lingua che già conosci», a un tocco di distanza. Quando la nota appartiene a un confronto della [grammatica della lettura](grammar-of-reading.md), il riquadro termina con una riga che lo apre.
 
 ## Esercizi
 

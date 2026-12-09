@@ -14,20 +14,20 @@ Home is where you start: your study plan, with the one thing to do now. Everythi
 
 Home is your study plan, with the one thing to do now.
 
-- **At the top**, the language you are learning and your level (**Set level** until you choose one): tap it to change your level. Beside it, how many cards are due in your decks.
+- **At the top**, how many cards are due in your decks. In the iOS and Android apps, the language you are learning and your level come first, and open your [language settings](dashboard.md#your-languages); in a browser, they are in the navigation bar.
 - **One main button.** With cards due in your decks, **Review 3 due** opens the deck with the most. With nothing due, **Continue** opens the grammar note to carry on with (**Start** while you are new). Due grammar exercises are not counted here: **Continue** leads to the note they are on. A level test left unfinished takes the button's place, with **Resume the test**.
 - **Continue reading**, only while you are reading a book or a text: one row that opens it where you are.
 - **First steps**, in your first days, above the plan.
 - **Your plan**: the ten grammar notes most worth studying next, with **Practise your plan**. See [Your plan](grammar.md#your-plan).
-- **Grammar by level**: one line from A1 to C1, each level with a circle that fills as your mastery grows. It opens the grammar map on the Grammar page.
+- **Grammar by level**: one line from A1 to C1, each level with a circle that fills as your mastery grows. It opens the Grammar page.
 
 On a computer, Home is two columns: the plan on the left; the main button, Continue reading, and Grammar by level on the right.
 
-In the iOS app, **Scan** at the top of Home opens the camera's actions: **Scan a page** (into a new text), **Scan a classmate's code**, and **Show my code** (see [Evaluate](#evaluate)).
+In the iOS app, **Scan** at the top of Home opens the camera's actions: **Scan a page** (see [Scanning a page](documents/reading-documents.md#scanning-a-page)), **Scan a classmate's code**, and **Show my code** (see [Evaluate](#evaluate)).
 
 ### Level test
 
-The level test finds your level in the language you are learning, so you do not have to guess it. It is offered where that language's grammar notes have exercises enough: in **First steps** on Home, until you have a level, and on the language grid of your first sign-in (**Not sure of your level? Take the level test**).
+The level test finds your level in the language you are learning, so you do not have to guess it. It is offered where that language's grammar notes have exercises enough: in **First steps** on Home, until you have a level.
 
 - It starts at A1 and asks up to five questions a level, one at a time, from that level's grammar notes. They are your own grammar cards, made in **Grammar practice** as a quiz makes them (see [Test yourself](grammar/grammar-practice.md#test-yourself)): pick an option or type the answer, then **Check**. **Skip** passes over a question you do not know.
 - A level is passed when you answer at least three of its questions and at least three in five of your answers are right. Then the next level starts, up to C1, so the questions get harder while you keep up; a level not passed ends the test. At most it asks 25 questions.
@@ -36,7 +36,7 @@ The level test finds your level in the language you are learning, so you do not 
 
 The result, **Your level**, shows the level you are placed at: the last level you passed, counting up from A1, or A1 if you passed none. It is saved straight away as your level in that language, which Home and the Grammar page start from. **By level** lists each level asked, with how many you got right and how many you answered, **Passed** or **Not yet**. Every question you answered is now a card in your decks and comes back for review like any other.
 
-Once your level is set, the language and level at the top of Home open a dialog to change it by hand.
+To change your level by hand, open your [language settings](dashboard.md#your-languages), then **More language settings**, and tap the language's tile.
 
 ## Progress
 
@@ -79,7 +79,6 @@ Everything administrative lives here:
 - **Account** — first name, last name, and **How we address you**. Your email address is shown here.
   How we address you is optional: **Not indicated** (the default), **Feminine**, or **Masculine**. Some languages change words for the person they are about, like French *prêt* and *prête*; it sets the form used for you.
 - **Profile** — location and profile picture.
-- **Languages** — a tile for each of the six languages with your level; tap one to say whether you speak it or are learning it, and at what level. Under the grid, **Learning language** and **Display language** are the pair the navigation bar shows, and a switch hides that button if you prefer. **Use the languages I know to explain the one I'm learning** turns on the cross-language comparisons: the *Across your languages* box on grammar notes and verb forms, the six-language equivalents in the reader, and the [grammar of reading](grammar/grammar-of-reading.md) with its dotted underlines. It is off by default — most people learn one language at a time. Which variety of each language the interface uses is on [Language varieties](language-varieties.md).
 - **Voices**, on a premium account only — **Premium voices** plays ElevenLabs voices on sentences, words, and verb forms instead of the usual ones. A clip is made the first time you play it; until then you hear the usual voice. Turning it on makes a premium voice the reader's **Reading voice** in each language that has one, and you can still pick another there; turning it off goes back to the usual voices.
 - **Emails** — under **Learning emails**, how often you get practice reminders, progress and achievements: **Weekly** (the default), **Every two weeks**, **Monthly** or **Off**, with **Keep this frequency** and **Save**. A line here says when the emails have slowed or paused because several got no response; choosing how often starts them again. See [Your account](account.md#learning-emails).
 - **Theme** — the look of Immersive: **Classic**, **Paper**, **Quiet**, or **Solarized**, each with an **Appearance** of **Light**, **Dark**, or **System** (follows your device). Saved as you pick. The reader's controls offer the same choice.

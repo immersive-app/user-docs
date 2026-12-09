@@ -11,23 +11,33 @@ Un cop has iniciat sessió, tot a Immersive és a un o dos tocs de distància. A
 
 ## On arribes
 
-El primer cop que inicies sessió, passes per la comprovació d'idiomes. Després, **Confirma** et porta a l'**Inici** o, si has triat **No saps el teu nivell? Fes la prova de nivell**, primer a la [prova de nivell](profile.md#prova-de-nivell) (vegeu [Primers passos](../index.md#crear-un-compte)). A partir d'aleshores, iniciar sessió també et porta a l'**Inici**, o a la pàgina que anaves a obrir quan Immersive et va demanar que iniciessis sessió. El logotip d'Immersive porta a la **biblioteca de verbs**.
+Quan et registres arribes a l'**Inici**, on el quadre **Primers passos** et pregunta el teu nivell (vegeu [Crear un compte](../index.md#crear-un-compte)). A partir d'aleshores, iniciar sessió també et porta a l'**Inici**, o a la pàgina que anaves a obrir quan Immersive et va demanar que iniciessis sessió. El logotip d'Immersive porta a la **biblioteca de verbs**.
 
 ## Les pestanyes
 
 En un ordinador, les pestanyes són a la part superior de la pàgina; en un mòbil o una tauleta, són en una barra de pestanyes a la part inferior, a l'abast del polze. A l'app, en un iPad en horitzontal o en un iPad gran, són a la part superior:
 
-- **Baralles**: les teves baralles, la Biblioteca de baralles i el teu historial de repassos. Vegeu [Baralles i repassos](decks.md).
-- **Documents**: els textos que estàs llegint o escrivint, més la Biblioteca de documents. Vegeu [Documents](documents.md).
 - **Gramàtica**: notes per nivell MECR, pràctica i la gramàtica de la lectura. Vegeu [Gramàtica](grammar.md).
-- **Verbs**: taules de conjugació, àudio i frases d'exemple. Vegeu [Verbs](verbs.md).
+- **Baralles**: les teves baralles, la Biblioteca de baralles i el teu historial de repassos. Vegeu [Baralles i repassos](decks.md).
 - **Inici**: el teu pla d'estudi, amb el que cal fer ara; **Progrés**, **Vocabulari**, **Activitat**, **Avaluar** i **Compte** són darrere del seu menú. Vegeu [Perfil i progrés](profile.md).
+- **Lectura**: els teus llibres, els textos que estàs llegint o escrivint, i la Biblioteca de textos. Vegeu [Documents](documents.md).
+- **Verbs**: taules de conjugació, àudio i frases d'exemple. Vegeu [Verbs](verbs.md).
 
 La pestanya de la secció on ets queda ressaltada.
 
-## El parell de llengües
+## Les teves llengües
 
-El botó **fr | en** de la barra de navegació mostra la llengua que aprens i la llengua en què et parla l'aplicació. Toca'l per canviar qualsevol de les dues: **Aprenc** canvia entre les llengües que has marcat com a aprenent, **Parlo** estableix l'idioma de la interfície. Cada tria es desa en fer-la. Els mateixos dos ajustos són a **Perfil → Compte → Idiomes**, on també pots amagar el botó.
+La barra de navegació mostra la llengua que aprens i el teu nivell, per exemple **English B1**. A les aplicacions per a iOS i Android són a dalt de l'**Inici**, i **Idiomes**, al menú **…** de l'Inici, obre les mateixes opcions. Toca'ls per obrir **Tria les llengües**:
+
+- **Llengua d'aprenentatge** canvia a una altra de les teves llengües, o n'afegeix una. Una llengua que afegeixis comença al nivell A1.
+- **Llengua de visualització** és la llengua en què et parla Immersive.
+
+Cada tria es desa en fer-la. **Més opcions d'idioma** mostra la resta:
+
+- Una fitxa per a cadascuna de les sis llengües, amb el teu nivell. Toca'n una per triar-ne el nivell (**Natiu**, o d'A1 a C2) i desar-lo amb **Desar**, o per treure la llengua amb **Treu**.
+- **Fes servir les llengües que conec per explicar la que estic aprenent** activa les comparacions entre llengües: el requadre *En les teves llengües* a les notes gramaticals i les formes verbals, els equivalents en les sis llengües al lector i la [gramàtica de la lectura](grammar/grammar-of-reading.md) amb els seus subratllats de punts. Està desactivat fins que el marquis, i es desa en marcar-lo: la majoria aprèn una llengua a la vegada.
+
+La interfície fa servir la varietat europea de cada llengua; vegeu [Varietats de llengua](language-varieties.md).
 
 ## El menú del compte
 

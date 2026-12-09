@@ -12,7 +12,7 @@ Escribir es donde un idioma se hace tuyo. El editor te da una página limpia en 
 
 ## El editor
 
-1. Abre **Documentos** y elige **+** (**Crear un nuevo documento**), o abre un documento y cambia a **Escribir** en la parte superior del lector.
+1. Abre **Lectura** y elige **+** (**Crear un nuevo documento**), o abre un documento y cambia a **Escribir** en la parte superior del lector.
 2. Escribe. El texto va justo debajo del título. En un documento nuevo, la barra de herramientas de encima ofrece negrita, cursiva, encabezados, listas y citas, además de sangría de párrafo, interlineado e impresión, y muestra un recuento de palabras en directo; una vez guardado el documento, estas herramientas están arriba del asistente de escritura.
 3. **Guardar** cuando quieras. Un documento guardado puede leerse como cualquier otro, con traducciones, audio y ayudas de lectura.
 
@@ -52,7 +52,7 @@ El botón de los controles deslizantes abre el **Asistente**: un panel junto al 
 - **Reescribir** toma la frase donde está el cursor, o un pasaje que selecciones (de hasta 4.000 caracteres): elige **Sugerir reescritura**. Immersive lo reescribe un nivel por encima de tu nivel de escritura, con el mismo significado. La sugerencia aparece bajo el párrafo; **Reemplazar** la adopta, **Descartar** deja tu texto como estaba. En un teléfono, mientras el asistente está abierto, tocar tu texto coloca el cursor sin que suba el teclado, y el asistente se aparta para mostrar la sugerencia.
 - **Tono** reescribe todo tu borrador para una situación que describes con tus propias palabras en **Reescribir esto como…** («un correo formal a mi casero sobre la calefacción averiada»), y luego **Reescribir**. La reescritura se mantiene cerca de tu nivel: tu voz, ajustada. **Aplicar al documento** la pone en el editor, y **Exportar .docx** la descarga como archivo de Word (en la aplicación, la hoja de compartir del teléfono se abre con él sobre el editor).
 
-Tu nivel de escritura sale de la estimación MCER de tu última corrección; antes de tu primera corrección, es el nivel que indicaste para el idioma en tu perfil.
+Tu nivel de escritura sale de la estimación MCER de tu última corrección; antes de tu primera corrección, es el nivel que indicaste para el idioma en tus ajustes de idioma.
 
 ## Sube de nivel
 

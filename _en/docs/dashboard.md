@@ -10,23 +10,33 @@ Once you are signed in, everything in Immersive is one or two taps away. This pa
 
 ## Where you land
 
-Your very first sign-in takes you through the language check. **Confirm** then takes you to **Home**, or, if you chose **Not sure of your level? Take the level test**, to the [level test](profile.md#level-test) first (see [Getting started](../index.md#creating-an-account)). After that, signing in takes you to **Home** too, or to the page you were opening when Immersive asked you to sign in. The Immersive logo leads to the **verb library**.
+After you sign up you land on **Home**, where the **First steps** box asks your level (see [Creating an account](../index.md#creating-an-account)). After that, signing in takes you to **Home** too, or to the page you were opening when Immersive asked you to sign in. The Immersive logo leads to the **verb library**.
 
 ## The tabs
 
 On a computer, the tabs run along the top of the page; on a phone or a tablet, they sit in a tab bar at the bottom, within reach of your thumb. In the app on an iPad turned on its side, or on a larger iPad, they run along the top:
 
-- **Decks**: your decks, the deck Library, and your review history. See [Decks & Reviews](decks.md).
-- **Documents**: texts you are reading or writing, plus the document Library. See [Documents](documents.md).
 - **Grammar**: notes by CEFR level, practice, and the grammar of reading. See [Grammar](grammar.md).
-- **Verbs**: conjugation tables, audio, and example sentences. See [Verbs](verbs.md).
+- **Decks**: your decks, the deck Library, and your review history. See [Decks & Reviews](decks.md).
 - **Home**: your study plan, with what to do next; **Progress**, **Vocabulary**, **Activity**, **Evaluate**, and **Account** are behind its menu. See [Profile & Progress](profile.md).
+- **Reading**: your books, the texts you are reading or writing, and the Library of texts. See [Documents](documents.md).
+- **Verbs**: conjugation tables, audio, and example sentences. See [Verbs](verbs.md).
 
 The tab for the section you are in is highlighted.
 
-## The language pair
+## Your languages
 
-The **fr | en** button in the navigation bar shows the language you are learning and the one the app speaks to you in. Tap it to change either: **I'm learning** switches between the languages you marked as learning, **I speak** sets your display language. Each choice saves as you make it. The same two settings are on **Profile → Account → Languages**, where you can also hide the button.
+The navigation bar shows the language you are learning and your level, for example **Français B1**. In the iOS and Android apps they are at the top of **Home** instead, and **Languages** in Home's **…** menu opens the same settings. Tap them to open **Choose languages**:
+
+- **Learning language** switches to another of your languages, or adds one. A language you add starts at A1.
+- **Display language** is the language Immersive speaks to you in.
+
+Each choice saves as you make it. **More language settings** shows the rest:
+
+- A tile for each of the six languages, with your level. Tap one to set its level (**Native**, or A1 to C2) and **Save**, or to **Remove** the language.
+- **Use the languages I know to explain the one I'm learning** turns on the cross-language comparisons: the *Across your languages* box on grammar notes and verb forms, the six-language equivalents in the reader, and the [grammar of reading](grammar/grammar-of-reading.md) with its dotted underlines. It is off until you tick it, and saves as you do: most people learn one language at a time.
+
+The interface uses the European variety of each language; see [Language varieties](language-varieties.md).
 
 ## The account menu
 

@@ -15,20 +15,20 @@ O Início é onde começa: o seu plano de estudo, com a única coisa a fazer ago
 
 O Início é o seu plano de estudo, com a única coisa a fazer agora.
 
-- **No topo**, a língua que está a aprender e o seu nível (**Escolher nível** enquanto não tiver um): toque-lhe para mudar de nível. Ao lado, quantos cartões estão para rever nos seus baralhos.
+- **No topo**, quantos cartões estão para rever nos seus baralhos. Nas aplicações para iOS e Android aparecem primeiro a língua que está a aprender e o seu nível, que abrem as suas [definições de idioma](dashboard.md#as-suas-línguas); num navegador, estão na barra de navegação.
 - **Um botão principal.** Com cartões para rever nos seus baralhos, **Rever 3 cartões pendentes** abre o baralho que tem mais. Sem nada para rever, **Continuar** abre a nota de gramática onde ficou (**Começar** enquanto é novo). Os exercícios de gramática para rever não são contados aqui: **Continuar** leva à nota onde estão. Um teste de nível por terminar ocupa o lugar do botão, com **Retomar o teste**.
 - **Continuar a ler**, só enquanto lê um livro ou um texto: uma linha que o abre onde ficou.
 - **Primeiros passos**, nos seus primeiros dias, acima do plano.
 - **O seu plano**: as dez notas de gramática que mais vale a pena estudar a seguir, com **Praticar com o seu plano**. Ver [O seu plano](grammar.md#o-seu-plano).
-- **Gramática por nível**: uma linha de A1 a C1, cada nível com um círculo que se preenche à medida que o seu domínio cresce. Abre o mapa de gramática na página Gramática.
+- **Gramática por nível**: uma linha de A1 a C1, cada nível com um círculo que se preenche à medida que o seu domínio cresce. Abre a página Gramática.
 
 No computador, o Início tem duas colunas: o plano à esquerda; o botão principal, Continuar a ler e Gramática por nível à direita.
 
-Na app iOS, **Digitalizar**, no topo do Início, abre as ações da câmara: **Digitalizar uma página** (para um texto novo), **Ler o código de um colega** e **Mostrar o meu código** (ver [Avaliar](#avaliar)).
+Na app iOS, **Digitalizar**, no topo do Início, abre as ações da câmara: **Digitalizar uma página** (ver [Digitalizar uma página](documents/reading-documents.md#digitalizar-uma-página)), **Ler o código de um colega** e **Mostrar o meu código** (ver [Avaliar](#avaliar)).
 
 ### Teste de nível
 
-O teste de nível descobre o seu nível na língua que está a aprender, para que não tenha de o adivinhar. É proposto quando as notas de gramática dessa língua têm exercícios suficientes: em **Primeiros passos**, no Início, enquanto não tiver um nível, e na grelha de idiomas do seu primeiro início de sessão (**Não sabe o seu nível? Faça o teste de nível**).
+O teste de nível descobre o seu nível na língua que está a aprender, para que não tenha de o adivinhar. É proposto quando as notas de gramática dessa língua têm exercícios suficientes: em **Primeiros passos**, no Início, enquanto não tiver um nível.
 
 - Começa no A1 e faz até cinco perguntas por nível, uma de cada vez, tiradas das notas de gramática desse nível. São os seus próprios cartões de gramática, criados em **Prática de gramática** como faz um teste (ver [Teste-se](grammar/grammar-practice.md#teste-se)): escolha uma opção ou escreva a resposta e prima **Verificar**. **Saltar** passa à frente uma pergunta que não saiba.
 - Um nível fica aprovado quando responde a pelo menos três das suas perguntas e pelo menos três em cada cinco respostas estão certas. Começa então o nível seguinte, até ao C1, por isso as perguntas ficam mais difíceis enquanto acompanhar; um nível não aprovado termina o teste. No máximo, são 25 perguntas.
@@ -37,7 +37,7 @@ O teste de nível descobre o seu nível na língua que está a aprender, para qu
 
 O resultado, **O seu nível**, mostra o nível em que fica: o último nível aprovado a contar do A1, ou o A1 se não foi aprovado em nenhum. Fica logo guardado como o seu nível nessa língua, de onde partem o Início e a página Gramática. **Por nível** lista cada nível perguntado, com quantas acertou e a quantas respondeu, **Aprovado** ou **Ainda não**. Cada pergunta a que respondeu é agora um cartão nos seus baralhos e volta para revisão como os outros.
 
-Depois de indicado o seu nível, a língua e o nível no topo do Início abrem uma janela para o mudar à mão.
+Para mudar o nível à mão, abra as suas [definições de idioma](dashboard.md#as-suas-línguas), depois **Mais definições de idioma**, e toque no bloco da língua.
 
 ## Progresso
 
@@ -80,7 +80,6 @@ Tudo o que é administrativo vive aqui:
 - **Conta** — nome próprio, apelido e **Forma de tratamento**. O seu endereço de e-mail aparece aqui.
   Esta opção é facultativa: **Não indicado** (a predefinida), **Feminino** ou **Masculino**. Algumas línguas mudam as palavras conforme a pessoa de quem falam, como o francês *prêt* e *prête*; esta opção define a forma usada para si.
 - **Perfil** — localização e foto de perfil.
-- **Idiomas** — um bloco para cada uma das seis línguas, com o seu nível; toque num para dizer se a fala ou a está a aprender, e a que nível. Por baixo da grelha, **Idioma de aprendizagem** e **Idioma de exibição** são o par que a barra de navegação mostra, e um interruptor esconde esse botão se preferir. **Usar as línguas que conheço para explicar a que estou a aprender** ativa as comparações entre línguas: a caixa *Nas suas línguas* das notas de gramática e das formas verbais, os equivalentes nas seis línguas do leitor e a [gramática da leitura](grammar/grammar-of-reading.md) com os seus sublinhados tracejados. Está desativado por defeito: a maioria aprende uma língua de cada vez. A variedade de cada língua que a interface usa está em [Variedades de língua](language-varieties.md).
 - **Vozes**, só numa conta premium — **Vozes premium** põe as vozes ElevenLabs nas frases, palavras e formas verbais em vez das habituais. O clipe é criado da primeira vez que o reproduz; até lá, ouve a voz habitual. Ao ativá-las, uma voz premium passa a ser a **Voz de leitura** do leitor em cada língua que tenha uma, e pode continuar a escolher outra aí; ao desativá-las, voltam as vozes habituais.
 - **E-mails** — em **E-mails de aprendizagem**, com que frequência recebe lembretes, o seu progresso e as suas conquistas: **Todas as semanas** (por defeito), **De duas em duas semanas**, **Todos os meses** ou **Desativados**, com **Manter esta frequência** e **Guardar**. Aparece aqui uma linha quando os e-mails foram espaçados ou suspensos porque vários ficaram sem resposta; escolher uma frequência retoma-os. Ver [A sua conta](account.md#e-mails-de-aprendizagem).
 - **Tema** — o estilo do Immersive: **Clássico**, **Papel**, **Calmo** ou **Solarized**, cada um com uma **Aparência** **Claro**, **Escuro** ou **Sistema** (a do seu dispositivo). Fica guardado assim que escolhe. Os ajustes de leitura oferecem a mesma escolha.

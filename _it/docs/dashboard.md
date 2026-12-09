@@ -11,23 +11,33 @@ Una volta effettuato l'accesso, tutto in Immersive è a uno o due tocchi di dist
 
 ## Dove arrivi
 
-Il tuo primissimo accesso ti fa passare dal controllo delle lingue. Poi **Conferma** ti porta sulla **Home** oppure, se hai scelto **Non sai il tuo livello? Fai il test di livello**, prima al [test di livello](profile.md#test-di-livello) (vedi [Per iniziare](../index.md#creare-un-account)). In seguito, anche l'accesso ti porta sulla **Home**, o sulla pagina che stavi aprendo quando Immersive ti ha chiesto di accedere. Il logo di Immersive porta alla **biblioteca dei verbi**.
+Dopo la registrazione arrivi sulla **Home**, dove il riquadro **Primi passi** ti chiede il tuo livello (vedi [Creare un account](../index.md#creare-un-account)). In seguito, anche l'accesso ti porta sulla **Home**, o sulla pagina che stavi aprendo quando Immersive ti ha chiesto di accedere. Il logo di Immersive porta alla **biblioteca dei verbi**.
 
 ## Le schede
 
 Su un computer le schede corrono lungo la parte alta della pagina; su un telefono o un tablet stanno in una barra di schede in fondo allo schermo, a portata di pollice. Nell'app, su un iPad in orizzontale o su un iPad più grande, corrono lungo la parte alta:
 
-- **Mazzi**: i tuoi mazzi, la Biblioteca dei mazzi e la tua cronologia dei ripassi. Vedi [Mazzi e ripassi](decks.md).
-- **Documenti**: i testi che stai leggendo o scrivendo, più la Biblioteca di documenti. Vedi [Documenti](documents.md).
 - **Grammatica**: note per livello QCER, pratica e la grammatica della lettura. Vedi [Grammatica](grammar.md).
-- **Verbi**: tabelle di coniugazione, audio e frasi di esempio. Vedi [Verbi](verbs.md).
+- **Mazzi**: i tuoi mazzi, la Biblioteca dei mazzi e la tua cronologia dei ripassi. Vedi [Mazzi e ripassi](decks.md).
 - **Home**: il tuo piano di studio, con la prossima cosa da fare; **Progressi**, **Vocabolario**, **Attività**, **Valutare** e **Account** sono dietro il suo menu. Vedi [Profilo e progressi](profile.md).
+- **Lettura**: i tuoi libri, i testi che stai leggendo o scrivendo, e la Biblioteca dei testi. Vedi [Documenti](documents.md).
+- **Verbi**: tabelle di coniugazione, audio e frasi di esempio. Vedi [Verbi](verbs.md).
 
 La scheda della sezione in cui ti trovi è evidenziata.
 
-## La coppia di lingue
+## Le tue lingue
 
-Il pulsante **fr | en** nella barra di navigazione mostra la lingua che stai imparando e quella in cui l'app ti parla. Toccalo per cambiare l'una o l'altra: **Imparo** passa tra le lingue che hai segnato come in apprendimento, **Parlo** imposta la tua lingua dell'interfaccia. Ogni scelta si salva subito. Le stesse due impostazioni sono in **Profilo → Account → Lingue**, dove puoi anche nascondere il pulsante.
+La barra di navigazione mostra la lingua che stai imparando e il tuo livello, per esempio **Español B1**. Nelle app per iOS e Android si trovano in cima alla **Home**, e **Lingue**, nel menu **…** della Home, apre le stesse impostazioni. Toccali per aprire **Scegli le lingue**:
+
+- **Lingua di apprendimento** passa a un'altra delle tue lingue, o ne aggiunge una. Ogni lingua che aggiungi parte dal livello A1.
+- **Lingua di visualizzazione** è la lingua in cui Immersive ti parla.
+
+Ogni scelta si salva subito. **Altre impostazioni della lingua** mostra il resto:
+
+- Un riquadro per ognuna delle sei lingue, con il tuo livello. Toccane uno per sceglierne il livello (**Nativo**, o da A1 a C2) e **Salva**, oppure per togliere la lingua con **Rimuovi**.
+- **Usa le lingue che conosco per spiegare quella che sto imparando** attiva i confronti tra lingue: il riquadro *Nelle tue lingue* nelle note grammaticali e nelle forme verbali, gli equivalenti nelle sei lingue nel lettore e la [grammatica della lettura](grammar/grammar-of-reading.md) con le sue sottolineature punteggiate. È disattivata finché non la spunti, e si salva appena la spunti: la maggior parte delle persone impara una lingua alla volta.
+
+L'interfaccia usa la varietà europea di ogni lingua; vedi [Varietà linguistiche](language-varieties.md).
 
 ## Il menu dell'account
 

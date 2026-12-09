@@ -19,7 +19,7 @@ Un botón redondo del coach flota abajo a la derecha de la pantalla, tanto en el
 - **Preguntar sobre este verbo**: en la página de un verbo o de una forma.
 - **Preguntar sobre esta comparación**: en una comparación de la gramática de la lectura.
 - **Preguntar sobre este texto**: el botón de chat en la parte inferior derecha del lector y del editor, y en una página de corrección.
-- **Preguntar sobre esto**: en el panel **Más** de una palabra o frase en el lector.
+- **Preguntar sobre esto**: en el detalle de una palabra o frase en el lector.
 - **Preguntar sobre esta corrección**: en cada corrección de tu escritura.
 
 Escribe tu pregunta y pulsa Intro (Mayús+Intro empieza una línea nueva). La respuesta aparece a medida que se escribe. En un ordenador, un chat vacío ofrece algunas preguntas en **Sugerencias**, como «Desglosa esta frase» en el lector o «Compáralo con una lengua que conozco» en una nota de gramática; **Ampliar** y **Reducir** cambian el tamaño del panel.

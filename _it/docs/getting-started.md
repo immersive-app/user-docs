@@ -42,13 +42,19 @@ Il riquadro scompare quando hai fatto tutti e tre i passi, o dopo due settimane.
 
 Cinque schede, in quest'ordine. Su un computer sono in alto; su un telefono o un tablet, in una barra in basso.
 
-- **Home**: cosa fare dopo, il riquadro Primi passi nei tuoi primi giorni, il tuo piano e le note di grammatica per livello. Dal suo menu accedi a Progressi, Vocabolario, Attività, Valutare e Account. Vedi [Profilo e progressi](profile.md).
 - **Grammatica**: le note per livello, con i loro esercizi e la pratica. Vedi [Grammatica](grammar.md).
 - **Mazzi**: i tuoi mazzi, la Biblioteca dei mazzi e la cronologia dei tuoi ripassi. Vedi [Mazzi e ripassi](decks.md).
+- **Home**: cosa fare dopo, il riquadro Primi passi nei tuoi primi giorni, il tuo piano e la tua grammatica per livello. Dal suo menu accedi a Progressi, Vocabolario, Attività, Valutare e Account. Vedi [Profilo e progressi](profile.md).
 - **Lettura**: i tuoi libri e documenti, e la Biblioteca dei testi. Vedi [Documenti](documents.md).
 - **Verbi**: tabelle di coniugazione con audio e frasi d'esempio. Vedi [Verbi](verbs.md).
 
 Con il pulsante rotondo in basso a destra puoi fare domande al coach su ciò che stai guardando. Vedi [Coach](coach.md).
+
+## Le app
+
+Immersive funziona nel tuo browser, su qualsiasi dispositivo. Su un telefono, aggiungilo alla schermata Home e si aprirà a schermo intero, come un'app. I badge App Store e Google Play, in fondo alle pagine pubbliche di Immersive, aprono una pagina con i passaggi, in Safari su iPhone o in Chrome su Android; dove il browser lo propone, **Installa Immersive** lo fa con un tocco.
+
+Le app per iPhone e Android sono in beta. **Partecipa alla beta**, sulla stessa pagina, chiede un invito: prima accedi o crei un account, poi la pagina dice che l'hai chiesto. Gli inviti arrivano per email. L'app per iPhone si installa con TestFlight, l'app di Apple per provare le versioni beta, e quella per Android da Google Play.
 
 ## Email
 
