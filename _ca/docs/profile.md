@@ -7,7 +7,7 @@ lang: ca
 
 # Perfil i progrés
 
-L'Inici és on comences: el teu pla d'estudi, amb l'única cosa que cal fer ara. Tota la resta sobre tu com a aprenent és al darrere: **Progrés**, **Vocabulari**, **Activitat**, **Avaluar** i **Compte**. Al mòbil, obre-les des de **Més** (⋯) a dalt de l'Inici; a l'ordinador, des del menú de la teva foto de perfil. Cada pàgina té una manera de tornar a l'Inici.
+L'Inici és on comences: el teu pla d'estudi, amb l'única cosa que cal fer ara. Tota la resta sobre tu com a aprenent és al darrere: **Progrés**, **Vocabulari**, **Activitat**, **Avaluar** i **Compte**, precedits de **Pla** (vegeu [Gratuït i Premium](plans.md)). Al mòbil, obre-les des de **Més** (⋯) a dalt de l'Inici; a l'ordinador, des del menú de la teva foto de perfil. Cada pàgina té una manera de tornar a l'Inici.
 
 ---
 

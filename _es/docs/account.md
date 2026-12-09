@@ -61,7 +61,7 @@ Al final, una línea dice cada cuánto recibes el correo. **Cambiar la frecuenci
 
 ## Eliminar tu cuenta
 
-**Eliminar mi cuenta**, en **Perfil → Cuenta**, elimina tu cuenta y todos sus datos, después de una confirmación. No se puede deshacer. Se cierra tu sesión al momento.
+**Eliminar mi cuenta**, en **Perfil → Cuenta**, elimina tu cuenta y todos sus datos, después de una confirmación. No se puede deshacer. Se cierra tu sesión al momento. Una suscripción Premium comprada en la web se cancela al final del periodo pagado; una de la App Store o de Google Play no, así que cancélala antes en la tienda. Ver [Gratis y Premium](plans.md#eliminar-tu-cuenta).
 
 ## Más lectura
 

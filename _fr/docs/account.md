@@ -61,7 +61,7 @@ En bas de l'e-mail, une ligne rappelle sa fréquence. **Modifier la fréquence**
 
 ## Supprimer votre compte
 
-**Supprimer mon compte**, dans **Profil → Compte**, supprime votre compte et toutes ses données, après une confirmation. Cette action est irréversible. Vous êtes déconnecté immédiatement.
+**Supprimer mon compte**, dans **Profil → Compte**, supprime votre compte et toutes ses données, après une confirmation. Cette action est irréversible. Vous êtes déconnecté immédiatement. Un abonnement Premium acheté sur le web est résilié à la fin de la période payée ; un abonnement de l'App Store ou de Google Play ne l'est pas : résiliez-le d'abord dans la boutique. Voir [Gratuit et Premium](plans.md#supprimer-votre-compte).
 
 ## Pour aller plus loin
 

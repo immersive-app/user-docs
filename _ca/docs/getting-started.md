@@ -54,7 +54,7 @@ El botó rodó de baix a la dreta et permet fer preguntes al coach sobre el que 
 
 Immersive funciona al teu navegador, en qualsevol dispositiu. En un mòbil, afegeix-lo a la pantalla d'inici i s'obrirà a pantalla completa, com una aplicació. Les insígnies d'App Store i Google Play, al peu de les pàgines públiques d'Immersive, obren una pàgina amb els passos, a Safari per a iPhone o a Chrome per a Android; quan el navegador ho ofereix, **Instal·la Immersive** ho fa amb un toc.
 
-Les aplicacions per a iPhone i Android són en beta. **Participa en la beta**, a la mateixa pàgina, demana una invitació: primer inicies la sessió o crees un compte, i després la pàgina indica que ja l'has demanada. Les invitacions arriben per correu. L'aplicació per a iPhone s'instal·la amb TestFlight, l'aplicació d'Apple per provar versions beta, i la d'Android des de Google Play.
+Les aplicacions per a iPhone i Android són en beta. **Participa en la beta**, a la mateixa pàgina, demana una invitació: primer inicies la sessió o crees un compte, i després la pàgina indica que ja l'has demanada. Les invitacions arriben per correu. L'aplicació per a iPhone s'instal·la amb TestFlight, l'aplicació d'Apple per provar versions beta, i la d'Android des de Google Play. Premium funciona a les aplicacions igual que al web: vegeu [Gratuït i Premium](plans.md).
 
 ## Correus
 

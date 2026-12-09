@@ -61,7 +61,7 @@ In fondo, una riga dice ogni quanto ricevi l'email. **Cambia la frequenza** apre
 
 ## Eliminare l'account
 
-**Rimuovi il mio account** in **Profilo → Account** elimina il tuo account e tutti i suoi dati, dopo una conferma. Non si può annullare. Vieni disconnesso immediatamente.
+**Rimuovi il mio account** in **Profilo → Account** elimina il tuo account e tutti i suoi dati, dopo una conferma. Non si può annullare. Vieni disconnesso immediatamente. Un abbonamento Premium acquistato sul web viene disdetto alla fine del periodo pagato; uno dell'App Store o di Google Play no, quindi disdicilo prima nello store. Vedi [Gratuito e Premium](plans.md#eliminare-laccount).
 
 ## Per approfondire
 

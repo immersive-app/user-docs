@@ -60,7 +60,7 @@ At the bottom, a line says how often you get the email. **Change how often you g
 
 ## Deleting your account
 
-**Remove my account** in **Profile → Account** deletes your account and all its data, after a confirmation. This cannot be undone. You are signed out straight away.
+**Remove my account** in **Profile → Account** deletes your account and all its data, after a confirmation. This cannot be undone. You are signed out straight away. A Premium subscription bought on the web is cancelled at the end of the period you paid for; one from the App Store or Google Play is not, so cancel it in the store first. See [Free and Premium](plans.md#deleting-your-account).
 
 ## Further reading
 

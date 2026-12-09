@@ -61,7 +61,7 @@ No fim, uma linha indica com que frequência recebe o e-mail. **Alterar a frequ�
 
 ## Eliminar a conta
 
-**Remover a minha conta**, em **Perfil → Conta**, elimina a sua conta e todos os seus dados, depois de uma confirmação. Não é possível desfazer. A sessão termina de imediato.
+**Remover a minha conta**, em **Perfil → Conta**, elimina a sua conta e todos os seus dados, depois de uma confirmação. Não é possível desfazer. A sessão termina de imediato. Uma subscrição Premium comprada na web é cancelada no fim do período pago; uma da App Store ou do Google Play não é, por isso cancele-a primeiro na loja. Ver [Gratuito e Premium](plans.md#eliminar-a-sua-conta).
 
 ## Para saber mais
 

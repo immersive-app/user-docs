@@ -6,7 +6,7 @@ nav_order: 9
 
 # Profile & Progress
 
-Home is where you start: your study plan, with the one thing to do now. Everything else about you as a learner sits behind it: **Progress**, **Vocabulary**, **Activity**, **Evaluate**, and **Account**. On a phone, open them from **More** (⋯) at the top of Home; on a computer, from the menu behind your profile picture. Each page has a way back to Home.
+Home is where you start: your study plan, with the one thing to do now. Everything else about you as a learner sits behind it: **Progress**, **Vocabulary**, **Activity**, **Evaluate**, and **Account**, with **Plan** first (see [Free and Premium](plans.md)). On a phone, open them from **More** (⋯) at the top of Home; on a computer, from the menu behind your profile picture. Each page has a way back to Home.
 
 ---
 

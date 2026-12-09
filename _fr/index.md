@@ -83,7 +83,7 @@ L'inscription débloque les outils d'apprentissage :
 - **[Vocabulaire](docs/vocabulary.md)** : les mots et les phrases que vous consultez, rassemblés pour vous ; les mots que vous touchez sont déjà des cartes d'un paquet.
 - **[Profil et progression](docs/profile.md)** : ce qu'il y a à faire, où vous en êtes, votre activité d'étude, les évaluations entre camarades et votre compte.
 
-Tout est gratuit pendant la bêta.
+Immersive propose deux formules : Gratuit, qui ne coûte rien, et Premium. Voir [Gratuit et Premium](docs/plans.md).
 
 ## Créer un compte
 

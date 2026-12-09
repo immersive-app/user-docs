@@ -82,7 +82,7 @@ Registrar-te desbloqueja les eines d'aprenentatge:
 - **[Vocabulari](docs/vocabulary.md)**: les paraules i frases que consultes, recollides per a tu; les paraules que toques ja són targetes d'una baralla.
 - **[Perfil i progrés](docs/profile.md)**: el que cal fer ara, on ets, la teva activitat d'estudi, les avaluacions amb companys i el teu compte.
 
-Tot és gratuït durant la beta.
+Immersive té dos plans: Gratuït, que no costa res, i Premium. Vegeu [Gratuït i Premium](docs/plans.md).
 
 ## Crear un compte
 
