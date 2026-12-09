@@ -41,8 +41,6 @@ A subscription keeps its price for as long as it renews without a break.
 
 On the web, **Get Premium** on your plan page opens Stripe's secure payment page; Stripe sends the receipt. In the iOS and Android apps, you buy Premium from the App Store or Google Play, at the store's price, under Apple's or Google's terms.
 
-> **Gap, to fill before merging:** whether Premium can be bought in the iOS app and in the Android app on the day purchases switch on. The app reads this from a setting that is not in its configuration files.
-
 An account has one Premium subscription at a time, wherever it was bought, and Premium works wherever you sign in. Premium renews every month until you cancel.
 
 ## Twelve months

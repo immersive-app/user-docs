@@ -42,8 +42,6 @@ Un abbonamento mantiene il suo prezzo finché si rinnova senza interruzioni.
 
 Sul web, **Passa a Premium**, nella pagina del tuo piano, apre la pagina di pagamento sicura di Stripe; Stripe invia la ricevuta. Nelle app per iOS e Android, acquisti Premium dall'App Store o da Google Play, al prezzo dello store e alle condizioni di Apple o di Google.
 
-> **Da completare prima del merge:** se Premium si può acquistare nell'app per iOS e in quella per Android il giorno in cui si aprono gli acquisti. L'app lo legge da un'impostazione che non è nei suoi file di configurazione.
-
 Un account ha un solo abbonamento Premium alla volta, ovunque sia stato acquistato, e Premium vale ovunque tu acceda. Premium si rinnova ogni mese finché non lo disdici.
 
 ## Dodici mesi

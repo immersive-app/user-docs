@@ -42,8 +42,6 @@ Una subscripció manté el seu preu mentre es renovi sense interrupció.
 
 Al web, **Passa a Premium**, a la pàgina del teu pla, obre la pàgina de pagament segura de Stripe; Stripe envia el rebut. A les aplicacions per a iOS i Android, compres Premium a l'App Store o a Google Play, al preu de la botiga i amb les condicions d'Apple o de Google.
 
-> **Per completar abans de fusionar:** si Premium es pot comprar a l'aplicació d'iOS i a la d'Android el dia que s'obrin les compres. L'aplicació ho llegeix d'una opció que no és als seus fitxers de configuració.
-
 Un compte té una sola subscripció Premium alhora, sigui on sigui que s'hagi comprat, i Premium funciona allà on iniciïs la sessió. Premium es renova cada mes fins que el cancel·lis.
 
 ## Dotze mesos

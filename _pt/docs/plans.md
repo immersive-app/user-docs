@@ -42,8 +42,6 @@ Uma subscrição mantém o seu preço enquanto se renovar sem interrupção.
 
 Na web, **Aderir ao Premium**, na página do seu plano, abre a página de pagamento segura da Stripe; a Stripe envia o recibo. Nas aplicações para iOS e Android, compra o Premium na App Store ou no Google Play, ao preço da loja e nos termos da Apple ou da Google.
 
-> **A preencher antes do merge:** se o Premium pode ser comprado na aplicação iOS e na aplicação Android no dia em que as compras abrirem. A aplicação lê isto de uma definição que não está nos seus ficheiros de configuração.
-
 Uma conta tem uma só subscrição Premium de cada vez, onde quer que tenha sido comprada, e o Premium funciona onde quer que inicie sessão. O Premium renova-se todos os meses até o cancelar.
 
 ## Doze meses

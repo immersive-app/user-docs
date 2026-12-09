@@ -42,8 +42,6 @@ Un abonnement garde son prix tant qu'il se renouvelle sans interruption.
 
 Sur le web, **Passer à Premium**, sur la page de votre formule, ouvre la page de paiement sécurisée de Stripe ; Stripe envoie le reçu. Dans les applications iOS et Android, vous achetez Premium dans l'App Store ou sur Google Play, au prix de la boutique et selon les conditions d'Apple ou de Google.
 
-> **À compléter avant la fusion :** si Premium peut être acheté dans l'application iOS et dans l'application Android le jour où les achats ouvrent. L'application le lit dans un réglage qui ne figure pas dans ses fichiers de configuration.
-
 Un compte a un seul abonnement Premium à la fois, où qu'il ait été acheté, et Premium fonctionne partout où vous vous connectez. Premium se renouvelle chaque mois jusqu'à ce que vous résiliiez.
 
 ## Douze mois

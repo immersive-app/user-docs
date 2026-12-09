@@ -42,8 +42,6 @@ Una suscripción mantiene su precio mientras se renueve sin interrupción.
 
 En la web, **Hazte Premium**, en la página de tu plan, abre la página de pago segura de Stripe; Stripe envía el recibo. En las aplicaciones de iOS y Android, compras Premium en la App Store o en Google Play, al precio de la tienda y con las condiciones de Apple o de Google.
 
-> **Pendiente de completar antes de fusionar:** si Premium se puede comprar en la aplicación de iOS y en la de Android el día en que se abran las compras. La aplicación lo lee de un ajuste que no está en sus archivos de configuración.
-
 Una cuenta tiene una sola suscripción Premium a la vez, se haya comprado donde se haya comprado, y Premium funciona allí donde inicies sesión. Premium se renueva cada mes hasta que lo canceles.
 
 ## Doce meses
