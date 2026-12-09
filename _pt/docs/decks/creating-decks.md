@@ -89,7 +89,7 @@ Os cartões de um baralho de verbos já vêm com as suas frases de exemplo.
 Nem sempre começa com um baralho vazio:
 
 - **Copie** um baralho da Biblioteca ou um baralho público para Os meus baralhos e ele passa a ser seu para estudar. Ver [Gerir baralhos](managing-decks.md).
-- **Adicionar a um baralho** no leitor (no painel **Mais** de uma palavra) abre o espaço de trabalho de um baralho de vocabulário com a palavra ou a frase na caixa.
+- **Adicionar a um baralho** no leitor (no detalhe de uma palavra ou frase) abre o espaço de trabalho de um baralho de vocabulário com a palavra ou a frase na caixa.
 - **Adicionar a um baralho** na página de um verbo ou de uma forma abre um dos seus baralhos de verbos com o verbo como linha nova ou, se ainda não tiver um baralho de verbos nessa língua, **Novo baralho de verbos** com o verbo assinalado. Ver [Trabalhar com verbos](../verbs/working-with-verbs.md#adicionar-um-verbo-a-um-baralho).
 - O Immersive enche os baralhos **O meu vocabulário**, **Da leitura** e **Prática de gramática** enquanto estuda. Ver [Baralhos e Revisões](../decks.md#dois-tipos-de-baralho).
 

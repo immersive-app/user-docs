@@ -13,7 +13,7 @@ Votre Vocabulaire est la liste des mots et des phrases que vous avez consultés 
 
 - **Toucher un mot.** Toucher un mot de la langue que vous apprenez pour voir sa traduction (dans le lecteur, une fiche de grammaire, les phrases d'exemple d'une page de verbe, une comparaison) l'enregistre et en fait aussitôt une carte de votre paquet Mon vocabulaire, avec la phrase où vous l'avez touché. Les touchers sur une carte de révision ou dans un exercice font partie de la réponse et n'ajoutent rien.
 - **Toucher une phrase** l'enregistre, sans en faire une carte.
-- **L'enregistrer.** **Enregistrer dans le vocabulaire**, dans le panneau **Plus** d'un mot ou d'une phrase, l'ajoute et le marque comme enregistré, ce qui en fait aussi une carte.
+- **L'enregistrer.** **Enregistrer dans le vocabulaire**, dans le détail d'un mot ou d'une phrase (dans le lecteur, touchez la traduction sur sa carte), l'ajoute et le marque comme enregistré, ce qui en fait aussi une carte.
 - **Le réviser.** Une carte de mot ou de phrase révisée dans un paquet compte aussi : **Encore** ou **Difficile** comme manqué, **Bien** ou **Facile** comme révisé.
 
 Chaque entrée retient combien de fois vous l'avez vue, manquée et révisée, si bien que la liste sert aussi de registre de ce que vous consultez sans cesse.
@@ -22,7 +22,7 @@ Chaque entrée retient combien de fois vous l'avez vue, manquée et révisée, s
 
 Mon vocabulaire est un paquet de vocabulaire comme les autres, un par langue que vous apprenez, listé dans Mes paquets. Un mot devient une carte de mot avec sa phrase comme exemple ; une phrase enregistrée devient une carte de phrase. Un mot qui est déjà une carte n'est pas ajouté deux fois.
 
-Quand un toucher vient de faire d'un mot une carte, son panneau **Plus** affiche **Ajouté**, avec **Annuler** pour la retirer. Un mot que vous retirez, écartez ou supprimez n'est plus ajouté par un toucher ; seul **Enregistrer** le fait revenir.
+Quand un toucher vient de faire d'un mot une carte, sa carte et son détail affichent **Ajouté**, avec **Annuler** pour la retirer. Un mot que vous retirez, écartez ou supprimez n'est plus ajouté par un toucher ; seul **Enregistrer** le fait revenir.
 
 ## Parcourir votre liste
 

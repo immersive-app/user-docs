@@ -89,7 +89,7 @@ Las tarjetas de un mazo de verbos llegan con sus frases de ejemplo.
 No siempre empiezas desde un mazo vacío:
 
 - **Copia** un mazo de la Biblioteca o un mazo público a Mis mazos y pasa a ser tuyo para estudiar. Ver [Gestionar mazos](managing-decks.md).
-- **Añadir a un mazo** en el lector (desde el panel **Más** de una palabra) abre el espacio de trabajo de un mazo de vocabulario con la palabra o la frase en el cuadro.
+- **Añadir a un mazo** en el lector (desde el detalle de una palabra o frase) abre el espacio de trabajo de un mazo de vocabulario con la palabra o la frase en el cuadro.
 - **Añadir a un mazo** en la página de un verbo o de una forma abre uno de tus mazos de verbos con el verbo como fila nueva o, si aún no tienes un mazo de verbos en ese idioma, **Nuevo mazo de verbos** con el verbo marcado. Ver [Trabajar con verbos](../verbs/working-with-verbs.md#añadir-un-verbo-a-un-mazo).
 - Immersive llena los mazos **Mi vocabulario**, **De la lectura** y **Práctica de gramática** mientras estudias. Ver [Mazos y repasos](../decks.md#dos-tipos-de-mazo).
 

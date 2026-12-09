@@ -1,6 +1,6 @@
 ---
 title: Leggere documenti
-description: Portare dentro un testo, toccare parole e frasi, il pannello Altro, gli aiuti alla lettura, le impostazioni di lettura e Leggi ad alta voce.
+description: Portare dentro un testo, toccare parole e frasi, la scheda Parola e Frase, gli aiuti alla lettura, le impostazioni di lettura e Leggi ad alta voce.
 parent: Documenti
 nav_order: 1
 lang: it
@@ -24,23 +24,28 @@ Per un libro intero, letto a capitoli, usa invece **Aggiungi un libro**: vedi [L
 
 Apri un documento per leggerlo. Sotto il titolo vedi la sua traduzione nella tua lingua.
 
-- **Tocca** una parola: in fondo allo schermo si apre una scheda con la traduzione, un pulsante **altoparlante** e **Altro**. Se serve, il testo sale perché la parola resti in vista sopra la scheda.
-- **La frase**, in fondo alla scheda, mostra la traduzione della frase in cui si trova la parola, con il suo altoparlante e **Altro**.
-- **Tocca di nuovo** per sentire la parola letta ad alta voce. Toccando altrove la scheda si chiude.
-- Quando il tuo tocco fa della parola una scheda, la scheda dice **Aggiunto**, con **Annulla** per toglierla. Quando la parola ha un sosia in una lingua che conosci, la scheda lo mostra anche.
+- **Tocca** una parola: in fondo allo schermo si apre una scheda. Se serve, il testo sale perché la parola resti in vista sopra la scheda.
+- **Parola** e **Frase**, in cima alla scheda, cambiano ciò che mostra: la traduzione della parola, o quella della frase in cui si trova, ciascuna con un pulsante **altoparlante**. La scheda tiene il lato che hai scelto, per la parola successiva e negli altri tuoi testi.
+- **Tocca la traduzione** per aprirne i dettagli (vedi sotto).
+- **Tocca di nuovo** per sentire ciò che mostra la scheda: la parola, o la sua frase. Toccando altrove la scheda si chiude.
+- Quando il tuo tocco fa della parola una scheda, la scheda dice **Aggiunto**, con **Annulla** per toglierla, su entrambi i lati. Quando la parola ha un sosia in una lingua che conosci, la scheda lo mostra anche.
 - Ogni parola e frase che consulti viene registrata nel tuo [Vocabolario](../vocabulary.md), e una parola che tocchi diventa una carta del tuo mazzo **Il mio vocabolario**, con la sua frase.
 
-## Il pannello Altro
+## I dettagli di una parola o frase
 
-**Altro** apre tutti i dettagli di una parola o di una frase:
+Tocca la traduzione sulla scheda per aprire tutti i dettagli della parola o della frase:
 
-- **Traduzione**, con **Ascolta**. Per una parola, **Ascolta nel contesto** riproduce la sua frase, mostrata con la parola evidenziata.
+- **Traduzione**, con **Ascolta**.
 - **Aiuto alla lettura**, quando la parola o la frase ne ha uno.
 - **Grammatica della lettura**, quando la frase contiene una costruzione che tratta, con un link al confronto.
 - **Nelle sei lingue**: gli equivalenti della parola in tutte e sei le lingue, le tue in inchiostro pieno.
 - **Salva nel vocabolario** la contrassegna come salvata nel tuo Vocabolario e ne fa una carta di **Il mio vocabolario**. Per una parola che il tuo tocco ha appena reso una carta, dice **Aggiunto**, con **Annulla** per togliere la carta.
 - **Aggiungi a un mazzo** elenca i tuoi mazzi in questa lingua; scegli un mazzo di vocabolario per aprire il suo spazio di lavoro con la parola o la frase nella casella, oppure inizia un **Nuovo mazzo**.
 - **Chiedi di questo** apre il [Coach](../coach.md) con la parola o la frase sotto gli occhi.
+
+Sulle carte di ripasso, nelle note e in **Il mio vocabolario**, la scheda di una parola mantiene una riga **Altro** che apre gli stessi dettagli. Lì, i dettagli di una parola mostrano anche la sua frase, con **Ascolta nel contesto**.
+
+Su un telefono, **Salva nel vocabolario** e **Aggiungi a un mazzo** diventano **Salva** e **A un mazzo**.
 
 ## Aiuti alla lettura
 
@@ -54,10 +59,10 @@ Su una parola:
 - **Già visto**: collega una parola al punto in cui è comparsa per la prima volta nel testo.
 - **Si può saltare**: il senso generale resta anche senza.
 
-Su una frase, i cui aiuti compaiono sotto **La frase** nella scheda di una qualsiasi delle sue parole:
+Su una frase, i cui aiuti compaiono sul lato **Frase** della scheda di una qualsiasi delle sue parole:
 
 - **Si può saltare** su una frase intera.
-- Una **sottolineatura punteggiata** segna una frase con una costruzione trattata dalla [grammatica della lettura](../grammar/grammar-of-reading.md). Tocca una delle sue parole, poi **La frase**, per il confronto: se qui la lingua che stai imparando differisce dalle tue o funziona allo stesso modo, con un link al confronto completo. Quella pagina ti riporta alla stessa frase.
+- Una **sottolineatura punteggiata** segna una frase con una costruzione trattata dalla [grammatica della lettura](../grammar/grammar-of-reading.md). Tocca una delle sue parole e passa a **Frase** per il confronto: se qui la lingua che stai imparando differisce dalle tue o funziona allo stesso modo, con un link al confronto completo. Quella pagina ti riporta alla stessa frase.
 
 **Aiuti** nelle impostazioni di lettura passa tra **Completa** e **Leggera**; Leggera tiene solo gli aiuti più importanti. Gli aiuti sfumano man mano che il tuo livello sale (i principianti ne vedono molti, i lettori avanzati pochi), e una lingua che hai indicato come nativa non ne ha. Gli aiuti vengono preparati in background, quindi un documento appena aggiunto può mostrarli un po' più tardi.
 

@@ -1,6 +1,6 @@
 ---
 title: Llegir documents
-description: Porta-hi un text, toca paraules i frases, el plafó Més, les ajudes de lectura, els controls de lectura i Llegeix en veu alta.
+description: Porta-hi un text, toca paraules i frases, la targeta Paraula i Frase, les ajudes de lectura, els controls de lectura i Llegeix en veu alta.
 parent: Documents
 nav_order: 1
 lang: ca
@@ -24,23 +24,28 @@ Per a un llibre sencer, llegit per capítols, fes servir **Afegeix un llibre**: 
 
 Obre un document per llegir-lo. Sota el títol en veus la traducció en la teva llengua.
 
-- **Toca** una paraula: s'obre una targeta al peu de la pantalla amb la traducció, un botó d'**altaveu** i **Més**. Si cal, el text puja perquè la paraula continuï a la vista damunt la targeta.
-- **La frase**, al peu de la targeta, mostra la traducció de la frase on és la paraula, amb el seu propi altaveu i **Més**.
-- **Toca de nou** per escoltar la paraula en veu alta. Tocar en un altre lloc tanca la targeta.
-- Quan el teu toc fa de la paraula una targeta, la targeta diu **Afegit**, amb **Desfés** per treure-la. Quan la paraula té una paraula semblant d'una llengua que coneixes, la targeta també la mostra.
+- **Toca** una paraula: s'obre una targeta al peu de la pantalla. Si cal, el text puja perquè la paraula continuï a la vista damunt la targeta.
+- **Paraula** i **Frase**, a dalt de la targeta, canvien el que mostra: la traducció de la paraula, o la de la frase on és, cadascuna amb un botó d'**altaveu**. La targeta manté el costat que has triat, per a la paraula següent i als teus altres textos.
+- **Toca la traducció** per obrir-ne el detall (vegeu més avall).
+- **Toca de nou** per escoltar el que mostra la targeta: la paraula, o la seva frase. Tocar en un altre lloc tanca la targeta.
+- Quan el teu toc fa de la paraula una targeta, la targeta diu **Afegit**, amb **Desfés** per treure-la, als dos costats. Quan la paraula té una paraula semblant d'una llengua que coneixes, la targeta també la mostra.
 - Cada paraula i frase que consultes queda registrada al teu [Vocabulari](../vocabulary.md), i una paraula que toques esdevé una targeta de la teva baralla **El meu vocabulari**, amb la seva frase.
 
-## El plafó Més
+## El detall d'una paraula o frase
 
-**Més** obre tot el detall d'una paraula o frase:
+Toca la traducció a la targeta per obrir tot el detall de la paraula o de la frase:
 
-- **Traducció**, amb **Escolta**. Per a una paraula, **Escolta en context** reprodueix la seva frase, que es mostra amb la paraula ressaltada.
+- **Traducció**, amb **Escolta**.
 - **Ajuda a la lectura**, quan la paraula o la frase en té.
 - **Gramàtica de la lectura**, quan la frase conté una construcció que tracta, amb un enllaç a la comparació.
 - **En les sis llengües**: els equivalents de la paraula en les sis llengües, amb les teves llengües en tinta plena.
 - **Desa al vocabulari** la marca com a desada al teu Vocabulari i la converteix en una targeta d'**El meu vocabulari**. En una paraula que el teu toc acaba de convertir en targeta, diu **Afegit**, amb **Desfés** per treure la targeta.
 - **Afegeix a una baralla** llista les teves baralles en aquesta llengua; tria una baralla de vocabulari per obrir-ne l'espai de treball amb la paraula o la frase al quadre, o comença una **Baralla nova**.
 - **Pregunta sobre això** obre el [Coach](../coach.md) amb la paraula o la frase a la vista.
+
+A les targetes de repàs, a les notes i a **El meu vocabulari**, la targeta d'una paraula manté una fila **Més** que obre el mateix detall. Allà, el detall d'una paraula també mostra la seva frase, amb **Escolta en context**.
+
+En un mòbil, **Desa al vocabulari** i **Afegeix a una baralla** es diuen **Desa** i **A una baralla**.
 
 ## Ajudes de lectura
 
@@ -54,10 +59,10 @@ En una paraula:
 - **Vist abans**: enllaça una paraula amb el lloc on va aparèixer per primer cop al text.
 - **Es pot saltar**: el sentit general es manté sense ella.
 
-En una frase, les ajudes de la qual es mostren sota **La frase** a la targeta de qualsevol de les seves paraules:
+En una frase, les ajudes de la qual es mostren al costat **Frase** de la targeta de qualsevol de les seves paraules:
 
 - **Es pot saltar** en una frase sencera.
-- Un **subratllat de punts** marca una frase amb una construcció que la [gramàtica de la lectura](../grammar/grammar-of-reading.md) tracta. Toca una de les seves paraules i després **La frase** per veure la comparació: si la llengua que aprens difereix aquí de les teves o funciona igual, amb un enllaç a la comparació completa. Aquella pàgina et torna a la mateixa frase.
+- Un **subratllat de punts** marca una frase amb una construcció que la [gramàtica de la lectura](../grammar/grammar-of-reading.md) tracta. Toca una de les seves paraules i canvia a **Frase** per veure la comparació: si la llengua que aprens difereix aquí de les teves o funciona igual, amb un enllaç a la comparació completa. Aquella pàgina et torna a la mateixa frase.
 
 **Ajudes**, als controls de lectura, canvia entre **Completa** i **Lleugera**; Lleugera només conserva les ajudes més importants. Les ajudes s'esvaeixen a mesura que el teu nivell puja (els principiants en veuen moltes, els lectors avançats poques), i una llengua que has marcat com a nativa no en té cap. Les ajudes es preparen en segon pla, així que un document que acabes d'afegir pot mostrar-les una mica més tard.
 

@@ -1,6 +1,6 @@
 ---
 title: Leer documentos
-description: Trae un texto, toca palabras y frases, el panel Más, las ayudas de lectura, los controles de lectura y Leer en voz alta.
+description: Trae un texto, toca palabras y frases, la tarjeta Palabra y Frase, las ayudas de lectura, los controles de lectura y Leer en voz alta.
 parent: Documentos
 nav_order: 1
 lang: es
@@ -24,23 +24,28 @@ Para un libro entero, leído por capítulos, usa **Añadir un libro**: ver [Libr
 
 Abre un documento para leerlo. Bajo el título ves su traducción en tu idioma.
 
-- **Toca** una palabra: se abre una tarjeta al pie de la pantalla con su traducción, un botón de **altavoz** y **Más**. Si hace falta, el texto sube para que la palabra siga a la vista encima de la tarjeta.
-- **La frase**, al pie de la tarjeta, muestra la traducción de la frase en la que está la palabra, con su propio altavoz y **Más**.
-- **Toca de nuevo** para oír la palabra en voz alta. Tocar en otro sitio cierra la tarjeta.
-- Cuando tu toque convierte la palabra en una tarjeta, la tarjeta dice **Añadido**, con **Deshacer** para quitarla. Cuando la palabra tiene un parecido en un idioma que conoces, la tarjeta también lo muestra.
+- **Toca** una palabra: se abre una tarjeta al pie de la pantalla. Si hace falta, el texto sube para que la palabra siga a la vista encima de la tarjeta.
+- **Palabra** y **Frase**, arriba en la tarjeta, cambian lo que muestra: la traducción de la palabra, o la de la frase en la que está, cada una con un botón de **altavoz**. La tarjeta conserva el lado que elegiste, para la palabra siguiente y en tus otros textos.
+- **Toca la traducción** para abrir su detalle (ver más abajo).
+- **Toca de nuevo** para oír lo que muestra la tarjeta: la palabra, o su frase. Tocar en otro sitio cierra la tarjeta.
+- Cuando tu toque convierte la palabra en una tarjeta, la tarjeta dice **Añadido**, con **Deshacer** para quitarla, en los dos lados. Cuando la palabra tiene un parecido en un idioma que conoces, la tarjeta también lo muestra.
 - Cada palabra y frase que consultas se registra en tu [Vocabulario](../vocabulary.md), y una palabra que tocas se convierte en una tarjeta de tu mazo **Mi vocabulario**, con su frase.
 
-## El panel Más
+## El detalle de una palabra o frase
 
-**Más** abre todo el detalle de una palabra o frase:
+Toca la traducción en la tarjeta para abrir todo el detalle de la palabra o de la frase:
 
-- **Traducción**, con **Escuchar**. Para una palabra, **Escuchar en contexto** reproduce su frase, que se muestra con la palabra resaltada.
+- **Traducción**, con **Escuchar**.
 - **Ayuda de lectura**, cuando la palabra o la frase tiene una.
 - **Gramática de la lectura**, cuando la frase contiene una construcción que recoge, con un enlace a la comparación.
 - **En las seis lenguas**: los equivalentes de la palabra en los seis idiomas, con tus idiomas en tinta plena.
 - **Guardar en el vocabulario** la marca como guardada en tu Vocabulario y la convierte en una tarjeta de **Mi vocabulario**. En una palabra que tu toque acaba de convertir en tarjeta, dice **Añadido**, con **Deshacer** para quitar la tarjeta.
 - **Añadir a un mazo** lista tus mazos en este idioma; elige un mazo de vocabulario para abrir su espacio de trabajo con la palabra o la frase en el cuadro, o empieza un **Nuevo mazo**.
 - **Preguntar sobre esto** abre el [Coach](../coach.md) con la palabra o la frase a la vista.
+
+En las tarjetas de repaso, en las notas y en **Mi vocabulario**, la tarjeta de una palabra conserva una fila **Más** que abre el mismo detalle. Allí, el detalle de una palabra también muestra su frase, con **Escuchar en contexto**.
+
+En un móvil, **Guardar en el vocabulario** y **Añadir a un mazo** se leen **Guardar** y **A un mazo**.
 
 ## Ayudas de lectura
 
@@ -54,10 +59,10 @@ En una palabra:
 - **Visto antes**: enlaza una palabra con el lugar donde apareció por primera vez en el texto.
 - **Se puede saltar**: el sentido general se mantiene sin ella.
 
-En una frase, cuyas ayudas se muestran bajo **La frase** en la tarjeta de cualquiera de sus palabras:
+En una frase, cuyas ayudas se muestran en el lado **Frase** de la tarjeta de cualquiera de sus palabras:
 
 - **Se puede saltar** en una frase entera.
-- Un **subrayado de puntos** marca una frase con una construcción que recoge la [gramática de la lectura](../grammar/grammar-of-reading.md). Toca una de sus palabras y luego **La frase** para ver la comparación: si el idioma que aprendes difiere aquí de los tuyos o funciona igual, con un enlace a la comparación completa. Esa página te devuelve a la misma frase.
+- Un **subrayado de puntos** marca una frase con una construcción que recoge la [gramática de la lectura](../grammar/grammar-of-reading.md). Toca una de sus palabras y cambia a **Frase** para ver la comparación: si el idioma que aprendes difiere aquí de los tuyos o funciona igual, con un enlace a la comparación completa. Esa página te devuelve a la misma frase.
 
 **Ayudas**, en los controles de lectura, alterna entre **Completa** y **Ligera**; Ligera conserva solo las ayudas más importantes. Las ayudas se reducen a medida que sube tu nivel (los principiantes ven muchas, los lectores avanzados pocas), y un idioma que marcaste como nativo no tiene ninguna. Las ayudas se preparan en segundo plano, así que un documento que acabas de añadir puede mostrarlas un poco más tarde.
 

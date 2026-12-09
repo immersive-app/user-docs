@@ -1,6 +1,6 @@
 ---
 title: Ler documentos
-description: Trazer um texto, tocar em palavras e frases, o painel Mais, as ajudas de leitura, as definições de leitura e Ler em voz alta.
+description: Trazer um texto, tocar em palavras e frases, o cartão Palavra e Frase, as ajudas de leitura, as definições de leitura e Ler em voz alta.
 parent: Documentos
 nav_order: 1
 lang: pt
@@ -24,23 +24,28 @@ Para um livro inteiro, lido por capítulos, use antes **Adicionar um livro**: ve
 
 Abra um documento para o ler. Por baixo do título vê a tradução na sua língua.
 
-- **Toque** numa palavra: abre-se um cartão no fundo do ecrã com a tradução, um botão de **altifalante** e **Mais**. Se for preciso, o texto sobe para que a palavra continue à vista por cima do cartão.
-- **A frase**, no fundo do cartão, mostra a tradução da frase onde está a palavra, com o seu próprio altifalante e **Mais**.
-- **Toque de novo** para ouvir a palavra em voz alta. Tocar noutro sítio fecha o cartão.
-- Quando o seu toque faz da palavra um cartão, o cartão diz **Adicionado**, com **Anular** para o retirar. Quando a palavra tem uma palavra parecida numa língua que conhece, o cartão também a mostra.
+- **Toque** numa palavra: abre-se um cartão no fundo do ecrã. Se for preciso, o texto sobe para que a palavra continue à vista por cima do cartão.
+- **Palavra** e **Frase**, no topo do cartão, mudam o que ele mostra: a tradução da palavra, ou a da frase onde ela está, cada uma com um botão de **altifalante**. O cartão mantém o lado escolhido, para a palavra seguinte e nos seus outros textos.
+- **Toque na tradução** para abrir o respetivo detalhe (ver abaixo).
+- **Toque de novo** para ouvir o que o cartão mostra: a palavra, ou a sua frase. Tocar noutro sítio fecha o cartão.
+- Quando o seu toque faz da palavra um cartão, o cartão diz **Adicionado**, com **Anular** para o retirar, nos dois lados. Quando a palavra tem uma palavra parecida numa língua que conhece, o cartão também a mostra.
 - Todas as palavras e frases que consulta ficam registadas no seu [Vocabulário](../vocabulary.md), e uma palavra em que toca passa a ser um cartão do seu baralho **O meu vocabulário**, com a sua frase.
 
-## O painel Mais
+## O detalhe de uma palavra ou frase
 
-**Mais** abre todo o detalhe de uma palavra ou frase:
+Toque na tradução no cartão para abrir todo o detalhe da palavra ou da frase:
 
-- **Tradução**, com **Ouvir**. Para uma palavra, **Ouvir em contexto** reproduz a sua frase, mostrada com a palavra realçada.
+- **Tradução**, com **Ouvir**.
 - **Ajuda à leitura**, quando a palavra ou frase tem uma.
 - **Gramática da leitura**, quando a frase contém uma construção que ela abrange, com uma ligação à comparação.
 - **Nas seis línguas**: os equivalentes da palavra nas seis línguas, as suas línguas a tinta cheia.
 - **Guardar no vocabulário** marca-a como guardada no seu Vocabulário e transforma-a num cartão de **O meu vocabulário**. Numa palavra que o seu toque acabou de transformar em cartão, diz **Adicionado**, com **Anular** para retirar o cartão.
 - **Adicionar a um baralho** lista os seus baralhos nesta língua; escolha um baralho de vocabulário para abrir o seu espaço de trabalho com a palavra ou a frase na caixa, ou comece um **Novo baralho**.
 - **Perguntar sobre isto** abre o [Coach](../coach.md) com a palavra ou frase à vista.
+
+Nos cartões de revisão, nas notas e em **O meu vocabulário**, o cartão de uma palavra mantém uma linha **Mais** que abre o mesmo detalhe. Aí, o detalhe de uma palavra mostra também a sua frase, com **Ouvir em contexto**.
+
+Num telemóvel, **Guardar no vocabulário** e **Adicionar a um baralho** passam a **Guardar** e **A um baralho**.
 
 ## Ajudas de leitura
 
@@ -54,10 +59,10 @@ Numa palavra:
 - **Visto antes**: liga uma palavra ao sítio onde apareceu pela primeira vez no texto.
 - **Pode saltar**: o sentido geral mantém-se sem ela.
 
-Numa frase, cujas ajudas aparecem em **A frase** no cartão de qualquer uma das suas palavras:
+Numa frase, cujas ajudas aparecem no lado **Frase** do cartão de qualquer uma das suas palavras:
 
 - **Pode saltar** numa frase inteira.
-- Um **sublinhado tracejado** marca uma frase com uma construção que a [gramática da leitura](../grammar/grammar-of-reading.md) abrange. Toque numa das suas palavras e depois em **A frase** para ver a comparação: se a língua que está a aprender difere aqui das suas ou funciona da mesma forma, com uma ligação à comparação completa. Essa página devolve-o à mesma frase.
+- Um **sublinhado tracejado** marca uma frase com uma construção que a [gramática da leitura](../grammar/grammar-of-reading.md) abrange. Toque numa das suas palavras e mude para **Frase** para ver a comparação: se a língua que está a aprender difere aqui das suas ou funciona da mesma forma, com uma ligação à comparação completa. Essa página devolve-o à mesma frase.
 
 **Ajudas**, nas definições de leitura, alterna entre **Completa** e **Leve**; Leve mantém apenas as ajudas mais importantes. As ajudas rareiam à medida que o seu nível sobe (os iniciantes veem muitas, os leitores avançados poucas), e uma língua que marcou como nativa não tem nenhuma. As ajudas são preparadas em segundo plano, por isso um documento que acabou de adicionar pode mostrá-las um pouco mais tarde.
 

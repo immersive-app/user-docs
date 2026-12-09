@@ -19,7 +19,7 @@ Un bouton rond du coach flotte en bas à droite de l'écran, dans un navigateur 
 - **Poser une question sur ce verbe** : sur une page de verbe ou une page de forme.
 - **Poser une question sur cette comparaison** : sur une comparaison de la grammaire de la lecture.
 - **Poser une question sur ce texte** : le bouton de chat en bas à droite du lecteur et de l'éditeur, et sur une page de correction.
-- **Poser une question** : dans le panneau **Plus** d'un mot ou d'une phrase, dans le lecteur.
+- **Poser une question** : dans le détail d'un mot ou d'une phrase, dans le lecteur.
 - **Demander à propos de cette correction** : sur chaque correction de votre écrit.
 
 Tapez votre question et appuyez sur Entrée (Maj+Entrée passe à la ligne). La réponse apparaît à mesure qu'elle s'écrit. Sur un ordinateur, un chat vide propose quelques **Suggestions** de questions, comme « Décompose cette phrase » dans le lecteur ou « Compare avec une langue que je connais » sur une fiche de grammaire ; **Agrandir** et **Réduire** changent la taille du panneau.

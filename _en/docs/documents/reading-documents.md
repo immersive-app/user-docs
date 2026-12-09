@@ -1,6 +1,6 @@
 ---
 title: Reading documents
-description: Bring a text in, tap words and sentences, the More panel, reading aids, reading controls, and Read to me.
+description: Bring a text in, tap words and sentences, the Word and Sentence card, reading aids, reading controls, and Read to me.
 parent: Documents
 nav_order: 1
 ---
@@ -23,23 +23,28 @@ For a whole book, read in chapters, use **Add a book** instead: see [Books](book
 
 Open a document to read it. Under the title you see its translation in your language.
 
-- **Tap** a word: a card opens at the foot of the screen with its translation, a **speaker** button and **More**. The text moves up, when it needs to, so the word stays in view above the card.
-- **The sentence**, at the foot of the card, shows the translation of the sentence the word is in, with its own speaker and **More**.
-- **Tap again** to hear the word read aloud. Tapping elsewhere closes the card.
-- When your tap makes the word a card, the card says **Added**, with **Undo** to take it back out. When the word has a look-alike from a language you know, the card shows it too.
+- **Tap** a word: a card opens at the foot of the screen. The text moves up, when it needs to, so the word stays in view above the card.
+- **Word** and **Sentence**, at the top of the card, switch what it shows: the word's translation, or the translation of the sentence the word is in, each with a **speaker** button. The card keeps the side you chose, for the next word and in your other texts.
+- **Tap the translation** to open its details (see below).
+- **Tap again** to hear what the card shows: the word, or its sentence. Tapping elsewhere closes the card.
+- When your tap makes the word a card, the card says **Added**, with **Undo** to take it back out, on either side. When the word has a look-alike from a language you know, the card shows it too.
 - Every word and sentence you look up is recorded in your [Vocabulary](../vocabulary.md), and a word you tap becomes a card in your **My vocabulary** deck, with its sentence.
 
-## The More panel
+## Word and sentence details
 
-**More** opens the full detail for a word or sentence:
+Tap the translation on the card to open the full detail for the word or the sentence:
 
-- **Translation**, with **Listen**. For a word, **Listen in context** plays its sentence, shown with the word highlighted.
+- **Translation**, with **Listen**.
 - **Reading aid**, when the word or sentence has one.
 - **Grammar of reading**, when the sentence contains a construction it covers, with a link to the comparison.
 - **Across the six**: the word's equivalents in all six languages, your languages in full ink.
 - **Save to vocabulary** marks it as saved in your Vocabulary and makes it a card in **My vocabulary**. For a word your tap has just made a card, it reads **Added**, with **Undo** to take the card back out.
 - **Add to a deck** lists your decks in this language; pick a vocabulary deck to open its workspace with the word or sentence in the box, or start a **New deck**.
 - **Ask about this** opens the [Coach](../coach.md) with the word or sentence in view.
+
+On review cards, in notes and in **My vocabulary**, a word's card keeps a **More** row that opens the same details. There, a word's details also show its sentence, with **Listen in context**.
+
+On a phone, **Save to vocabulary** and **Add to a deck** read **Save** and **To a deck**.
 
 ## Reading aids
 
@@ -53,10 +58,10 @@ On a word:
 - **Seen earlier**: links a word back to where it first appeared in the text.
 - **Safe to skip**: the gist survives without it.
 
-On a sentence, its aids shown under **The sentence** on the card of any word in it:
+On a sentence, its aids shown on the **Sentence** side of the card of any word in it:
 
 - **Safe to skip** on a whole sentence.
-- A **dotted underline** marks a sentence with a construction the [grammar of reading](../grammar/grammar-of-reading.md) covers. Tap a word in it, then **The sentence**, for the comparison: whether the language you are learning differs from yours here or works the same way, with a link to the full comparison. That page brings you back to the same sentence.
+- A **dotted underline** marks a sentence with a construction the [grammar of reading](../grammar/grammar-of-reading.md) covers. Tap a word in it and switch to **Sentence** for the comparison: whether the language you are learning differs from yours here or works the same way, with a link to the full comparison. That page brings you back to the same sentence.
 
 **Aids** in the reading controls switches between **Full** and **Light**; Light keeps only the aids that matter most. Aids fade as your level rises (beginners see many, advanced readers few), and a language you marked as native has none. Aids are prepared in the background, so a document you just added may show them a little later.
 

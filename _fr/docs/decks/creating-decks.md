@@ -89,7 +89,7 @@ Les cartes d'un paquet de verbes arrivent avec leurs phrases d'exemple.
 Vous ne partez pas toujours d'un paquet vide :
 
 - **Copiez** un paquet de la Bibliothèque ou un paquet public dans Mes paquets et il devient le vôtre à étudier. Voir [Gérer les paquets](managing-decks.md).
-- **Ajouter à un paquet** dans le lecteur (depuis le panneau **Plus** d'un mot) ouvre l'espace de travail d'un paquet de vocabulaire avec le mot ou la phrase dans la zone.
+- **Ajouter à un paquet** dans le lecteur (depuis le détail d'un mot ou d'une phrase) ouvre l'espace de travail d'un paquet de vocabulaire avec le mot ou la phrase dans la zone.
 - **Ajouter à un paquet** sur une page de verbe ou sur la page d'une forme ouvre l'un de vos paquets de verbes avec le verbe en nouvelle ligne ou, si vous n'avez pas encore de paquet de verbes dans cette langue, **Nouveau paquet de verbes** avec le verbe coché. Voir [Travailler avec les verbes](../verbs/working-with-verbs.md#ajouter-un-verbe-à-un-paquet).
 - Immersive remplit les paquets **Mon vocabulaire**, **De la lecture** et **Pratique de grammaire** au fil de vos études. Voir [Paquets et révisions](../decks.md#deux-sortes-de-paquets).
 
