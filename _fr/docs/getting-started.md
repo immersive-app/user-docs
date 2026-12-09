@@ -54,7 +54,7 @@ Le bouton rond en bas à droite vous permet de poser une question au coach sur c
 
 Immersive fonctionne dans votre navigateur, sur tous les appareils. Sur un téléphone, ajoutez-le à votre écran d'accueil : il s'ouvre alors en plein écran, comme une application. Les badges App Store et Google Play, en bas des pages publiques d'Immersive, ouvrent une page avec la marche à suivre, dans Safari sur un iPhone ou dans Chrome sur Android ; quand le navigateur le propose, **Installer Immersive** le fait d'un seul geste.
 
-Les applications iPhone et Android sont en bêta. **Rejoindre la bêta**, sur la même page, demande une invitation : vous vous connectez ou créez un compte d'abord, puis la page indique que vous l'avez demandée. Les invitations arrivent par e-mail. Vous installez l'application iPhone avec TestFlight, l'application d'Apple pour tester les versions bêta, et l'application Android depuis Google Play.
+Les applications iPhone et Android sont en bêta. **Rejoindre la bêta**, sur la même page, demande une invitation : vous vous connectez ou créez un compte d'abord, puis la page indique que vous l'avez demandée. Les invitations arrivent par e-mail. Vous installez l'application iPhone avec TestFlight, l'application d'Apple pour tester les versions bêta, et l'application Android depuis Google Play. Premium fonctionne dans les applications comme sur le web : voir [Gratuit et Premium](plans.md).
 
 ## E-mails
 

@@ -7,7 +7,7 @@ lang: it
 
 # Profilo e progressi
 
-La Home è il punto di partenza: il tuo piano di studio, con l'unica cosa da fare adesso. Tutto il resto che ti riguarda come studente sta dietro: **Progressi**, **Vocabolario**, **Attività**, **Valutare** e **Account**. Sul telefono aprile da **Altro** (⋯) in cima alla Home; sul computer, dal menu della tua immagine del profilo. Ogni pagina ha un modo per tornare alla Home.
+La Home è il punto di partenza: il tuo piano di studio, con l'unica cosa da fare adesso. Tutto il resto che ti riguarda come studente sta dietro: **Progressi**, **Vocabolario**, **Attività**, **Valutare** e **Account**, preceduti da **Piano** (vedi [Gratuito e Premium](plans.md)). Sul telefono aprile da **Altro** (⋯) in cima alla Home; sul computer, dal menu della tua immagine del profilo. Ogni pagina ha un modo per tornare alla Home.
 
 ---
 

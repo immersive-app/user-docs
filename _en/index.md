@@ -81,7 +81,7 @@ Signing up unlocks the learning tools:
 - **[Vocabulary](docs/vocabulary.md)**: the words and sentences you look up, collected for you; the words you tap are already cards in a deck.
 - **[Profile & Progress](docs/profile.md)**: what to do next, where you stand, your study activity, evaluations with classmates, and your account.
 
-Everything is free during the beta.
+Immersive has two plans: Free, which costs nothing, and Premium. See [Free and Premium](docs/plans.md).
 
 ## Creating an account
 

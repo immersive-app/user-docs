@@ -7,7 +7,7 @@ lang: pt
 
 # Perfil e Progresso
 
-O Início é onde começa: o seu plano de estudo, com a única coisa a fazer agora. Tudo o resto sobre si enquanto aprendente está por detrás: **Progresso**, **Vocabulário**, **Atividade**, **Avaliar** e **Conta**. No telemóvel, abra-as em **Mais** (⋯), no topo do Início; no computador, no menu da sua foto de perfil. Cada página tem uma forma de voltar ao Início.
+O Início é onde começa: o seu plano de estudo, com a única coisa a fazer agora. Tudo o resto sobre si enquanto aprendente está por detrás: **Progresso**, **Vocabulário**, **Atividade**, **Avaliar** e **Conta**, precedidos de **Plano** (ver [Gratuito e Premium](plans.md)). No telemóvel, abra-as em **Mais** (⋯), no topo do Início; no computador, no menu da sua foto de perfil. Cada página tem uma forma de voltar ao Início.
 
 ---
 

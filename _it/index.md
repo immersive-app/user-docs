@@ -82,7 +82,7 @@ Registrarti sblocca gli strumenti di apprendimento:
 - **[Vocabolario](docs/vocabulary.md)**: le parole e le frasi che consulti, raccolte per te; le parole che tocchi sono già carte di un mazzo.
 - **[Profilo e progressi](docs/profile.md)**: la prossima cosa da fare, a che punto sei, la tua attività di studio, le valutazioni con i compagni e il tuo account.
 
-Durante la beta è tutto gratuito.
+Immersive ha due piani: Gratuito, che non costa nulla, e Premium. Vedi [Gratuito e Premium](docs/plans.md).
 
 ## Creare un account
 

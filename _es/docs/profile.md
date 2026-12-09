@@ -7,7 +7,7 @@ lang: es
 
 # Perfil y progreso
 
-Inicio es donde empiezas: tu plan de estudio, con lo único que hay que hacer ahora. Todo lo demás sobre ti como estudiante está detrás: **Progreso**, **Vocabulario**, **Actividad**, **Evaluar** y **Cuenta**. En el móvil, ábrelas desde **Más** (⋯) arriba en Inicio; en el ordenador, desde el menú de tu foto de perfil. Cada página tiene una forma de volver a Inicio.
+Inicio es donde empiezas: tu plan de estudio, con lo único que hay que hacer ahora. Todo lo demás sobre ti como estudiante está detrás: **Progreso**, **Vocabulario**, **Actividad**, **Evaluar** y **Cuenta**, precedidos de **Plan** (ver [Gratis y Premium](plans.md)). En el móvil, ábrelas desde **Más** (⋯) arriba en Inicio; en el ordenador, desde el menú de tu foto de perfil. Cada página tiene una forma de volver a Inicio.
 
 ---
 

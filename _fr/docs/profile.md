@@ -7,7 +7,7 @@ lang: fr
 
 # Profil et progression
 
-L'Accueil est votre point de départ : votre plan d'étude, avec la chose à faire maintenant. Tout le reste de ce qui vous concerne en tant qu'apprenant se trouve derrière : **Progression**, **Vocabulaire**, **Activité**, **Évaluer** et **Compte**. Sur un téléphone, ouvrez ces pages depuis **Plus** (⋯) en haut de l'Accueil ; sur un ordinateur, depuis le menu de votre photo de profil. Chaque page a un lien de retour vers l'Accueil.
+L'Accueil est votre point de départ : votre plan d'étude, avec la chose à faire maintenant. Tout le reste de ce qui vous concerne en tant qu'apprenant se trouve derrière : **Progression**, **Vocabulaire**, **Activité**, **Évaluer** et **Compte**, précédés de **Formule** (voir [Gratuit et Premium](plans.md)). Sur un téléphone, ouvrez ces pages depuis **Plus** (⋯) en haut de l'Accueil ; sur un ordinateur, depuis le menu de votre photo de profil. Chaque page a un lien de retour vers l'Accueil.
 
 ---
 

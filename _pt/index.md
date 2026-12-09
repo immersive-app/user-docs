@@ -82,7 +82,7 @@ Criar conta desbloqueia as ferramentas de aprendizagem:
 - **[Vocabulário](docs/vocabulary.md)**: as palavras e frases que consulta, recolhidas para si; as palavras em que toca já são cartões de um baralho.
 - **[Perfil e Progresso](docs/profile.md)**: o que fazer a seguir, onde está, a sua atividade de estudo, avaliações com colegas e a sua conta.
 
-Tudo é gratuito durante a beta.
+O Immersive tem dois planos: o Gratuito, que não custa nada, e o Premium. Ver [Gratuito e Premium](docs/plans.md).
 
 ## Criar uma conta
 

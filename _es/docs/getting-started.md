@@ -54,7 +54,7 @@ Con el botón redondo de la esquina inferior derecha puedes preguntarle al coach
 
 Immersive funciona en tu navegador, en cualquier dispositivo. En un móvil, añádelo a tu pantalla de inicio y se abrirá a pantalla completa, como una aplicación. Los distintivos de App Store y Google Play, al pie de las páginas públicas de Immersive, abren una página con los pasos, en Safari para iPhone o en Chrome para Android; cuando el navegador lo ofrece, **Instalar Immersive** lo hace con un toque.
 
-Las aplicaciones para iPhone y Android están en beta. **Únete a la beta**, en la misma página, pide una invitación: primero inicias sesión o creas una cuenta, y después la página indica que ya la has pedido. Las invitaciones llegan por correo. La aplicación para iPhone se instala con TestFlight, la aplicación de Apple para probar versiones beta, y la de Android desde Google Play.
+Las aplicaciones para iPhone y Android están en beta. **Únete a la beta**, en la misma página, pide una invitación: primero inicias sesión o creas una cuenta, y después la página indica que ya la has pedido. Las invitaciones llegan por correo. La aplicación para iPhone se instala con TestFlight, la aplicación de Apple para probar versiones beta, y la de Android desde Google Play. Premium funciona en las aplicaciones igual que en la web: ver [Gratis y Premium](plans.md).
 
 ## Correos
 

@@ -46,7 +46,7 @@ Signed in, **Invite a friend** in the footer of Immersive's public pages sends a
 
 ## Deleting your account
 
-**Remove my account** in **Profile → Account** deletes your account and all its data, after a confirmation. This cannot be undone. You are signed out straight away.
+**Remove my account** in **Profile → Account** deletes your account and all its data, after a confirmation. This cannot be undone. You are signed out straight away. A Premium subscription bought on the web is cancelled at the end of the period you paid for; one from the App Store or Google Play is not, so cancel it in the store first. See [Free and Premium](plans.md#deleting-your-account).
 
 ## Further reading
 

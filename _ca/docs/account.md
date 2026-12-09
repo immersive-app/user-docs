@@ -47,7 +47,7 @@ Amb la sessió iniciada, **Convida un amic** al peu de les pàgines públiques d
 
 ## Eliminar el compte
 
-**Elimina el meu compte** a **Perfil → Compte** elimina el teu compte i totes les seves dades, després d'una confirmació. No es pot desfer. Se't tanca la sessió immediatament.
+**Elimina el meu compte** a **Perfil → Compte** elimina el teu compte i totes les seves dades, després d'una confirmació. No es pot desfer. Se't tanca la sessió immediatament. Una subscripció Premium comprada al web es cancel·la al final del període pagat; una de l'App Store o de Google Play no, així que cancel·la-la abans a la botiga. Vegeu [Gratuït i Premium](plans.md#eliminar-el-teu-compte).
 
 ## Per llegir més
 
