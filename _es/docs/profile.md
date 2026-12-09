@@ -20,7 +20,7 @@ Inicio es tu plan de estudio, con lo único que hay que hacer ahora.
 - **Seguir leyendo**, solo mientras lees un libro o un texto: una fila que lo abre donde lo dejaste.
 - **Primeros pasos**, en tus primeros días, encima del plan.
 - **Tu plan**: las diez notas de gramática que más vale la pena estudiar ahora, con **Practicar con tu plan**. Ver [Tu plan](grammar.md#tu-plan).
-- **Gramática por nivel**: una línea de A1 a C1, cada nivel con un círculo que se llena a medida que crece tu dominio. Abre el mapa de gramática en la página de Gramática.
+- **Gramática por nivel**: una línea de A1 a C1, cada nivel con un círculo que se llena a medida que crece tu dominio. Abre la página de Gramática.
 
 En el ordenador, Inicio tiene dos columnas: el plan a la izquierda; el botón principal, Seguir leyendo y Gramática por nivel a la derecha.
 

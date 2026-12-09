@@ -19,7 +19,7 @@ Home is your study plan, with the one thing to do now.
 - **Continue reading**, only while you are reading a book or a text: one row that opens it where you are.
 - **First steps**, in your first days, above the plan.
 - **Your plan**: the ten grammar notes most worth studying next, with **Practise your plan**. See [Your plan](grammar.md#your-plan).
-- **Grammar by level**: one line from A1 to C1, each level with a circle that fills as your mastery grows. It opens the grammar map on the Grammar page.
+- **Grammar by level**: one line from A1 to C1, each level with a circle that fills as your mastery grows. It opens the Grammar page.
 
 On a computer, Home is two columns: the plan on the left; the main button, Continue reading, and Grammar by level on the right.
 

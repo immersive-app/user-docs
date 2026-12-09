@@ -44,7 +44,7 @@ Cinco pestañas, en este orden. En un ordenador van arriba; en un móvil o una t
 
 - **Gramática**: las notas por nivel, con sus ejercicios y la práctica. Ver [Gramática](grammar.md).
 - **Mazos**: tus mazos, la Biblioteca de mazos y tu historial de repasos. Ver [Mazos y repasos](decks.md).
-- **Inicio**: qué hacer a continuación, el recuadro Primeros pasos durante tus primeros días, tu plan y las notas de gramática por nivel. Su menú lleva a Progreso, Vocabulario, Actividad, Evaluar y Cuenta. Ver [Perfil y progreso](profile.md).
+- **Inicio**: qué hacer a continuación, el recuadro Primeros pasos durante tus primeros días, tu plan y tu gramática por nivel. Su menú lleva a Progreso, Vocabulario, Actividad, Evaluar y Cuenta. Ver [Perfil y progreso](profile.md).
 - **Lectura**: tus libros y documentos, y la Biblioteca de textos. Ver [Documentos](documents.md).
 - **Verbos**: tablas de conjugación con audio y frases de ejemplo. Ver [Verbos](verbs.md).
 

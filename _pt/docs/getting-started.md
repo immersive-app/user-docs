@@ -44,7 +44,7 @@ Cinco separadores, por esta ordem. Num computador ficam em cima; num telemóvel 
 
 - **Gramática**: as notas por nível, com os respetivos exercícios e a prática. Ver [Gramática](grammar.md).
 - **Baralhos**: os seus baralhos, a Biblioteca de baralhos e o histórico das suas revisões. Ver [Baralhos e Revisões](decks.md).
-- **Início**: o que fazer a seguir, o quadro Primeiros passos nos primeiros dias, o seu plano e as notas de gramática por nível. No menu do Início, pode aceder a Progresso, Vocabulário, Atividade, Avaliar e Conta. Ver [Perfil e Progresso](profile.md).
+- **Início**: o que fazer a seguir, o quadro Primeiros passos nos primeiros dias, o seu plano e a sua gramática por nível. No menu do Início, pode aceder a Progresso, Vocabulário, Atividade, Avaliar e Conta. Ver [Perfil e Progresso](profile.md).
 - **Leitura**: os seus livros e documentos, e a Biblioteca de textos. Ver [Documentos](documents.md).
 - **Verbos**: tabelas de conjugação com áudio e frases de exemplo. Ver [Verbos](verbs.md).
 

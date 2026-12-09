@@ -20,7 +20,7 @@ L'Accueil est votre plan d'étude, avec la chose à faire maintenant.
 - **Reprendre la lecture**, seulement pendant que vous lisez un livre ou un texte : une ligne qui l'ouvre là où vous en êtes.
 - **Premiers pas**, pendant vos premiers jours, au-dessus du plan.
 - **Votre plan** : les dix fiches de grammaire les plus utiles à étudier ensuite, avec **S'entraîner avec votre plan**. Voir [Votre plan](grammar.md#votre-plan).
-- **Grammaire par niveau** : une ligne de A1 à C1, chaque niveau avec un cercle qui se remplit à mesure que votre maîtrise grandit. Elle ouvre la carte de grammaire sur la page Grammaire.
+- **Grammaire par niveau** : une ligne de A1 à C1, chaque niveau avec un cercle qui se remplit à mesure que votre maîtrise grandit. Elle ouvre la page Grammaire.
 
 Sur un ordinateur, l'Accueil a deux colonnes : le plan à gauche ; le bouton principal, Reprendre la lecture et Grammaire par niveau à droite.
 

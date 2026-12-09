@@ -44,7 +44,7 @@ Cinq onglets, dans cet ordre. Sur un ordinateur, ils sont en haut ; sur un té
 
 - **Grammaire** : les fiches par niveau, avec leurs exercices et l'entraînement. Voir [Grammaire](grammar.md).
 - **Paquets** : vos paquets, la Bibliothèque de paquets, et l'historique de vos révisions. Voir [Paquets et révisions](decks.md).
-- **Accueil** : ce qu'il y a à faire, l'encadré Premiers pas pendant vos premiers jours, votre plan, et les fiches de grammaire par niveau. Son menu donne accès à Progression, Vocabulaire, Activité, Évaluer et Compte. Voir [Profil et progression](profile.md).
+- **Accueil** : ce qu'il y a à faire, l'encadré Premiers pas pendant vos premiers jours, votre plan, et votre grammaire par niveau. Son menu donne accès à Progression, Vocabulaire, Activité, Évaluer et Compte. Voir [Profil et progression](profile.md).
 - **Lecture** : vos livres et vos documents, et la Bibliothèque de textes. Voir [Documents](documents.md).
 - **Verbes** : des tableaux de conjugaison avec audio et phrases d'exemple. Voir [Verbes](verbs.md).
 

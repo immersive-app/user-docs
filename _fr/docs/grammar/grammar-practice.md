@@ -44,7 +44,7 @@ Sans carte de grammaire, la page de révision affiche **Pas encore de cartes** e
 
 ## Testez-vous
 
-Un test fait le point sur tout un niveau ou tout un domaine d'un coup. **Testez-vous** se trouve sur la page d'un niveau et sur celle d'un domaine, sous son bouton principal, dès qu'il y a de quoi vous interroger. Là où la grammaire est présentée par niveau (**Par niveau et domaine** sur la page Grammaire, sur un écran plus large ; **La grammaire par niveau** dans [Profil → Accueil](../profile.md#accueil)), chaque niveau a aussi son **Testez-vous en B1** : le bouton marqué d'une coche à côté de la maîtrise du niveau ou, sur un téléphone, le lien à côté de **Ouvrir B1** une fois le niveau déplié.
+Un test fait le point sur tout un niveau ou tout un domaine d'un coup. **Testez-vous** se trouve sur la page d'un niveau et sur celle d'un domaine, sous son bouton principal, dès qu'il y a de quoi vous interroger. Sur un ordinateur avec une souris, **Par niveau et domaine**, sur la page Grammaire, a aussi un **Testez-vous en B1** pour chaque niveau : le bouton marqué d'une coche à côté de la maîtrise du niveau.
 
 Un test compte jusqu'à dix questions, sur une seule page. Ce sont vos propres cartes de grammaire pour les fiches du niveau ou du domaine : une fiche par question tant qu'il y a assez de fiches, et des types d'exercice variés. Pour une fiche dont vous n'avez encore aucune carte, le test les crée d'abord dans **Pratique de grammaire**, comme le fait **Pratiquer**. Pour une question à choix, choisissez une option ; pour les autres, tapez la réponse. Ni indice ni coach pendant le test.
 
@@ -58,7 +58,7 @@ Chaque réponse compte comme une révision de sa carte, notée comme dans une r�
 
 ## Où vous en êtes
 
-Chaque révision met à jour votre maîtrise de la fiche, de son domaine et de son niveau, affichée sur la page Grammaire et sur chaque fiche. Dans [Profil → Accueil](../profile.md#accueil), **La grammaire par niveau** montre votre maîtrise de chaque niveau et combien de ses cartes de grammaire sont à revoir.
+Chaque révision met à jour votre maîtrise de la fiche, de son domaine et de son niveau, affichée sur la page Grammaire et sur chaque fiche. Dans [Profil → Accueil](../profile.md#accueil), **Grammaire par niveau** montre votre maîtrise de chaque niveau et ouvre la page Grammaire.
 
 ## Pour aller plus loin
 

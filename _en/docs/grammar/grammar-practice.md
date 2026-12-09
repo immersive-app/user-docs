@@ -43,7 +43,7 @@ With no grammar cards yet, the review page says **No cards yet** and suggests no
 
 ## Test yourself
 
-A quiz checks a whole level or area at once. **Test yourself** is on a level page and on an area page, under its main button, when there is something to ask. In the grammar map (**By level and area** on the Grammar page on a wider screen, **Grammar by level** on [Profile → Home](../profile.md#home)), each level has **Test yourself on B1** too: the button with a tick beside the level's mastery, or, on a phone, the link beside **Open B1** once you open the level.
+A quiz checks a whole level or area at once. **Test yourself** is on a level page and on an area page, under its main button, when there is something to ask. On a computer with a mouse, **By level and area** on the Grammar page also has **Test yourself on B1** for each level: the button with a tick beside the level's mastery.
 
 A quiz is up to ten questions on one page. They are your own grammar cards for the level's or area's notes, one note per question while there are notes enough, the kinds mixed. For a note you have no cards for yet, the quiz first makes them in **Grammar practice**, as **Practise** does. You pick an option to answer a choice question and type the others. There is no hint and no coach while you are being tested.
 
@@ -57,7 +57,7 @@ Every answer counts as a review of its card, graded as a grammar review grades i
 
 ## Your standing
 
-Every review updates your mastery of the note, its area, and its level, shown on the Grammar page and on each note. On [Profile → Home](../profile.md#home), **Grammar by level** shows each level's mastery and how many of its grammar cards are due.
+Every review updates your mastery of the note, its area, and its level, shown on the Grammar page and on each note. On [Profile → Home](../profile.md#home), **Grammar by level** shows each level's mastery and opens the Grammar page.
 
 ## Further reading
 

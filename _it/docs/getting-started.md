@@ -44,7 +44,7 @@ Cinque schede, in quest'ordine. Su un computer sono in alto; su un telefono o un
 
 - **Grammatica**: le note per livello, con i loro esercizi e la pratica. Vedi [Grammatica](grammar.md).
 - **Mazzi**: i tuoi mazzi, la Biblioteca dei mazzi e la cronologia dei tuoi ripassi. Vedi [Mazzi e ripassi](decks.md).
-- **Home**: cosa fare dopo, il riquadro Primi passi nei tuoi primi giorni, il tuo piano e le note di grammatica per livello. Dal suo menu accedi a Progressi, Vocabolario, Attività, Valutare e Account. Vedi [Profilo e progressi](profile.md).
+- **Home**: cosa fare dopo, il riquadro Primi passi nei tuoi primi giorni, il tuo piano e la tua grammatica per livello. Dal suo menu accedi a Progressi, Vocabolario, Attività, Valutare e Account. Vedi [Profilo e progressi](profile.md).
 - **Lettura**: i tuoi libri e documenti, e la Biblioteca dei testi. Vedi [Documenti](documents.md).
 - **Verbi**: tabelle di coniugazione con audio e frasi d'esempio. Vedi [Verbi](verbs.md).
 

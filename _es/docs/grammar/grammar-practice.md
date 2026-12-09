@@ -44,7 +44,7 @@ Si aún no tienes tarjetas de gramática, la página de repaso dice **Aún no ha
 
 ## Ponte a prueba
 
-Un test repasa de una vez todo un nivel o toda un área. **Ponte a prueba** está en la página de un nivel y en la de un área, debajo de su botón principal, cuando hay algo que preguntarte. Donde la gramática se muestra por niveles (**Por nivel y área** en la página de Gramática, en una pantalla más ancha; **Gramática por nivel** en [Perfil → Inicio](../profile.md#inicio)), cada nivel tiene también su **Ponte a prueba en B1**: el botón con una marca de verificación junto al dominio del nivel o, en un móvil, el enlace junto a **Abrir B1** al desplegar el nivel.
+Un test repasa de una vez todo un nivel o toda un área. **Ponte a prueba** está en la página de un nivel y en la de un área, debajo de su botón principal, cuando hay algo que preguntarte. En un ordenador con ratón, **Por nivel y área**, en la página de Gramática, también tiene un **Ponte a prueba en B1** para cada nivel: el botón con una marca de verificación junto al dominio del nivel.
 
 Un test tiene hasta diez preguntas en una sola página. Son tus propias tarjetas de gramática de las notas del nivel o del área: una nota por pregunta mientras haya notas suficientes, con tipos de ejercicio variados. Si de una nota aún no tienes tarjetas, el test las crea primero en **Práctica de gramática**, como hace **Practicar**. Las preguntas de opciones se responden eligiendo una; las demás, escribiendo la respuesta. Durante el test no hay pistas ni coach.
 
@@ -58,7 +58,7 @@ Cada respuesta cuenta como un repaso de su tarjeta, calificado como en un repaso
 
 ## Tu situación
 
-Cada repaso actualiza tu dominio de la nota, de su área y de su nivel, que se muestra en la página de Gramática y en cada nota. En [Perfil → Inicio](../profile.md#inicio), **Gramática por nivel** muestra tu dominio de cada nivel y cuántas de sus tarjetas de gramática están pendientes.
+Cada repaso actualiza tu dominio de la nota, de su área y de su nivel, que se muestra en la página de Gramática y en cada nota. En [Perfil → Inicio](../profile.md#inicio), **Gramática por nivel** muestra tu dominio de cada nivel y abre la página de Gramática.
 
 ## Más lectura
 

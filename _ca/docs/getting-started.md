@@ -44,7 +44,7 @@ Cinc pestanyes, en aquest ordre. En un ordinador són a dalt; en un mòbil o una
 
 - **Gramàtica**: les notes per nivell, amb els seus exercicis i la pràctica. Vegeu [Gramàtica](grammar.md).
 - **Baralles**: les teves baralles, la Biblioteca de baralles i l'historial dels teus repassos. Vegeu [Baralles i repassos](decks.md).
-- **Inici**: què pots fer a continuació, el quadre Primers passos durant els primers dies, el teu pla i les notes de gramàtica per nivell. Des del seu menú pots anar a Progrés, Vocabulari, Activitat, Avaluar i Compte. Vegeu [Perfil i progrés](profile.md).
+- **Inici**: què pots fer a continuació, el quadre Primers passos durant els primers dies, el teu pla i la teva gramàtica per nivell. Des del seu menú pots anar a Progrés, Vocabulari, Activitat, Avaluar i Compte. Vegeu [Perfil i progrés](profile.md).
 - **Lectura**: els teus llibres i documents, i la Biblioteca de textos. Vegeu [Documents](documents.md).
 - **Verbs**: taules de conjugació amb àudio i frases d'exemple. Vegeu [Verbs](verbs.md).
 

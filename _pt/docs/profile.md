@@ -20,7 +20,7 @@ O Início é o seu plano de estudo, com a única coisa a fazer agora.
 - **Continuar a ler**, só enquanto lê um livro ou um texto: uma linha que o abre onde ficou.
 - **Primeiros passos**, nos seus primeiros dias, acima do plano.
 - **O seu plano**: as dez notas de gramática que mais vale a pena estudar a seguir, com **Praticar com o seu plano**. Ver [O seu plano](grammar.md#o-seu-plano).
-- **Gramática por nível**: uma linha de A1 a C1, cada nível com um círculo que se preenche à medida que o seu domínio cresce. Abre o mapa de gramática na página Gramática.
+- **Gramática por nível**: uma linha de A1 a C1, cada nível com um círculo que se preenche à medida que o seu domínio cresce. Abre a página Gramática.
 
 No computador, o Início tem duas colunas: o plano à esquerda; o botão principal, Continuar a ler e Gramática por nível à direita.
 

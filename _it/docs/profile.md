@@ -20,7 +20,7 @@ La Home è il tuo piano di studio, con l'unica cosa da fare adesso.
 - **Continua a leggere**, solo mentre leggi un libro o un testo: una riga che lo apre dove eri rimasto.
 - **Primi passi**, nei tuoi primi giorni, sopra il piano.
 - **Il tuo piano**: le dieci note di grammatica che più conviene studiare adesso, con **Esercitati con il tuo piano**. Vedi [Il tuo piano](grammar.md#il-tuo-piano).
-- **Grammatica per livello**: una riga da A1 a C1, ogni livello con un cerchio che si riempie man mano che cresce la tua padronanza. Apre la mappa della grammatica nella pagina Grammatica.
+- **Grammatica per livello**: una riga da A1 a C1, ogni livello con un cerchio che si riempie man mano che cresce la tua padronanza. Apre la pagina Grammatica.
 
 Sul computer la Home ha due colonne: il piano a sinistra; il pulsante principale, Continua a leggere e Grammatica per livello a destra.
 

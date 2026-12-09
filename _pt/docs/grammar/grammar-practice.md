@@ -44,7 +44,7 @@ Sem cartões de gramática ainda, a página de revisão diz **Ainda sem cartões
 
 ## Teste-se
 
-Um teste avalia de uma só vez um nível ou uma área inteira. **Teste-se** está na página de um nível e na de uma área, por baixo do botão principal, quando há alguma coisa para lhe perguntar. Onde a gramática aparece por nível (**Por nível e área** na página Gramática, num ecrã mais largo; **Gramática por nível** em [Perfil → Início](../profile.md#início)), cada nível tem também o seu **Teste-se no B1**: o botão com um visto ao lado do domínio do nível ou, num telemóvel, a ligação ao lado de **Abrir B1** quando abre o nível.
+Um teste avalia de uma só vez um nível ou uma área inteira. **Teste-se** está na página de um nível e na de uma área, por baixo do botão principal, quando há alguma coisa para lhe perguntar. Num computador com rato, **Por nível e área**, na página Gramática, tem também um **Teste-se no B1** para cada nível: o botão com um visto ao lado do domínio do nível.
 
 Um teste tem até dez perguntas, todas numa página. São os seus próprios cartões de gramática das notas do nível ou da área: uma nota por pergunta enquanto houver notas suficientes, com tipos de exercício variados. Para uma nota de que ainda não tem cartões, o teste cria-os primeiro em **Prática de gramática**, como faz **Praticar**. Às perguntas de escolha responde escolhendo uma opção, e às outras escrevendo a resposta. Durante o teste não há dicas nem coach.
 
@@ -58,7 +58,7 @@ Cada resposta conta como uma revisão do respetivo cartão, classificada como nu
 
 ## A sua situação
 
-Cada revisão atualiza o seu domínio da nota, da área e do nível, que aparece na página Gramática e em cada nota. Em [Perfil → Início](../profile.md#início), **Gramática por nível** mostra o seu domínio de cada nível e quantos dos seus cartões de gramática estão por rever.
+Cada revisão atualiza o seu domínio da nota, da área e do nível, que aparece na página Gramática e em cada nota. Em [Perfil → Início](../profile.md#início), **Gramática por nível** mostra o seu domínio de cada nível e abre a página Gramática.
 
 ## Para saber mais
 

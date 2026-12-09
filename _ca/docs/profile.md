@@ -20,7 +20,7 @@ L'Inici és el teu pla d'estudi, amb l'única cosa que cal fer ara.
 - **Continua llegint**, només mentre llegeixes un llibre o un text: una fila que l'obre on ho vas deixar.
 - **Primers passos**, els primers dies, damunt del pla.
 - **El teu pla**: les deu notes de gramàtica que més val la pena estudiar ara, amb **Practica amb el teu pla**. Vegeu [El teu pla](grammar.md#el-teu-pla).
-- **Gramàtica per nivell**: una línia de l'A1 al C1, cada nivell amb un cercle que s'omple a mesura que creix el teu domini. Obre el mapa de gramàtica a la pàgina Gramàtica.
+- **Gramàtica per nivell**: una línia de l'A1 al C1, cada nivell amb un cercle que s'omple a mesura que creix el teu domini. Obre la pàgina de Gramàtica.
 
 A l'ordinador, l'Inici té dues columnes: el pla a l'esquerra; el botó principal, Continua llegint i Gramàtica per nivell a la dreta.
 
