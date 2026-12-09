@@ -8,6 +8,8 @@ nav_order: 10
 
 Immersive has two plans. **Free** costs nothing, needs no card and has no end date. **Premium** is paid for and adds to Free.
 
+**Premium goes on sale on 15 December 2026.** Before that day nothing can be bought and nothing is charged.
+
 - **Free:** decks, cards and review, with no limit; reading, and importing your own texts; 5 new grammar notes each calendar month; and a weekly AI allowance for everyday use.
 - **Premium:** everything in Free, every published grammar note in every language, an AI allowance about 12 times as large, stronger AI models, and premium voices.
 

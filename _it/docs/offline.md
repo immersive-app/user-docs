@@ -9,6 +9,8 @@ lang: it
 
 Nell'app Immersive per iPhone puoi scaricare ciò che vuoi studiare e usarlo senza connessione: in aereo, in metropolitana, ovunque il segnale sparisca. Scaricare fa parte di Premium. In un browser non si scarica nulla: i comandi qui sotto compaiono solo nell'app.
 
+I download arrivano con un aggiornamento dell'app. Se la tua app non mostra ancora nessun comando per scaricare, l'aggiornamento non ti è ancora arrivato.
+
 ## Scaricare
 
 **Scarica per usarlo offline** si trova:

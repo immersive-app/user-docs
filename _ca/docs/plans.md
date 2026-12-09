@@ -9,6 +9,8 @@ lang: ca
 
 Immersive té dos plans. **Gratuït** no costa res, no demana cap targeta i no té data de final. **Premium** és de pagament i s'afegeix a Gratuït.
 
+**Premium es posa a la venda el 15 de desembre de 2026.** Abans d'aquesta data no es pot comprar res i no es cobra res.
+
 - **Gratuït:** baralles, targetes i repassos, sense límit; llegir i importar els teus propis textos; 5 notes de gramàtica noves cada mes natural; i una assignació setmanal d'IA per a l'ús de cada dia.
 - **Premium:** tot el que inclou Gratuït, totes les notes de gramàtica publicades en totes les llengües, una assignació d'IA unes 12 vegades més gran, models d'IA més potents i veus premium.
 

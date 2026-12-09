@@ -9,6 +9,8 @@ lang: es
 
 Immersive tiene dos planes. **Gratis** no cuesta nada, no pide tarjeta y no tiene fecha de fin. **Premium** es de pago y se suma a Gratis.
 
+**Premium sale a la venta el 15 de diciembre de 2026.** Antes de esa fecha no se puede comprar nada y no se cobra nada.
+
 - **Gratis:** mazos, tarjetas y repasos, sin límite; leer e importar tus propios textos; 5 notas de gramática nuevas cada mes natural; y una asignación semanal de IA para el uso diario.
 - **Premium:** todo lo de Gratis, todas las notas de gramática publicadas en todos los idiomas, una asignación de IA unas 12 veces mayor, modelos de IA más potentes y voces premium.
 

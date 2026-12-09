@@ -9,6 +9,8 @@ lang: fr
 
 Immersive propose deux formules. **Gratuit** ne coûte rien, ne demande aucune carte et n'a pas de date de fin. **Premium** est payant et s'ajoute à Gratuit.
 
+**Premium sera mis en vente le 15 décembre 2026.** Avant cette date, rien ne peut être acheté et rien n'est facturé.
+
 - **Gratuit :** les paquets, les cartes et les révisions, sans limite ; la lecture et l'import de vos propres textes ; 5 nouvelles fiches de grammaire par mois civil ; et un quota hebdomadaire d'IA pour un usage quotidien.
 - **Premium :** tout ce que contient Gratuit, toutes les fiches de grammaire publiées dans toutes les langues, un quota d'IA environ 12 fois plus grand, des modèles d'IA plus puissants et des voix premium.
 

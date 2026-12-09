@@ -9,6 +9,8 @@ lang: pt
 
 O Immersive tem dois planos. O **Gratuito** não custa nada, não pede cartão e não tem data de fim. O **Premium** é pago e acrescenta ao Gratuito.
 
+**O Premium fica à venda a 15 de dezembro de 2026.** Antes dessa data não é possível comprar nada e nada é cobrado.
+
 - **Gratuito:** baralhos, cartões e revisões, sem limite; leitura e importação dos seus próprios textos; 5 notas de gramática novas por mês civil; e uma quota semanal de IA para o uso diário.
 - **Premium:** tudo o que o Gratuito inclui, todas as notas de gramática publicadas em todas as línguas, uma quota de IA cerca de 12 vezes maior, modelos de IA mais potentes e vozes premium.
 
