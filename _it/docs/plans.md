@@ -14,7 +14,7 @@ Immersive ha due piani. **Gratuito** non costa nulla, non chiede una carta e non
 
 Qualunque sia il tuo piano, tutto ciò che hai creato resta tuo e resta utilizzabile.
 
-**Piano**, nel menu **…** della Home e in Profilo → Account, apre la pagina del tuo piano: cosa include il tuo account, cosa resta questo mese e questa settimana, e i modi per acquistare Premium. **Prezzi**, in fondo alle pagine, confronta i due piani.
+**Piano**, nel menu **…** della Home e in Profilo → Account, apre la pagina del tuo piano: cosa include il tuo account, cosa resta questo mese e questa settimana, e i modi per acquistare Premium. **Prezzi**, in fondo alle pagine in un browser, confronta i due piani.
 
 ## Note di grammatica
 

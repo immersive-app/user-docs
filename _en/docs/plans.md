@@ -13,7 +13,7 @@ Immersive has two plans. **Free** costs nothing, needs no card and has no end da
 
 Whatever your plan, everything you made stays yours and stays usable.
 
-**Plan**, in Home's **…** menu and in Profile → Account, opens your plan page: what your account includes, what is left this month and this week, and the ways to buy Premium. **Prices**, at the foot of the pages, compares the two plans.
+**Plan**, in Home's **…** menu and in Profile → Account, opens your plan page: what your account includes, what is left this month and this week, and the ways to buy Premium. **Prices**, at the foot of the pages in a browser, compares the two plans.
 
 ## Grammar notes
 

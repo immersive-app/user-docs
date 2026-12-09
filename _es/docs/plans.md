@@ -14,7 +14,7 @@ Immersive tiene dos planes. **Gratis** no cuesta nada, no pide tarjeta y no tien
 
 Sea cual sea tu plan, todo lo que has creado sigue siendo tuyo y se puede seguir usando.
 
-**Plan**, en el menú **…** de Inicio y en Perfil → Cuenta, abre la página de tu plan: lo que incluye tu cuenta, lo que te queda este mes y esta semana, y las formas de comprar Premium. **Precios**, al pie de las páginas, compara los dos planes.
+**Plan**, en el menú **…** de Inicio y en Perfil → Cuenta, abre la página de tu plan: lo que incluye tu cuenta, lo que te queda este mes y esta semana, y las formas de comprar Premium. **Precios**, al pie de las páginas en un navegador, compara los dos planes.
 
 ## Notas de gramática
 

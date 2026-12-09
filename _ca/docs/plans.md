@@ -14,7 +14,7 @@ Immersive té dos plans. **Gratuït** no costa res, no demana cap targeta i no t
 
 Sigui quin sigui el teu pla, tot el que has creat continua sent teu i continua sent utilitzable.
 
-**Pla**, al menú **…** de l'Inici i a Perfil → Compte, obre la pàgina del teu pla: què inclou el teu compte, què et queda aquest mes i aquesta setmana, i les maneres de comprar Premium. **Preus**, al peu de les pàgines, compara els dos plans.
+**Pla**, al menú **…** de l'Inici i a Perfil → Compte, obre la pàgina del teu pla: què inclou el teu compte, què et queda aquest mes i aquesta setmana, i les maneres de comprar Premium. **Preus**, al peu de les pàgines en un navegador, compara els dos plans.
 
 ## Notes de gramàtica
 

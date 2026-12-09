@@ -14,7 +14,7 @@ Immersive propose deux formules. **Gratuit** ne coûte rien, ne demande aucune c
 
 Quelle que soit votre formule, tout ce que vous avez créé reste à vous et reste utilisable.
 
-**Formule**, dans le menu **…** de l'Accueil et dans Profil → Compte, ouvre la page de votre formule : ce que votre compte comprend, ce qui reste ce mois-ci et cette semaine, et les façons d'acheter Premium. **Tarifs**, en bas des pages, compare les deux formules.
+**Formule**, dans le menu **…** de l'Accueil et dans Profil → Compte, ouvre la page de votre formule : ce que votre compte comprend, ce qui reste ce mois-ci et cette semaine, et les façons d'acheter Premium. **Tarifs**, en bas des pages dans un navigateur, compare les deux formules.
 
 ## Fiches de grammaire
 
