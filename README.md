@@ -48,6 +48,16 @@ Then open http://127.0.0.1:4000/user-docs/.
   edition (search, outline, menu); pager labels and `lang` are set per
   collection in `_config.yml` defaults.
 
+- **Maintenance page.** `maintenance/<code>.md` with `_layouts/maintenance.html`,
+  served at `/user-docs/maintenance/` (English) and `/user-docs/<code>/maintenance/`
+  (immersive#4533). A Cloudflare Worker on immersive-app.com serves it, in the
+  visitor's language, while the app's server cannot be reached, so these URLs
+  must not move. The pages sit outside the editions' collections, so they are
+  in no sidebar, search index or pager, and `noindex` keeps them out of the
+  sitemap and llms.txt. The layout has no script and every address in it is
+  absolute, because the page is shown on immersive-app.com. The Worker keeps a
+  copy for a day, so a change reaches visitors within a day.
+
 ### Theme overrides
 
 These are copies of the theme's includes with marked edits. When bumping

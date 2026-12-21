@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+{%- comment -%}
+  The maintenance page (immersive-app/immersive#4533). Cloudflare serves it
+  from immersive-app.com while the app's server cannot be reached, so every
+  address in it is absolute: a path would be asked of the server that is down.
+  It has the guide's stylesheets, colours and navbar, and no script: no
+  search, no sidebar, no language switcher, and the light appearance only.
+{%- endcomment -%}
+{%- assign theme = site.jekyll_vitepress -%}
+{%- assign logo = theme.branding.logo -%}
+<html lang="{{ page.lang }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>{{ page.title }} | {{ site.title }}</title>
+    <link rel="icon" href="{{ logo.default | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/vitepress-core.css' | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/vitepress-components.css' | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/vitepress-overrides.css' | absolute_url }}">
+    <style>
+      :root {
+        --vp-font-family-base: {{ theme.typography.body_font_family }};
+        {%- for pair in theme.tokens.light %}
+        {{ pair[0] }}: {{ pair[1] }};
+        {%- endfor %}
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="Layout">
+        <header class="VPNav">
+          <div class="VPNavBar top">
+            <div class="wrapper">
+              <div class="container">
+                <div class="title">
+                  <div class="VPNavBarTitle">
+                    <a class="title" href="{{ page.guide_home | absolute_url }}">
+                      <img class="VPImage logo" src="{{ logo.default | absolute_url }}" width="{{ logo.width }}" height="{{ logo.height }}" alt="{{ logo.alt }}">
+                      <span>{{ site.title }}</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="VPContent" id="VPContent">
+          <div class="VPDoc">
+            <div class="container">
+              <div class="content">
+                <div class="content-container">
+                  <main class="main">
+                    <div class="vp-doc">
+                      {{ content }}
+                    </div>
+                  </main>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
