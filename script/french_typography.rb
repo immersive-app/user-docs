@@ -21,7 +21,7 @@ CHECKS = {
 }.freeze
 
 problems = []
-Dir.glob(File.join(__dir__, "..", "_fr", "**", "*.md")).sort.each do |file|
+Dir.glob([File.join(__dir__, "..", "_fr", "**", "*.md"), File.join(__dir__, "..", "maintenance", "fr.md")]).sort.each do |file|
   lines = File.readlines(file)
   in_front = lines.first&.strip == "---"
   fenced = false
