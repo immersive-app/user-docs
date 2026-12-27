@@ -28,9 +28,9 @@ Un compte créé avant le lancement de Premium garde toutes les fiches ouvertes 
 
 Chaque compte reçoit des crédits d'IA chaque semaine, selon son propre cycle de sept jours : 20 avec Gratuit, 250 avec Premium. Les crédits non utilisés ne sont pas reportés. **L'IA cette semaine**, sur la page de votre formule, montre ce qui reste et quand arrivent les nouveaux crédits.
 
-- **Ce qui utilise des crédits :** poser une question au coach, la correction de vos textes, les outils d'écriture sur vos documents, la création de l'audio de vos propres textes, le scan, la génération de cartes, la création des aides à la lecture et des questions de vos propres textes, et l'estimation du niveau de votre propre livre. Une action utilise des crédits selon sa taille ; une action coûteuse affiche d'abord une estimation, et une action qui échoue n'en utilise aucun.
-- **Ce qui n'en utilise jamais :** les paquets, les cartes et les révisions, avec leur audio et l'évaluation de la prononciation ; la traduction d'un mot dans le lecteur ; les aides à la lecture, les questions et l'audio d'un texte de la Bibliothèque ; et l'audio déjà créé.
-- **Quand le quota est épuisé,** l'IA attend le renouvellement de vos crédits. Les paquets, les révisions, la traduction d'un mot dans le lecteur et l'audio déjà créé continuent.
+- **Ce qui utilise des crédits :** poser une question au coach, la correction de vos textes, les outils d'écriture sur vos documents, la création de l'audio de vos propres textes, le scan, la génération de cartes, la création des aides à la lecture de vos propres textes, et l'estimation du niveau de votre propre livre. Une action utilise des crédits selon sa taille ; une action coûteuse affiche d'abord une estimation, et une action qui échoue n'en utilise aucun.
+- **Ce qui n'en utilise jamais :** les paquets, les cartes et les révisions, avec leur audio et l'évaluation de la prononciation ; la traduction d'un mot dans le lecteur ; les aides à la lecture, les questions et l'audio d'un texte de la Bibliothèque ; les questions sur vos propres textes, avec une limite quotidienne pour les nouvelles ; et l'audio déjà créé.
+- **Quand le quota est épuisé,** l'IA attend le renouvellement de vos crédits. Les paquets, les révisions, la traduction d'un mot dans le lecteur, les questions sur vos propres textes et l'audio déjà créé continuent.
 
 ## Prix
 

@@ -28,9 +28,9 @@ Un account creato prima del lancio di Premium tiene aperte tutte le note per 30 
 
 Ogni account riceve crediti di IA ogni settimana, secondo il proprio ciclo di sette giorni: 20 con Gratuito, 250 con Premium. I crediti non usati non si accumulano. **L'IA questa settimana**, nella pagina del tuo piano, mostra cosa resta e quando arrivano i nuovi crediti.
 
-- **Cosa usa crediti:** fare domande al coach, la correzione dei testi, gli strumenti di scrittura sui tuoi documenti, creare l'audio dei tuoi testi, la scansione, generare carte, creare gli aiuti alla lettura e le domande per i tuoi testi, e stimare il livello di un tuo libro. Un'azione usa crediti in base alla sua dimensione; una costosa mostra prima una stima, e una che non riesce non ne usa.
-- **Cosa non li usa mai:** mazzi, carte e ripassi, con il loro audio e la valutazione della pronuncia; la traduzione di una parola nel lettore; gli aiuti alla lettura, le domande e l'audio di un testo della Biblioteca; e l'audio già creato.
-- **Quando finisce,** l'IA aspetta che i tuoi crediti si rinnovino. Mazzi, ripassi, la traduzione di una parola nel lettore e l'audio già creato continuano a funzionare.
+- **Cosa usa crediti:** fare domande al coach, la correzione dei testi, gli strumenti di scrittura sui tuoi documenti, creare l'audio dei tuoi testi, la scansione, generare carte, creare gli aiuti alla lettura per i tuoi testi, e stimare il livello di un tuo libro. Un'azione usa crediti in base alla sua dimensione; una costosa mostra prima una stima, e una che non riesce non ne usa.
+- **Cosa non li usa mai:** mazzi, carte e ripassi, con il loro audio e la valutazione della pronuncia; la traduzione di una parola nel lettore; gli aiuti alla lettura, le domande e l'audio di un testo della Biblioteca; le domande sui tuoi testi, con un limite giornaliero per quelle nuove; e l'audio già creato.
+- **Quando finisce,** l'IA aspetta che i tuoi crediti si rinnovino. Mazzi, ripassi, la traduzione di una parola nel lettore, le domande sui tuoi testi e l'audio già creato continuano a funzionare.
 
 ## Prezzi
 

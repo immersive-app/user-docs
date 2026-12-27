@@ -28,9 +28,9 @@ Uma conta criada antes do lançamento do Premium mantém todas as notas abertas 
 
 Cada conta recebe créditos de IA todas as semanas, segundo o seu próprio ciclo de sete dias: 20 no Gratuito, 250 no Premium. Os créditos não usados não transitam. **A IA esta semana**, na página do seu plano, mostra o que resta e quando chegam créditos novos.
 
-- **O que usa créditos:** fazer perguntas ao coach, a correção de textos, as ferramentas de escrita nos seus documentos, criar o áudio dos seus próprios textos, digitalizar, gerar cartões, criar as ajudas de leitura e as perguntas dos seus próprios textos, e calcular o nível de um livro seu. Uma ação usa créditos conforme o seu tamanho; uma ação dispendiosa mostra primeiro uma estimativa, e uma que falhe não usa nenhum.
-- **O que nunca os usa:** os baralhos, os cartões e as revisões, com o seu áudio e a avaliação da pronúncia; a tradução de uma palavra no leitor; as ajudas de leitura, as perguntas e o áudio de um texto da Biblioteca; e o áudio já criado.
-- **Quando se esgota,** a IA espera que os seus créditos se renovem. Os baralhos, as revisões, a tradução de uma palavra no leitor e o áudio já criado continuam a funcionar.
+- **O que usa créditos:** fazer perguntas ao coach, a correção de textos, as ferramentas de escrita nos seus documentos, criar o áudio dos seus próprios textos, digitalizar, gerar cartões, criar as ajudas de leitura dos seus próprios textos, e calcular o nível de um livro seu. Uma ação usa créditos conforme o seu tamanho; uma ação dispendiosa mostra primeiro uma estimativa, e uma que falhe não usa nenhum.
+- **O que nunca os usa:** os baralhos, os cartões e as revisões, com o seu áudio e a avaliação da pronúncia; a tradução de uma palavra no leitor; as ajudas de leitura, as perguntas e o áudio de um texto da Biblioteca; as perguntas sobre os seus próprios textos, com um limite diário para as novas; e o áudio já criado.
+- **Quando se esgota,** a IA espera que os seus créditos se renovem. Os baralhos, as revisões, a tradução de uma palavra no leitor, as perguntas sobre os seus próprios textos e o áudio já criado continuam a funcionar.
 
 ## Preços
 

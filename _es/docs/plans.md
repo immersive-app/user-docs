@@ -28,9 +28,9 @@ Una cuenta creada antes del lanzamiento de Premium mantiene todas las notas abie
 
 Cada cuenta recibe créditos de IA cada semana, según su propio ciclo de siete días: 20 con Gratis, 250 con Premium. Los créditos que no usas no se acumulan. **La IA esta semana**, en la página de tu plan, muestra lo que te queda y cuándo llegan créditos nuevos.
 
-- **Lo que usa créditos:** preguntar al coach, la corrección de textos, las herramientas de escritura en tus documentos, crear el audio de tus propios textos, escanear, generar tarjetas, crear las ayudas de lectura y las preguntas de tus propios textos, y calcular el nivel de tu propio libro. Una acción usa créditos según su tamaño; una costosa muestra antes una estimación, y una que falla no usa ninguno.
-- **Lo que nunca los usa:** los mazos, las tarjetas y los repasos, con su audio y la evaluación de la pronunciación; la traducción de una palabra en el lector; las ayudas de lectura, las preguntas y el audio de un texto de la Biblioteca; y el audio ya creado.
-- **Cuando se acaba,** la IA espera a que se renueven tus créditos. Los mazos, los repasos, la traducción de una palabra en el lector y el audio ya creado siguen funcionando.
+- **Lo que usa créditos:** preguntar al coach, la corrección de textos, las herramientas de escritura en tus documentos, crear el audio de tus propios textos, escanear, generar tarjetas, crear las ayudas de lectura de tus propios textos, y calcular el nivel de tu propio libro. Una acción usa créditos según su tamaño; una costosa muestra antes una estimación, y una que falla no usa ninguno.
+- **Lo que nunca los usa:** los mazos, las tarjetas y los repasos, con su audio y la evaluación de la pronunciación; la traducción de una palabra en el lector; las ayudas de lectura, las preguntas y el audio de un texto de la Biblioteca; las preguntas sobre tus propios textos, con un límite diario para las nuevas; y el audio ya creado.
+- **Cuando se acaba,** la IA espera a que se renueven tus créditos. Los mazos, los repasos, la traducción de una palabra en el lector, las preguntas sobre tus propios textos y el audio ya creado siguen funcionando.
 
 ## Precios
 
