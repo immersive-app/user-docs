@@ -17,18 +17,23 @@
     var path = window.location.pathname;
     if (base && path.indexOf(base) === 0) path = path.slice(base.length);
     var match = path.match(/^\/([a-z]{2})(\/.*)?$/);
-    if (match && locales.indexOf(match[1]) !== -1) return match[2] || "/";
-    return path || "/";
+    if (match && locales.indexOf(match[1]) !== -1) path = match[2] || "/";
+    // One slash at the start: two would name another site.
+    return "/" + path.replace(/^[\/\\]+/, "");
+  }
+
+  // The edition a link names, from the list above: English for any other value.
+  function editionCode(link) {
+    return locales[locales.indexOf(link.getAttribute("data-guide-lang"))] || "en";
   }
 
   function editionUrl(code) {
-    var suffix = pageSuffix();
-    return base + (code === "en" ? "" : "/" + code) + suffix;
+    return base + (code === "en" ? "" : "/" + code) + pageSuffix();
   }
 
   function refreshSwitcher() {
     document.querySelectorAll("[data-guide-lang]").forEach(function (link) {
-      link.setAttribute("href", editionUrl(link.getAttribute("data-guide-lang")));
+      link.setAttribute("href", editionUrl(editionCode(link)));
     });
   }
 
@@ -47,7 +52,7 @@
   document.addEventListener("click", function (event) {
     var link = event.target.closest && event.target.closest("[data-guide-lang]");
     if (!link) return;
-    var code = link.getAttribute("data-guide-lang");
+    var code = editionCode(link);
     try { localStorage.setItem("guide-lang", code); } catch (e) {}
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
       link.setAttribute("href", editionUrl(code));
