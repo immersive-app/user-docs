@@ -28,9 +28,9 @@ Un compte creat abans del llançament de Premium manté totes les notes obertes 
 
 Cada compte rep crèdits d'IA cada setmana, segons el seu propi cicle de set dies: 20 amb Gratuït, 250 amb Premium. Els crèdits que no fas servir no s'acumulen. **La IA aquesta setmana**, a la pàgina del teu pla, mostra què et queda i quan arriben crèdits nous.
 
-- **El que fa servir crèdits:** preguntar al coach, la correcció de textos, les eines d'escriptura als teus documents, crear l'àudio dels teus propis textos, escanejar, generar targetes, crear les ajudes de lectura i les preguntes dels teus propis textos, i calcular el nivell d'un llibre teu. Una acció fa servir crèdits segons la seva mida; una de costosa mostra abans una estimació, i una que falla no en fa servir cap.
-- **El que no en fa servir mai:** les baralles, les targetes i els repassos, amb el seu àudio i l'avaluació de la pronunciació; la traducció d'una paraula al lector; les ajudes de lectura, les preguntes i l'àudio d'un text de la Biblioteca; i l'àudio ja creat.
-- **Quan s'acaba,** la IA espera que es renovin els teus crèdits. Les baralles, els repassos, la traducció d'una paraula al lector i l'àudio ja creat continuen funcionant.
+- **El que fa servir crèdits:** preguntar al coach, la correcció de textos, les eines d'escriptura als teus documents, crear l'àudio dels teus propis textos, escanejar, generar targetes, crear les ajudes de lectura dels teus propis textos, i calcular el nivell d'un llibre teu. Una acció fa servir crèdits segons la seva mida; una de costosa mostra abans una estimació, i una que falla no en fa servir cap.
+- **El que no en fa servir mai:** les baralles, les targetes i els repassos, amb el seu àudio i l'avaluació de la pronunciació; la traducció d'una paraula al lector; les ajudes de lectura, les preguntes i l'àudio d'un text de la Biblioteca; les preguntes sobre els teus propis textos, amb un límit diari per a les noves; i l'àudio ja creat.
+- **Quan s'acaba,** la IA espera que es renovin els teus crèdits. Les baralles, els repassos, la traducció d'una paraula al lector, les preguntes sobre els teus propis textos i l'àudio ja creat continuen funcionant.
 
 ## Preus
 

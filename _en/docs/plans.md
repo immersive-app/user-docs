@@ -27,9 +27,9 @@ An account made before Premium went on sale keeps every note open for 30 days af
 
 Every account gets AI credits each week, on its own seven-day schedule: 20 on Free, 250 on Premium. Unused credits do not carry over. **AI this week** on the plan page shows what is left and when new credits come.
 
-- **What uses credits:** asking the coach, writing correction, the writing tools on your documents, making read-aloud audio of your own texts, scanning, generating cards, making reading aids and questions for your own texts, and working out the level of your own book. An action uses credits according to its size; a costly one shows an estimate first, and one that fails uses none.
-- **What never does:** decks, cards and review, with their audio and pronunciation scoring; a word's translation in the reader; the reading aids, questions and audio of a Library text; and audio already made.
-- **When it runs out,** the AI waits until your credits renew. Decks, review, a word's translation in the reader and audio already made carry on.
+- **What uses credits:** asking the coach, writing correction, the writing tools on your documents, making read-aloud audio of your own texts, scanning, generating cards, making reading aids for your own texts, and working out the level of your own book. An action uses credits according to its size; a costly one shows an estimate first, and one that fails uses none.
+- **What never does:** decks, cards and review, with their audio and pronunciation scoring; a word's translation in the reader; the reading aids, questions and audio of a Library text; questions on your own texts, with a daily limit on new ones; and audio already made.
+- **When it runs out,** the AI waits until your credits renew. Decks, review, a word's translation in the reader, questions on your own texts and audio already made carry on.
 
 ## Prices
 
