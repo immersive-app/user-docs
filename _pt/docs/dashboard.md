@@ -34,7 +34,7 @@ A barra de navegação mostra a língua que está a aprender e o seu nível, por
 
 Cada escolha fica guardada ao fazê-la. **Mais definições de idioma** mostra o resto:
 
-- Um bloco para cada uma das seis línguas, com o seu nível. Toque num para escolher o nível (**Nativo**, ou de A1 a C2) e **Guardar**, ou para **Remover** a língua.
+- Um bloco para cada uma das sete línguas, com o seu nível. Toque num para escolher o nível (**Nativo**, ou de A1 a C2) e **Guardar**, ou para **Remover** a língua.
 - **Usar as línguas que conheço para explicar a que estou a aprender** ativa as comparações entre línguas: a caixa *Nas suas línguas* das notas de gramática e das formas verbais, os equivalentes nas seis línguas do leitor e a [gramática da leitura](grammar/grammar-of-reading.md) com os seus sublinhados tracejados. Está desativado até o marcar, e fica guardado ao marcá-lo: a maioria das pessoas aprende uma língua de cada vez.
 
 A interface usa a variedade europeia de cada língua; ver [Variedades de língua](language-varieties.md).

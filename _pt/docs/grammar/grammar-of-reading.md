@@ -12,11 +12,13 @@ Uma referência curta aos pontos onde a língua que está a aprender difere das 
 
 É para quem conhece mais do que uma das línguas do Immersive, por isso as comparações estão desativadas até as ativar: nas suas [definições de idioma](../dashboard.md#as-suas-línguas), em **Mais definições de idioma**, marque **Usar as línguas que conheço para explicar a que estou a aprender**. Com elas desativadas, as páginas podem ser abertas na mesma, mas nada é medido em relação às suas línguas nem sublinhado nas suas leituras.
 
+O alemão ainda não faz parte destas comparações.
+
 ---
 
 ## O Método Ponte
 
-As seis línguas do Immersive — português, espanhol, catalão, italiano, francês e inglês — são parentes próximas. Se lê uma delas, já possui boa parte das outras: milhares de palavras partilhadas, as mesmas construções, terminações paralelas. O Método Ponte é a ideia por trás do Immersive: em vez de ensinar a língua que está a aprender a partir do zero, cada parte da aplicação parte das línguas que conhece e estica-as.
+Seis das línguas do Immersive (português, espanhol, catalão, italiano, francês e inglês) são parentes próximas. Se lê uma delas, já possui boa parte das outras: milhares de palavras partilhadas, as mesmas construções, terminações paralelas. O Método Ponte é a ideia por trás do Immersive: em vez de ensinar a língua que está a aprender a partir do zero, cada parte da aplicação parte das línguas que conhece e estica-as.
 
 Na prática, resume-se a três coisas:
 

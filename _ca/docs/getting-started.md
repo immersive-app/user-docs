@@ -10,7 +10,7 @@ Aquesta pàgina t'explica què és Immersive, et proposa una primera sessió al 
 
 ## Què és Immersive
 
-Amb Immersive aprens una de sis llengües (català, anglès, francès, italià, portuguès o castellà) i fas servir l'aplicació en una altra, l'idioma de la interfície. Hi trobes tres coses:
+Amb Immersive aprens una de set llengües (alemany, anglès, català, castellà, francès, italià o portuguès) i fas servir l'aplicació en una altra, l'idioma de la interfície. L'aplicació es pot mostrar en totes excepte en alemany. Hi trobes tres coses:
 
 - **Gramàtica**: notes d'A1 a C1 en la llengua que aprens, cadascuna amb els seus exercicis. Cada resposta és un repàs.
 - **Lectura**: textos de la Biblioteca de tots els nivells, d'A1 a C1, amb traducció en tocar i àudio, a més dels teus propis textos.

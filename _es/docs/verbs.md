@@ -1,6 +1,6 @@
 ---
 title: Verbos
-description: Tablas de conjugación de los seis idiomas, con audio y frases de ejemplo, abiertas a todo el mundo, y más funciones para quienes inician sesión.
+description: Tablas de conjugación de los siete idiomas, con audio y frases de ejemplo, abiertas a todo el mundo, y más funciones para quienes inician sesión.
 nav_order: 6
 has_children: true
 lang: es

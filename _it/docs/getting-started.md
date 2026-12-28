@@ -10,7 +10,7 @@ Se hai appena iniziato a usare Immersive, qui scopri che cos'è l'app, come fare
 
 ## Che cos'è Immersive
 
-Con Immersive puoi imparare una di queste sei lingue (catalano, inglese, francese, italiano, portoghese o spagnolo) e usare l'app in un'altra, la tua lingua dell'interfaccia. L'app riunisce tre cose:
+Con Immersive puoi imparare una di queste sette lingue (catalano, francese, inglese, italiano, portoghese, spagnolo o tedesco) e usare l'app in un'altra, la tua lingua dell'interfaccia. L'app può essere mostrata in tutte tranne che in tedesco. L'app riunisce tre cose:
 
 - **Grammatica**: note dall'A1 al C1 nella lingua che stai imparando, ognuna con i suoi esercizi. Ogni risposta è un ripasso.
 - **Lettura**: testi della Biblioteca per ogni livello, dall'A1 al C1, con traduzione al tocco e audio. Puoi leggere anche i tuoi testi.

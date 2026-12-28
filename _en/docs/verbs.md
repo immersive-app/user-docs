@@ -1,6 +1,6 @@
 ---
 title: Verbs
-description: Conjugation tables for the six languages, with audio and example sentences, open to everyone, and more for signed-in learners.
+description: Conjugation tables for the seven languages, with audio and example sentences, open to everyone, and more for signed-in learners.
 nav_order: 6
 has_children: true
 ---

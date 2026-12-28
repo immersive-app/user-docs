@@ -12,11 +12,13 @@ Une courte référence aux endroits où la langue que vous apprenez diffère de 
 
 Elle s'adresse à ceux qui connaissent plus d'une langue d'Immersive ; les comparaisons sont donc désactivées tant que vous ne les activez pas : dans vos [réglages de langue](../dashboard.md#vos-langues), sous **Plus de réglages de langue**, cochez **Utiliser les langues que je connais pour expliquer celle que j'apprends**. Désactivées, les pages s'ouvrent quand même, mais rien n'est mesuré par rapport à vos langues ni souligné dans vos lectures.
 
+L'allemand ne fait pas encore partie de ces comparaisons.
+
 ---
 
 ## La Méthode des Ponts
 
-Les six langues d'Immersive — portugais, espagnol, catalan, italien, français et anglais — sont de proches parentes. Si vous lisez l'une d'elles, vous possédez déjà une bonne part des autres : des milliers de mots communs, les mêmes constructions, des terminaisons parallèles. La Méthode des Ponts est l'idée derrière Immersive : au lieu d'enseigner la langue que vous apprenez à partir de zéro, chaque partie de l'application part des langues que vous connaissez et les étire.
+Six des langues d'Immersive (le portugais, l'espagnol, le catalan, l'italien, le français et l'anglais) sont de proches parentes. Si vous lisez l'une d'elles, vous possédez déjà une bonne part des autres : des milliers de mots communs, les mêmes constructions, des terminaisons parallèles. La Méthode des Ponts est l'idée derrière Immersive : au lieu d'enseigner la langue que vous apprenez à partir de zéro, chaque partie de l'application part des langues que vous connaissez et les étire.
 
 En pratique, cela tient en trois choses :
 

@@ -12,11 +12,13 @@ Un breve riferimento ai punti in cui la lingua che stai imparando differisce da 
 
 È per chi conosce più di una delle lingue di Immersive, quindi i confronti sono disattivati finché non li attivi: nelle tue [impostazioni della lingua](../dashboard.md#le-tue-lingue), sotto **Altre impostazioni della lingua**, spunta **Usa le lingue che conosco per spiegare quella che sto imparando**. Con i confronti disattivati le pagine si possono comunque aprire, ma niente viene misurato sulle tue lingue né sottolineato nelle tue letture.
 
+Il tedesco non fa ancora parte di questi confronti.
+
 ---
 
 ## Il Metodo Ponte
 
-Le sei lingue di Immersive — portoghese, spagnolo, catalano, italiano, francese e inglese — sono parenti strette. Se ne leggi una, possiedi già buona parte delle altre: migliaia di parole condivise, le stesse costruzioni, desinenze parallele. Il Metodo Ponte è l'idea dietro Immersive: invece di insegnare la lingua che stai imparando da zero, ogni parte dell'app parte dalle lingue che conosci e le allunga.
+Sei delle lingue di Immersive (portoghese, spagnolo, catalano, italiano, francese e inglese) sono parenti strette. Se ne leggi una, possiedi già buona parte delle altre: migliaia di parole condivise, le stesse costruzioni, desinenze parallele. Il Metodo Ponte è l'idea dietro Immersive: invece di insegnare la lingua che stai imparando da zero, ogni parte dell'app parte dalle lingue che conosci e le allunga.
 
 In pratica si riduce a tre cose:
 

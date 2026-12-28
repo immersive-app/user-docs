@@ -47,11 +47,11 @@ features:
 
 Immersive è una piattaforma per l'apprendimento delle lingue costruita attorno a un'idea semplice: impari una nuova lingua più in fretta quando studi materiale che ti interessa davvero, e quando le lingue che già conosci vengono usate per aiutarti invece di essere ignorate.
 
-Immersive funziona con sei lingue: portoghese, spagnolo, catalano, italiano, francese e inglese. Puoi impararne una qualsiasi, e l'app stessa può essere mostrata in ognuna di esse (la tua lingua dell'interfaccia). L'interfaccia usa la varietà europea di ogni lingua; vedi [Varietà linguistiche](docs/language-varieties.md).
+Con Immersive puoi imparare sette lingue: portoghese, spagnolo, catalano, italiano, francese, inglese e tedesco. L'app stessa può essere mostrata in tutte tranne che in tedesco (la tua lingua dell'interfaccia). L'interfaccia usa la varietà europea di ogni lingua; vedi [Varietà linguistiche](docs/language-varieties.md).
 
 ## Il Metodo Ponte
 
-Le sei lingue sono parenti strette. Se ne leggi una, possiedi già buona parte delle altre: parole condivise, le stesse costruzioni, desinenze parallele. Immersive chiama il suo approccio **Metodo Ponte**: invece di farti partire da zero, parte dalle lingue che conosci e le allunga.
+Sei delle lingue di Immersive (portoghese, spagnolo, catalano, italiano, francese e inglese) sono parenti strette. Se ne leggi una, possiedi già buona parte delle altre: parole condivise, le stesse costruzioni, desinenze parallele. Immersive chiama il suo approccio **Metodo Ponte**: invece di farti partire da zero, parte dalle lingue che conosci e le allunga.
 
 Lo incontri in tutta l'app:
 
