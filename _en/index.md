@@ -46,11 +46,11 @@ features:
 
 Immersive is a language learning platform built around a simple idea: you learn a new language faster when you study material you actually care about, and when the languages you already know are used to help you rather than ignored.
 
-Immersive works with six languages: Portuguese, Spanish, Catalan, Italian, French, and English. You can learn any of them, and the app itself can be shown in any of them (your display language). The interface uses the European variety of each language; see [Language varieties](docs/language-varieties.md).
+You can learn seven languages with Immersive: Portuguese, Spanish, Catalan, Italian, French, English and German. The app itself can be shown in any of them except German (your display language). The interface uses the European variety of each language; see [Language varieties](docs/language-varieties.md).
 
 ## The Bridge Method
 
-The six languages are close relatives. If you read one of them, you already hold a large part of the others: shared words, the same constructions, parallel endings. Immersive calls its approach the **Bridge Method**: instead of starting you from zero, it starts from the languages you know and stretches them.
+Six of Immersive's languages (Portuguese, Spanish, Catalan, Italian, French and English) are close relatives. If you read one of them, you already hold a large part of the others: shared words, the same constructions, parallel endings. Immersive calls its approach the **Bridge Method**: instead of starting you from zero, it starts from the languages you know and stretches them.
 
 You meet it throughout the app:
 

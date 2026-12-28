@@ -1,6 +1,6 @@
 ---
 title: Verbi
-description: Tabelle di coniugazione per le sei lingue, con audio e frasi di esempio, aperte a tutti, e altro per chi ha effettuato l'accesso.
+description: Tabelle di coniugazione per le sette lingue, con audio e frasi di esempio, aperte a tutti, e altro per chi ha effettuato l'accesso.
 nav_order: 6
 has_children: true
 lang: it

@@ -11,11 +11,13 @@ A short reference to where the language you are learning differs from the langua
 
 It is for learners who know more than one of Immersive's languages, so the comparisons are off until you turn them on: in your [language settings](../dashboard.md#your-languages), under **More language settings**, tick **Use the languages I know to explain the one I'm learning**. With them off, the pages can still be opened, but nothing is measured against your languages or underlined in your reading.
 
+German is not in these comparisons yet.
+
 ---
 
 ## The Bridge Method
 
-Immersive's six languages — Portuguese, Spanish, Catalan, Italian, French and English — are close relatives. If you read one of them, you already hold a large part of the others: thousands of shared words, the same constructions, parallel endings. The Bridge Method is the idea behind Immersive: rather than teaching the language you are learning from zero, every part of the app starts from the languages you know and stretches them.
+Six of Immersive's languages (Portuguese, Spanish, Catalan, Italian, French and English) are close relatives. If you read one of them, you already hold a large part of the others: thousands of shared words, the same constructions, parallel endings. The Bridge Method is the idea behind Immersive: rather than teaching the language you are learning from zero, every part of the app starts from the languages you know and stretches them.
 
 In practice it comes down to three things:
 

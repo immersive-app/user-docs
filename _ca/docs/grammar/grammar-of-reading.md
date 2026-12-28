@@ -12,11 +12,13 @@ Una referència breu als punts on la llengua que aprens difereix de les que ja c
 
 És per a qui coneix més d'una de les llengües d'Immersive, així que les comparacions estan desactivades fins que les actives: a les teves [opcions d'idioma](../dashboard.md#les-teves-llengües), a **Més opcions d'idioma**, marca **Fes servir les llengües que conec per explicar la que estic aprenent**. Si estan desactivades, les pàgines es poden obrir igualment, però res no es compara amb les teves llengües ni se subratlla a les teves lectures.
 
+L'alemany encara no forma part d'aquestes comparacions.
+
 ---
 
 ## El Mètode Pont
 
-Les sis llengües d'Immersive — portuguès, castellà, català, italià, francès i anglès — són parentes properes. Si en llegeixes una, ja tens una bona part de les altres: milers de paraules compartides, les mateixes construccions, terminacions paral·leles. El Mètode Pont és la idea que hi ha darrere d'Immersive: en lloc d'ensenyar la llengua que aprens des de zero, cada part de l'aplicació parteix de les llengües que coneixes i les estira.
+Sis de les llengües d'Immersive (portuguès, castellà, català, italià, francès i anglès) són parentes properes. Si en llegeixes una, ja tens una bona part de les altres: milers de paraules compartides, les mateixes construccions, terminacions paral·leles. El Mètode Pont és la idea que hi ha darrere d'Immersive: en lloc d'ensenyar la llengua que aprens des de zero, cada part de l'aplicació parteix de les llengües que coneixes i les estira.
 
 A la pràctica es redueix a tres coses:
 

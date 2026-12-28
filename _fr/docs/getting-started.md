@@ -10,7 +10,7 @@ Pour vos premiers jours dans Immersive, cette page vous présente l'application,
 
 ## Ce qu'est Immersive
 
-Avec Immersive, vous apprenez l'une des six langues proposées (le catalan, l'anglais, le français, l'italien, le portugais ou l'espagnol), et l'application s'affiche dans une autre de ces langues, votre langue d'affichage. Elle réunit trois choses :
+Avec Immersive, vous apprenez l'une des sept langues proposées (l'allemand, l'anglais, le catalan, l'espagnol, le français, l'italien ou le portugais), et l'application s'affiche dans une autre, votre langue d'affichage. Elle peut s'afficher dans toutes ces langues, sauf en allemand. Elle réunit trois choses :
 
 - **Grammaire** : des fiches de A1 à C1 dans la langue que vous apprenez, chacune avec ses exercices. Chaque réponse est une révision.
 - **Lecture** : les textes de la Bibliothèque, à tous les niveaux de A1 à C1, avec traduction au toucher et audio, ainsi que vos propres textes.

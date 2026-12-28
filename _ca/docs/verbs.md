@@ -1,6 +1,6 @@
 ---
 title: Verbs
-description: Taules de conjugació de les sis llengües, amb àudio i frases d'exemple, obertes a tothom, i més coses per als estudiants amb sessió iniciada.
+description: Taules de conjugació de les set llengües, amb àudio i frases d'exemple, obertes a tothom, i més coses per als estudiants amb sessió iniciada.
 nav_order: 6
 has_children: true
 lang: ca

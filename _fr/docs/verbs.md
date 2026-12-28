@@ -1,6 +1,6 @@
 ---
 title: Verbes
-description: Des tableaux de conjugaison pour les six langues, avec audio et phrases d'exemple, ouverts à tous, et davantage pour les apprenants connectés.
+description: Des tableaux de conjugaison pour les sept langues, avec audio et phrases d'exemple, ouverts à tous, et davantage pour les apprenants connectés.
 nav_order: 6
 has_children: true
 lang: fr

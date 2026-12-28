@@ -12,11 +12,13 @@ Una referencia breve a los puntos donde la lengua que aprendes difiere de las qu
 
 Es para quienes conocen más de una de las lenguas de Immersive, así que las comparaciones están desactivadas hasta que las actives: en tus [ajustes de idioma](../dashboard.md#tus-idiomas), en **Más ajustes de idioma**, marca **Usar las lenguas que conozco para explicar la que estoy aprendiendo**. Con ellas desactivadas, las páginas se pueden abrir igualmente, pero nada se compara con tus lenguas ni se subraya en tus lecturas.
 
+El alemán todavía no está en estas comparaciones.
+
 ---
 
 ## El Método Puente
 
-Las seis lenguas de Immersive (portugués, español, catalán, italiano, francés e inglés) son parientes cercanas. Si lees una de ellas, ya tienes buena parte de las demás: miles de palabras compartidas, las mismas construcciones, terminaciones paralelas. El Método Puente es la idea que hay detrás de Immersive: en lugar de enseñar la lengua que aprendes desde cero, cada parte de la aplicación parte de las lenguas que conoces y las estira.
+Seis de las lenguas de Immersive (portugués, español, catalán, italiano, francés e inglés) son parientes cercanas. Si lees una de ellas, ya tienes buena parte de las demás: miles de palabras compartidas, las mismas construcciones, terminaciones paralelas. El Método Puente es la idea que hay detrás de Immersive: en lugar de enseñar la lengua que aprendes desde cero, cada parte de la aplicación parte de las lenguas que conoces y las estira.
 
 En la práctica se reduce a tres cosas:
 

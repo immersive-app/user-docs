@@ -33,7 +33,7 @@ The navigation bar shows the language you are learning and your level, for examp
 
 Each choice saves as you make it. **More language settings** shows the rest:
 
-- A tile for each of the six languages, with your level. Tap one to set its level (**Native**, or A1 to C2) and **Save**, or to **Remove** the language.
+- A tile for each of the seven languages, with your level. Tap one to set its level (**Native**, or A1 to C2) and **Save**, or to **Remove** the language.
 - **Use the languages I know to explain the one I'm learning** turns on the cross-language comparisons: the *Across your languages* box on grammar notes and verb forms, the six-language equivalents in the reader, and the [grammar of reading](grammar/grammar-of-reading.md) with its dotted underlines. It is off until you tick it, and saves as you do: most people learn one language at a time.
 
 The interface uses the European variety of each language; see [Language varieties](language-varieties.md).

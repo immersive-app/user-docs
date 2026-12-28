@@ -34,7 +34,7 @@ La barre de navigation montre la langue que vous apprenez et votre niveau, par e
 
 Chaque choix est enregistré aussitôt. **Plus de réglages de langue** affiche le reste :
 
-- Une tuile pour chacune des six langues, avec votre niveau. Touchez-en une pour choisir son niveau (**Natif**, ou de A1 à C2) et **Sauvegarder**, ou pour **Retirer** la langue.
+- Une tuile pour chacune des sept langues, avec votre niveau. Touchez-en une pour choisir son niveau (**Natif**, ou de A1 à C2) et **Sauvegarder**, ou pour **Retirer** la langue.
 - **Utiliser les langues que je connais pour expliquer celle que j'apprends** active les comparaisons entre langues : l'encadré *Dans vos langues* des fiches de grammaire et des formes verbales, les équivalents dans les six langues du lecteur, et la [grammaire de la lecture](grammar/grammar-of-reading.md) avec ses soulignements pointillés. L'option est désactivée tant que vous ne la cochez pas, et enregistrée dès que vous la cochez : la plupart des gens apprennent une langue à la fois.
 
 L'interface utilise la variété européenne de chaque langue ; voir [Variétés de langue](language-varieties.md).

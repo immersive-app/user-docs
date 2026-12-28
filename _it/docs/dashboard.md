@@ -34,7 +34,7 @@ La barra di navigazione mostra la lingua che stai imparando e il tuo livello, pe
 
 Ogni scelta si salva subito. **Altre impostazioni della lingua** mostra il resto:
 
-- Un riquadro per ognuna delle sei lingue, con il tuo livello. Toccane uno per sceglierne il livello (**Nativo**, o da A1 a C2) e **Salva**, oppure per togliere la lingua con **Rimuovi**.
+- Un riquadro per ognuna delle sette lingue, con il tuo livello. Toccane uno per sceglierne il livello (**Nativo**, o da A1 a C2) e **Salva**, oppure per togliere la lingua con **Rimuovi**.
 - **Usa le lingue che conosco per spiegare quella che sto imparando** attiva i confronti tra lingue: il riquadro *Nelle tue lingue* nelle note grammaticali e nelle forme verbali, gli equivalenti nelle sei lingue nel lettore e la [grammatica della lettura](grammar/grammar-of-reading.md) con le sue sottolineature punteggiate. È disattivata finché non la spunti, e si salva appena la spunti: la maggior parte delle persone impara una lingua alla volta.
 
 L'interfaccia usa la varietà europea di ogni lingua; vedi [Varietà linguistiche](language-varieties.md).
